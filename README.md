@@ -100,10 +100,4 @@ ros2 launch armrobot_visual_pick visual_pick.launch.py
 
 UR 和 Robotiq 模型依赖随工作区提供，分别位于 `src/Universal_Robots_ROS2_Description` 与 `src/ros2_robotiq_gripper`。详细的 [视觉抓取实现说明](src/armrobot_visual_pick/README.md) 包含关键源码与接口。历史学习笔记见 [项目学习与开发路线](docs/项目学习与开发路线.md)，当前命令以本 README 为准。
 
-## 快速排查
 
-- **找不到功能包或仍在运行旧界面。** 确认终端加载的是当前工作区，重建对应包后重新执行 `source install/setup.bash`。
-- **构建提示环境路径残留。** 用新终端退出 Conda，只加载 `/opt/ros/humble/setup.bash` 后构建；运行时再加载项目的 `install/setup.bash`。
-- **机械臂不动。** 用 `ros2 control list_controllers` 检查 `joint_state_broadcaster`、`arm_controller` 和 `gripper_controller` 是否为 `active`，用 `ros2 topic echo /joint_states --once` 查看反馈。
-- **相机无画面或到观察位后超时。** 检查 `/wrist_depth_camera/camera/image_raw` 和 `/wrist_depth_camera/camera/depth/image_raw`，再看抓取日志中的停稳、同步、TF 或定位错误。
-- **Gazebo 与 RViz 场景不一致。** 退出上一套仿真后用对应入口启动。桌面抓取使用 `table` 碰撞场景，棋盘格标定使用独立的标定入口。
