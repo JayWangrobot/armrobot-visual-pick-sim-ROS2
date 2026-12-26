@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="armrobot_pick_place.cppcheck"
+  tests="6"
+  errors="0"
+  failures="0"
+  time="0.000"
+  skipped="6"
+>
+  <testcase
+    name="include/armrobot_pick_place/gazebo_attachment_client.hpp"
+    classname="armrobot_pick_place.cppcheck"
+  >
+    <skipped type="skip" message="">
+      ![CDATA[Test Skipped due to cppcheck 2.7 performance issues]]
+    </skipped>
+  </testcase>
+  <testcase
+    name="include/armrobot_pick_place/gripper_client.hpp"
+    classname="armrobot_pick_place.cppcheck"
+  >
+    <skipped type="skip" message="">
+      ![CDATA[Test Skipped due to cppcheck 2.7 performance issues]]
+    </skipped>
+  </testcase>
+  <testcase
+    name="src/clients/gazebo_attachment_client.cpp"
+    classname="armrobot_pick_place.cppcheck"
+  >
+    <skipped type="skip" message="">
+      ![CDATA[Test Skipped due to cppcheck 2.7 performance issues]]
+    </skipped>
+  </testcase>
+  <testcase
+    name="src/clients/gripper_client.cpp"
+    classname="armrobot_pick_place.cppcheck"
+  >
+    <skipped type="skip" message="">
+      ![CDATA[Test Skipped due to cppcheck 2.7 performance issues]]
+    </skipped>
+  </testcase>
+  <testcase
+    name="src/nodes/pick_place_node.cpp"
+    classname="armrobot_pick_place.cppcheck"
+  >
+    <skipped type="skip" message="">
+      ![CDATA[Test Skipped due to cppcheck 2.7 performance issues]]
+    </skipped>
+  </testcase>
+  <testcase
+    name="src/nodes/red_cube_detector_node.cpp"
+    classname="armrobot_pick_place.cppcheck"
+  >
+    <skipped type="skip" message="">
+      ![CDATA[Test Skipped due to cppcheck 2.7 performance issues]]
+    </skipped>
+  </testcase>
+  <system-err>Tests Skipped due to cppcheck 2.7 performance issues</system-err>
+</testsuite>

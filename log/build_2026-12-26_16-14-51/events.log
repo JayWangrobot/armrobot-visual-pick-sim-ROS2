@@ -1,0 +1,386 @@
+[0.000000] (-) TimerEvent: {}
+[0.000062] (-) JobUnselected: {'identifier': 'armrobot_bringup'}
+[0.000086] (-) JobUnselected: {'identifier': 'armrobot_debug_ui'}
+[0.000104] (-) JobUnselected: {'identifier': 'armrobot_description'}
+[0.000119] (-) JobUnselected: {'identifier': 'armrobot_handeye_calibration'}
+[0.000133] (-) JobUnselected: {'identifier': 'armrobot_motion'}
+[0.000147] (-) JobUnselected: {'identifier': 'armrobot_moveit_config'}
+[0.000160] (-) JobUnselected: {'identifier': 'armrobot_planning_scene'}
+[0.000172] (-) JobUnselected: {'identifier': 'robotiq_description'}
+[0.000186] (-) JobUnselected: {'identifier': 'ur_description'}
+[0.000202] (armrobot_visual_pick) JobQueued: {'identifier': 'armrobot_visual_pick', 'dependencies': OrderedDict([('armrobot_planning_scene', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene'), ('robotiq_description', '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description'), ('ur_description', '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description'), ('armrobot_description', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description'), ('armrobot_moveit_config', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config'), ('armrobot_bringup', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup')])}
+[0.000754] (armrobot_visual_pick) JobStarted: {'identifier': 'armrobot_visual_pick'}
+[0.011668] (armrobot_visual_pick) JobProgress: {'identifier': 'armrobot_visual_pick', 'progress': 'cmake'}
+[0.012408] (armrobot_visual_pick) Command: {'cmd': ['/usr/bin/cmake', '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick'], 'cwd': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'robot'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"en-us","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/tcf.json","messagesFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/110a328ea54b42367b803ec53ee0bf52ef26b419/nls.messages.json","corruptMarkerFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"27dd23eddd2dec563c27c595086de776.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/tcf.json","_cacheRoot":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/110a328ea54b42367b803ec53ee0bf52ef26b419","_corruptedFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '1'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-6e3c4ef9-1.13-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1149'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '1507'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4117'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('CODEX_TOOL_CALL_ID', 'exec-3f3411d6-2f3b-49e5-a6d4-6e1099e6163f'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'robot'), ('JOURNAL_STREAM', '8:8141'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'robot'), ('TERM', 'dumb'), ('GAZEBO_MODEL_PATH', ':/usr/share/gazebo/models:/usr/share/gazebo-11/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/bin'), ('SESSION_MANAGER', 'local/WP:@/tmp/.ICE-unix/1480,unix/WP:/tmp/.ICE-unix/1480'), ('CODEX_VERSION', '0.180.0-alpha.5.1'), ('CODEX_SESSION_ID', '01a29e7b-9f1a-7b73-860f-16bbab2509bc'), ('INVOCATION_ID', '78120a30a2054fc9908fc3179d4f5f28'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a29e7b-9f1a-7b73-860f-16bbab2509bc'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', ':/usr/share/gazebo:/usr/share/gazebo-11'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('VSCODE_CODE_CACHE_PATH', '/home/robot/.config/Code/CachedData/110a328ea54b42367b803ec53ee0bf52ef26b419'), ('GAZEBO_PLUGIN_PATH', ':/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CONDA_PREFIX', '/home/robot/miniforge3'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VSCODE_PID', '4117'), ('CMAKE_PREFIX_PATH', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/opt/ros/humble')]), 'shell': False}
+[0.024916] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099817] (-) TimerEvent: {}
+[0.134832] (armrobot_visual_pick) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.146735] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found control_msgs: 4.9.0 (/opt/ros/humble/share/control_msgs/cmake)\n'}
+[0.167575] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.169370] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.173769] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.181340] (armrobot_visual_pick) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.190643] (armrobot_visual_pick) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.199904] (-) TimerEvent: {}
+[0.278381] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[0.279786] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found gazebo_msgs: 3.9.0 (/opt/ros/humble/share/gazebo_msgs/cmake)\n'}
+[0.294820] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found gazebo_model_attachment_plugin_msgs: 1.0.3 (/opt/ros/humble/share/gazebo_model_attachment_plugin_msgs/cmake)\n'}
+[0.299995] (-) TimerEvent: {}
+[0.304272] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found message_filters: 4.3.20 (/opt/ros/humble/share/message_filters/cmake)\n'}
+[0.326426] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.327584] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.6 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.341443] (armrobot_visual_pick) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.373171] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found moveit_core: 2.5.10 (/opt/ros/humble/share/moveit_core/cmake)\n'}
+[0.384749] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread \n'}
+[0.400108] (-) TimerEvent: {}
+[0.409186] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found tcb_span: 1.3.2 (/opt/ros/humble/share/tcb_span/cmake)\n'}
+[0.410256] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 16.0.23 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)\n'}
+[0.422912] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found parameter_traits: 0.7.7 (/opt/ros/humble/share/parameter_traits/cmake)\n'}
+[0.458900] (armrobot_visual_pick) StdoutLine: {'line': b'-- library: /usr/lib/x86_64-linux-gnu/libcurl.so\n'}
+[0.490426] (armrobot_visual_pick) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.500212] (-) TimerEvent: {}
+[0.600385] (-) TimerEvent: {}
+[0.627165] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found moveit_ros_planning_interface: 2.5.10 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)\n'}
+[0.631316] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread \n'}
+[0.640538] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono \n'}
+[0.663018] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options \n'}
+[0.685143] (armrobot_visual_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread \n'}
+[0.700483] (-) TimerEvent: {}
+[0.769071] (armrobot_visual_pick) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.796499] (armrobot_visual_pick) StdoutLine: {'line': b'-- Generating done\n'}
+[0.800554] (-) TimerEvent: {}
+[0.803038] (armrobot_visual_pick) StdoutLine: {'line': b'-- Build files have been written to: /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick\n'}
+[0.814627] (armrobot_visual_pick) CommandEnded: {'returncode': 0}
+[0.815256] (armrobot_visual_pick) JobProgress: {'identifier': 'armrobot_visual_pick', 'progress': 'build'}
+[0.815995] (armrobot_visual_pick) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick', '--', '-j16', '-l16'], 'cwd': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'robot'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"en-us","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/tcf.json","messagesFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/110a328ea54b42367b803ec53ee0bf52ef26b419/nls.messages.json","corruptMarkerFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"27dd23eddd2dec563c27c595086de776.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/tcf.json","_cacheRoot":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/110a328ea54b42367b803ec53ee0bf52ef26b419","_corruptedFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '1'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-6e3c4ef9-1.13-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1149'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '1507'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4117'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('CODEX_TOOL_CALL_ID', 'exec-3f3411d6-2f3b-49e5-a6d4-6e1099e6163f'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'robot'), ('JOURNAL_STREAM', '8:8141'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'robot'), ('TERM', 'dumb'), ('GAZEBO_MODEL_PATH', ':/usr/share/gazebo/models:/usr/share/gazebo-11/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/bin'), ('SESSION_MANAGER', 'local/WP:@/tmp/.ICE-unix/1480,unix/WP:/tmp/.ICE-unix/1480'), ('CODEX_VERSION', '0.180.0-alpha.5.1'), ('CODEX_SESSION_ID', '01a29e7b-9f1a-7b73-860f-16bbab2509bc'), ('INVOCATION_ID', '78120a30a2054fc9908fc3179d4f5f28'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a29e7b-9f1a-7b73-860f-16bbab2509bc'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', ':/usr/share/gazebo:/usr/share/gazebo-11'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('VSCODE_CODE_CACHE_PATH', '/home/robot/.config/Code/CachedData/110a328ea54b42367b803ec53ee0bf52ef26b419'), ('GAZEBO_PLUGIN_PATH', ':/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CONDA_PREFIX', '/home/robot/miniforge3'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VSCODE_PID', '4117'), ('CMAKE_PREFIX_PATH', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/opt/ros/humble')]), 'shell': False}
+[0.876205] (armrobot_visual_pick) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target visual_pick_node\n'}
+[0.896348] (armrobot_visual_pick) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.o\n'}
+[0.900655] (-) TimerEvent: {}
+[1.000921] (-) TimerEvent: {}
+[1.101204] (-) TimerEvent: {}
+[1.201441] (-) TimerEvent: {}
+[1.301732] (-) TimerEvent: {}
+[1.401914] (-) TimerEvent: {}
+[1.502088] (-) TimerEvent: {}
+[1.602269] (-) TimerEvent: {}
+[1.702472] (-) TimerEvent: {}
+[1.802696] (-) TimerEvent: {}
+[1.902883] (-) TimerEvent: {}
+[2.003063] (-) TimerEvent: {}
+[2.103240] (-) TimerEvent: {}
+[2.203420] (-) TimerEvent: {}
+[2.303589] (-) TimerEvent: {}
+[2.403767] (-) TimerEvent: {}
+[2.503955] (-) TimerEvent: {}
+[2.604137] (-) TimerEvent: {}
+[2.704316] (-) TimerEvent: {}
+[2.804508] (-) TimerEvent: {}
+[2.904696] (-) TimerEvent: {}
+[3.004875] (-) TimerEvent: {}
+[3.105057] (-) TimerEvent: {}
+[3.205242] (-) TimerEvent: {}
+[3.305426] (-) TimerEvent: {}
+[3.405588] (-) TimerEvent: {}
+[3.505801] (-) TimerEvent: {}
+[3.605999] (-) TimerEvent: {}
+[3.706187] (-) TimerEvent: {}
+[3.806394] (-) TimerEvent: {}
+[3.906589] (-) TimerEvent: {}
+[4.006771] (-) TimerEvent: {}
+[4.106952] (-) TimerEvent: {}
+[4.207214] (-) TimerEvent: {}
+[4.307440] (-) TimerEvent: {}
+[4.407648] (-) TimerEvent: {}
+[4.507889] (-) TimerEvent: {}
+[4.608067] (-) TimerEvent: {}
+[4.708244] (-) TimerEvent: {}
+[4.808485] (-) TimerEvent: {}
+[4.908781] (-) TimerEvent: {}
+[5.008973] (-) TimerEvent: {}
+[5.109153] (-) TimerEvent: {}
+[5.209331] (-) TimerEvent: {}
+[5.309534] (-) TimerEvent: {}
+[5.409718] (-) TimerEvent: {}
+[5.509900] (-) TimerEvent: {}
+[5.610084] (-) TimerEvent: {}
+[5.710274] (-) TimerEvent: {}
+[5.810460] (-) TimerEvent: {}
+[5.910657] (-) TimerEvent: {}
+[6.010844] (-) TimerEvent: {}
+[6.111023] (-) TimerEvent: {}
+[6.211202] (-) TimerEvent: {}
+[6.311430] (-) TimerEvent: {}
+[6.411649] (-) TimerEvent: {}
+[6.511826] (-) TimerEvent: {}
+[6.612012] (-) TimerEvent: {}
+[6.712202] (-) TimerEvent: {}
+[6.812508] (-) TimerEvent: {}
+[6.912738] (-) TimerEvent: {}
+[7.012949] (-) TimerEvent: {}
+[7.113165] (-) TimerEvent: {}
+[7.213349] (-) TimerEvent: {}
+[7.313569] (-) TimerEvent: {}
+[7.413876] (-) TimerEvent: {}
+[7.514208] (-) TimerEvent: {}
+[7.614426] (-) TimerEvent: {}
+[7.714681] (-) TimerEvent: {}
+[7.814868] (-) TimerEvent: {}
+[7.915072] (-) TimerEvent: {}
+[8.015253] (-) TimerEvent: {}
+[8.115431] (-) TimerEvent: {}
+[8.215602] (-) TimerEvent: {}
+[8.315830] (-) TimerEvent: {}
+[8.416066] (-) TimerEvent: {}
+[8.516255] (-) TimerEvent: {}
+[8.616458] (-) TimerEvent: {}
+[8.716694] (-) TimerEvent: {}
+[8.816918] (-) TimerEvent: {}
+[8.917103] (-) TimerEvent: {}
+[9.017279] (-) TimerEvent: {}
+[9.117474] (-) TimerEvent: {}
+[9.217681] (-) TimerEvent: {}
+[9.317924] (-) TimerEvent: {}
+[9.418188] (-) TimerEvent: {}
+[9.518366] (-) TimerEvent: {}
+[9.618566] (-) TimerEvent: {}
+[9.718771] (-) TimerEvent: {}
+[9.818956] (-) TimerEvent: {}
+[9.919146] (-) TimerEvent: {}
+[10.019374] (-) TimerEvent: {}
+[10.119604] (-) TimerEvent: {}
+[10.219823] (-) TimerEvent: {}
+[10.320045] (-) TimerEvent: {}
+[10.420256] (-) TimerEvent: {}
+[10.520459] (-) TimerEvent: {}
+[10.620700] (-) TimerEvent: {}
+[10.720972] (-) TimerEvent: {}
+[10.821213] (-) TimerEvent: {}
+[10.921484] (-) TimerEvent: {}
+[11.021771] (-) TimerEvent: {}
+[11.121981] (-) TimerEvent: {}
+[11.222203] (-) TimerEvent: {}
+[11.322423] (-) TimerEvent: {}
+[11.422666] (-) TimerEvent: {}
+[11.522882] (-) TimerEvent: {}
+[11.623107] (-) TimerEvent: {}
+[11.723328] (-) TimerEvent: {}
+[11.823538] (-) TimerEvent: {}
+[11.923745] (-) TimerEvent: {}
+[12.023939] (-) TimerEvent: {}
+[12.124135] (-) TimerEvent: {}
+[12.224369] (-) TimerEvent: {}
+[12.324585] (-) TimerEvent: {}
+[12.424811] (-) TimerEvent: {}
+[12.525038] (-) TimerEvent: {}
+[12.625382] (-) TimerEvent: {}
+[12.725708] (-) TimerEvent: {}
+[12.825972] (-) TimerEvent: {}
+[12.926237] (-) TimerEvent: {}
+[13.026423] (-) TimerEvent: {}
+[13.126626] (-) TimerEvent: {}
+[13.226922] (-) TimerEvent: {}
+[13.327258] (-) TimerEvent: {}
+[13.427475] (-) TimerEvent: {}
+[13.527712] (-) TimerEvent: {}
+[13.627921] (-) TimerEvent: {}
+[13.728119] (-) TimerEvent: {}
+[13.828359] (-) TimerEvent: {}
+[13.928623] (-) TimerEvent: {}
+[14.028861] (-) TimerEvent: {}
+[14.129059] (-) TimerEvent: {}
+[14.229253] (-) TimerEvent: {}
+[14.329463] (-) TimerEvent: {}
+[14.429676] (-) TimerEvent: {}
+[14.529893] (-) TimerEvent: {}
+[14.630083] (-) TimerEvent: {}
+[14.730277] (-) TimerEvent: {}
+[14.830485] (-) TimerEvent: {}
+[14.930699] (-) TimerEvent: {}
+[15.030908] (-) TimerEvent: {}
+[15.131111] (-) TimerEvent: {}
+[15.231309] (-) TimerEvent: {}
+[15.331505] (-) TimerEvent: {}
+[15.431711] (-) TimerEvent: {}
+[15.531899] (-) TimerEvent: {}
+[15.632101] (-) TimerEvent: {}
+[15.732297] (-) TimerEvent: {}
+[15.832504] (-) TimerEvent: {}
+[15.932728] (-) TimerEvent: {}
+[16.032944] (-) TimerEvent: {}
+[16.133136] (-) TimerEvent: {}
+[16.233322] (-) TimerEvent: {}
+[16.333556] (-) TimerEvent: {}
+[16.433767] (-) TimerEvent: {}
+[16.533974] (-) TimerEvent: {}
+[16.634172] (-) TimerEvent: {}
+[16.734376] (-) TimerEvent: {}
+[16.834585] (-) TimerEvent: {}
+[16.934794] (-) TimerEvent: {}
+[17.034987] (-) TimerEvent: {}
+[17.135182] (-) TimerEvent: {}
+[17.235374] (-) TimerEvent: {}
+[17.335575] (-) TimerEvent: {}
+[17.435790] (-) TimerEvent: {}
+[17.535969] (-) TimerEvent: {}
+[17.636170] (-) TimerEvent: {}
+[17.736361] (-) TimerEvent: {}
+[17.836560] (-) TimerEvent: {}
+[17.936745] (-) TimerEvent: {}
+[18.036929] (-) TimerEvent: {}
+[18.137115] (-) TimerEvent: {}
+[18.237314] (-) TimerEvent: {}
+[18.337540] (-) TimerEvent: {}
+[18.437739] (-) TimerEvent: {}
+[18.537919] (-) TimerEvent: {}
+[18.638104] (-) TimerEvent: {}
+[18.738299] (-) TimerEvent: {}
+[18.838498] (-) TimerEvent: {}
+[18.938736] (-) TimerEvent: {}
+[19.038951] (-) TimerEvent: {}
+[19.139157] (-) TimerEvent: {}
+[19.239343] (-) TimerEvent: {}
+[19.339539] (-) TimerEvent: {}
+[19.439721] (-) TimerEvent: {}
+[19.539908] (-) TimerEvent: {}
+[19.640085] (-) TimerEvent: {}
+[19.740337] (-) TimerEvent: {}
+[19.840589] (-) TimerEvent: {}
+[19.940772] (-) TimerEvent: {}
+[20.040957] (-) TimerEvent: {}
+[20.141140] (-) TimerEvent: {}
+[20.241318] (-) TimerEvent: {}
+[20.341495] (-) TimerEvent: {}
+[20.441681] (-) TimerEvent: {}
+[20.541857] (-) TimerEvent: {}
+[20.642032] (-) TimerEvent: {}
+[20.742210] (-) TimerEvent: {}
+[20.842391] (-) TimerEvent: {}
+[20.942575] (-) TimerEvent: {}
+[21.042759] (-) TimerEvent: {}
+[21.142933] (-) TimerEvent: {}
+[21.243108] (-) TimerEvent: {}
+[21.343315] (-) TimerEvent: {}
+[21.443561] (-) TimerEvent: {}
+[21.543754] (-) TimerEvent: {}
+[21.644011] (-) TimerEvent: {}
+[21.744286] (-) TimerEvent: {}
+[21.844550] (-) TimerEvent: {}
+[21.944857] (-) TimerEvent: {}
+[22.045128] (-) TimerEvent: {}
+[22.145384] (-) TimerEvent: {}
+[22.245646] (-) TimerEvent: {}
+[22.346008] (-) TimerEvent: {}
+[22.446272] (-) TimerEvent: {}
+[22.546526] (-) TimerEvent: {}
+[22.646816] (-) TimerEvent: {}
+[22.747010] (-) TimerEvent: {}
+[22.847212] (-) TimerEvent: {}
+[22.947426] (-) TimerEvent: {}
+[23.047649] (-) TimerEvent: {}
+[23.147936] (-) TimerEvent: {}
+[23.248157] (-) TimerEvent: {}
+[23.348353] (-) TimerEvent: {}
+[23.448565] (-) TimerEvent: {}
+[23.548776] (-) TimerEvent: {}
+[23.649037] (-) TimerEvent: {}
+[23.749300] (-) TimerEvent: {}
+[23.849568] (-) TimerEvent: {}
+[23.949799] (-) TimerEvent: {}
+[24.049987] (-) TimerEvent: {}
+[24.150226] (-) TimerEvent: {}
+[24.250516] (-) TimerEvent: {}
+[24.350750] (-) TimerEvent: {}
+[24.451013] (-) TimerEvent: {}
+[24.551275] (-) TimerEvent: {}
+[24.651514] (-) TimerEvent: {}
+[24.751786] (-) TimerEvent: {}
+[24.852028] (-) TimerEvent: {}
+[24.952256] (-) TimerEvent: {}
+[25.052497] (-) TimerEvent: {}
+[25.152753] (-) TimerEvent: {}
+[25.252964] (-) TimerEvent: {}
+[25.353211] (-) TimerEvent: {}
+[25.453482] (-) TimerEvent: {}
+[25.553787] (-) TimerEvent: {}
+[25.654048] (-) TimerEvent: {}
+[25.754248] (-) TimerEvent: {}
+[25.854484] (-) TimerEvent: {}
+[25.954784] (-) TimerEvent: {}
+[26.055080] (-) TimerEvent: {}
+[26.155359] (-) TimerEvent: {}
+[26.255661] (-) TimerEvent: {}
+[26.355912] (-) TimerEvent: {}
+[26.456173] (-) TimerEvent: {}
+[26.556384] (-) TimerEvent: {}
+[26.656596] (-) TimerEvent: {}
+[26.756798] (-) TimerEvent: {}
+[26.856995] (-) TimerEvent: {}
+[26.957182] (-) TimerEvent: {}
+[27.057400] (-) TimerEvent: {}
+[27.157620] (-) TimerEvent: {}
+[27.257858] (-) TimerEvent: {}
+[27.358102] (-) TimerEvent: {}
+[27.458341] (-) TimerEvent: {}
+[27.558563] (-) TimerEvent: {}
+[27.658772] (-) TimerEvent: {}
+[27.758983] (-) TimerEvent: {}
+[27.859236] (-) TimerEvent: {}
+[27.959449] (-) TimerEvent: {}
+[28.059640] (-) TimerEvent: {}
+[28.159830] (-) TimerEvent: {}
+[28.260051] (-) TimerEvent: {}
+[28.360284] (-) TimerEvent: {}
+[28.460474] (-) TimerEvent: {}
+[28.560663] (-) TimerEvent: {}
+[28.660903] (-) TimerEvent: {}
+[28.670736] (armrobot_visual_pick) StdoutLine: {'line': b'[100%] Linking CXX executable visual_pick_node\n'}
+[28.760996] (-) TimerEvent: {}
+[28.861194] (-) TimerEvent: {}
+[28.962630] (-) TimerEvent: {}
+[29.063057] (-) TimerEvent: {}
+[29.163274] (-) TimerEvent: {}
+[29.263531] (-) TimerEvent: {}
+[29.363800] (-) TimerEvent: {}
+[29.464039] (-) TimerEvent: {}
+[29.564256] (-) TimerEvent: {}
+[29.664473] (-) TimerEvent: {}
+[29.764716] (-) TimerEvent: {}
+[29.864946] (-) TimerEvent: {}
+[29.965169] (-) TimerEvent: {}
+[30.065358] (-) TimerEvent: {}
+[30.165631] (-) TimerEvent: {}
+[30.265944] (-) TimerEvent: {}
+[30.366209] (-) TimerEvent: {}
+[30.466401] (-) TimerEvent: {}
+[30.566588] (-) TimerEvent: {}
+[30.666773] (-) TimerEvent: {}
+[30.766945] (-) TimerEvent: {}
+[30.840262] (armrobot_visual_pick) StdoutLine: {'line': b'[100%] Built target visual_pick_node\n'}
+[30.851310] (armrobot_visual_pick) CommandEnded: {'returncode': 0}
+[30.852044] (armrobot_visual_pick) JobProgress: {'identifier': 'armrobot_visual_pick', 'progress': 'install'}
+[30.861300] (armrobot_visual_pick) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick'], 'cwd': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'robot'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"en-us","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/tcf.json","messagesFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/110a328ea54b42367b803ec53ee0bf52ef26b419/nls.messages.json","corruptMarkerFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"27dd23eddd2dec563c27c595086de776.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/tcf.json","_cacheRoot":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/110a328ea54b42367b803ec53ee0bf52ef26b419","_corruptedFile":"/home/robot/.config/Code/clp/27dd23eddd2dec563c27c595086de776.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '1'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-6e3c4ef9-1.13-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1149'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '1507'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4117'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('CODEX_TOOL_CALL_ID', 'exec-3f3411d6-2f3b-49e5-a6d4-6e1099e6163f'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'robot'), ('JOURNAL_STREAM', '8:8141'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'robot'), ('TERM', 'dumb'), ('GAZEBO_MODEL_PATH', ':/usr/share/gazebo/models:/usr/share/gazebo-11/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/bin'), ('SESSION_MANAGER', 'local/WP:@/tmp/.ICE-unix/1480,unix/WP:/tmp/.ICE-unix/1480'), ('CODEX_VERSION', '0.180.0-alpha.5.1'), ('CODEX_SESSION_ID', '01a29e7b-9f1a-7b73-860f-16bbab2509bc'), ('INVOCATION_ID', '78120a30a2054fc9908fc3179d4f5f28'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a29e7b-9f1a-7b73-860f-16bbab2509bc'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', ':/usr/share/gazebo:/usr/share/gazebo-11'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('VSCODE_CODE_CACHE_PATH', '/home/robot/.config/Code/CachedData/110a328ea54b42367b803ec53ee0bf52ef26b419'), ('GAZEBO_PLUGIN_PATH', ':/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CONDA_PREFIX', '/home/robot/miniforge3'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VSCODE_PID', '4117'), ('CMAKE_PREFIX_PATH', '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/opt/ros/humble')]), 'shell': False}
+[30.867028] (-) TimerEvent: {}
+[30.869756] (armrobot_visual_pick) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[30.870118] (armrobot_visual_pick) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[30.870361] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/lib/armrobot_visual_pick/visual_pick_node\n'}
+[30.870638] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/launch/visual_pick.launch.py\n'}
+[30.870812] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/rviz/visual_pick.rviz\n'}
+[30.870979] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/README.md\n'}
+[30.871125] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/ament_index/resource_index/package_run_dependencies/armrobot_visual_pick\n'}
+[30.871243] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/ament_index/resource_index/parent_prefix_path/armrobot_visual_pick\n'}
+[30.871366] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/environment/ament_prefix_path.sh\n'}
+[30.871469] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/environment/ament_prefix_path.dsv\n'}
+[30.871608] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/environment/path.sh\n'}
+[30.871736] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/environment/path.dsv\n'}
+[30.871925] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/local_setup.bash\n'}
+[30.872079] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/local_setup.sh\n'}
+[30.872166] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/local_setup.zsh\n'}
+[30.872327] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/local_setup.dsv\n'}
+[30.872436] (armrobot_visual_pick) StdoutLine: {'line': b'-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/package.dsv\n'}
+[30.881918] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/ament_index/resource_index/packages/armrobot_visual_pick\n'}
+[30.882154] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/cmake/armrobot_visual_pickConfig.cmake\n'}
+[30.882243] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/cmake/armrobot_visual_pickConfig-version.cmake\n'}
+[30.882367] (armrobot_visual_pick) StdoutLine: {'line': b'-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/package.xml\n'}
+[30.883917] (armrobot_visual_pick) CommandEnded: {'returncode': 0}
+[30.897782] (armrobot_visual_pick) JobEnded: {'identifier': 'armrobot_visual_pick', 'rc': 0}
+[30.898290] (-) EventReactorShutdown: {}

@@ -1,0 +1,162 @@
+Start testing: Dec 04 09:43 CST
+----------------------------------------------------------
+1/6 Testing: cppcheck
+1/6 Test: cppcheck
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/humble/bin/ament_cppcheck" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml" "--include_dirs" "/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place/include"
+Directory: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place
+"cppcheck" start time: Dec 04 09:43 CST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_cppcheck --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml --include_dirs /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place/include
+cppcheck 2.7 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml'
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"cppcheck" end time: Dec 04 09:43 CST
+"cppcheck" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: flake8
+2/6 Test: flake8
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_flake8/flake8.txt" "--command" "/opt/ros/humble/bin/ament_flake8" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml"
+Directory: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place
+"flake8" start time: Dec 04 09:43 CST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml
+
+2 files checked
+No problems found
+
+Checked files:
+
+* ./launch/pick_place.launch.py
+* ./launch/gazebo_pick_place.launch.py
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml'
+<end of output>
+Test time =   0.21 sec
+----------------------------------------------------------
+Test Passed.
+"flake8" end time: Dec 04 09:43 CST
+"flake8" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: lint_cmake
+3/6 Test: lint_cmake
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/humble/bin/ament_lint_cmake" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml"
+Directory: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place
+"lint_cmake" start time: Dec 04 09:43 CST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml
+
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml'
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"lint_cmake" end time: Dec 04 09:43 CST
+"lint_cmake" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/6 Testing: pep257
+4/6 Test: pep257
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_pep257/pep257.txt" "--command" "/opt/ros/humble/bin/ament_pep257" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml"
+Directory: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place
+"pep257" start time: Dec 04 09:43 CST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml
+checking ./launch/gazebo_pick_place.launch.py
+checking ./launch/pick_place.launch.py
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml'
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"pep257" end time: Dec 04 09:43 CST
+"pep257" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/6 Testing: uncrustify
+5/6 Test: uncrustify
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/humble/bin/ament_uncrustify" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml"
+Directory: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place
+"uncrustify" start time: Dec 04 09:43 CST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_uncrustify --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml
+No code style divergence in file 'include/armrobot_pick_place/gazebo_attachment_client.hpp'
+
+No code style divergence in file 'include/armrobot_pick_place/gripper_client.hpp'
+
+No code style divergence in file 'src/clients/gazebo_attachment_client.cpp'
+
+No code style divergence in file 'src/clients/gripper_client.cpp'
+
+No code style divergence in file 'src/nodes/pick_place_node.cpp'
+
+No code style divergence in file 'src/nodes/red_cube_detector_node.cpp'
+
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml'
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"uncrustify" end time: Dec 04 09:43 CST
+"uncrustify" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/6 Testing: xmllint
+6/6 Test: xmllint
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_xmllint/xmllint.txt" "--command" "/opt/ros/humble/bin/ament_xmllint" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml"
+Directory: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place
+"xmllint" start time: Dec 04 09:43 CST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_xmllint --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml
+File 'package.xml' is valid
+
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml'
+<end of output>
+Test time =   0.65 sec
+----------------------------------------------------------
+Test Passed.
+"xmllint" end time: Dec 04 09:43 CST
+"xmllint" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 04 09:43 CST
+
+cppcheck =   0.12 sec*proc
+
+flake8 =   0.21 sec*proc
+
+lint_cmake =   0.10 sec*proc
+
+linter =   1.39 sec*proc
+
+pep257 =   0.15 sec*proc
+
+uncrustify =   0.16 sec*proc
+
+xmllint =   0.65 sec*proc
+

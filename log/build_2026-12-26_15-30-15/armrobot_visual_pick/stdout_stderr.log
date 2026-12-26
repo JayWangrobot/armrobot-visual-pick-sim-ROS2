@@ -1,0 +1,500 @@
+-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found OpenCV: /usr (found version "4.5.4") found components: core imgproc 
+-- Found nlohmann_json: /usr/lib/cmake/nlohmann_json/nlohmann_jsonConfig.cmake (found version "3.10.5") 
+-- Found control_msgs: 4.9.0 (/opt/ros/humble/share/control_msgs/cmake)
+-- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found gazebo_msgs: 3.9.0 (/opt/ros/humble/share/gazebo_msgs/cmake)
+-- Found gazebo_model_attachment_plugin_msgs: 1.0.3 (/opt/ros/humble/share/gazebo_model_attachment_plugin_msgs/cmake)
+-- Found message_filters: 4.3.20 (/opt/ros/humble/share/message_filters/cmake)
+-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 1.3.6 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found moveit_core: 2.5.10 (/opt/ros/humble/share/moveit_core/cmake)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+-- Found tcb_span: 1.3.2 (/opt/ros/humble/share/tcb_span/cmake)
+-- Found rclcpp_lifecycle: 16.0.23 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+-- Found parameter_traits: 0.7.7 (/opt/ros/humble/share/parameter_traits/cmake)
+-- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found moveit_ros_planning_interface: 2.5.10 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick
+[ 50%] Building CXX object CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.o
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:53,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/synchronizer.h: In instantiation of ‘message_filters::Synchronizer<Policy>::Synchronizer(F0&, F1&, F2&) [with F0 = message_filters::sync_policies::ApproximateTime<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> > >; F1 = message_filters::Subscriber<sensor_msgs::msg::Image_<std::allocator<void> > >; F2 = message_filters::Subscriber<sensor_msgs::msg::Image_<std::allocator<void> > >; Policy = message_filters::sync_policies::ApproximateTime<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> > >]’:
+/usr/include/c++/11/bits/unique_ptr.h:962:30:   required from ‘typename std::_MakeUniq<_Tp>::__single_object std::make_unique(_Args&& ...) [with _Tp = message_filters::Synchronizer<message_filters::sync_policies::ApproximateTime<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> > > >; _Args = {message_filters::sync_policies::ApproximateTime<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> >, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType>&, message_filters::Subscriber<sensor_msgs::msg::Image_<std::allocator<void> >, rclcpp::Node>&, message_filters::Subscriber<sensor_msgs::msg::Image_<std::allocator<void> >, rclcpp::Node>&}; typename std::_MakeUniq<_Tp>::__single_object = std::unique_ptr<message_filters::Synchronizer<message_filters::sync_policies::ApproximateTime<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> > > > >]’
+/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:155:80:   required from here
+/opt/ros/humble/include/message_filters/message_filters/synchronizer.h:92:3: error: no matching function for call to ‘message_filters::sync_policies::ApproximateTime<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> > >::ApproximateTime()’
+   92 |   {
+      |   ^
+In file included from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:130:3: note: candidate: ‘message_filters::sync_policies::ApproximateTime<M0, M1, M2, M3, M4, M5, M6, M7, M8>::ApproximateTime(const message_filters::sync_policies::ApproximateTime<M0, M1, M2, M3, M4, M5, M6, M7, M8>&) [with M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  130 |   ApproximateTime(const ApproximateTime& e)
+      |   ^~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:130:3: note:   candidate expects 1 argument, 0 provided
+In file included from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:116:3: note: candidate: ‘message_filters::sync_policies::ApproximateTime<M0, M1, M2, M3, M4, M5, M6, M7, M8>::ApproximateTime(uint32_t) [with M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType; uint32_t = unsigned int]’
+  116 |   ApproximateTime(uint32_t queue_size)
+      |   ^~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:116:3: note:   candidate expects 1 argument, 0 provided
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h: In instantiation of ‘message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(C&) [with C = const {anonymous}::VisualPick::VisualPick(const SharedPtr&)::<lambda(const ConstSharedPtr&, const ConstSharedPtr&)>; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’:
+/opt/ros/humble/include/message_filters/message_filters/synchronizer.h:298:31:   required from ‘message_filters::Connection message_filters::Synchronizer<Policy>::registerCallback(const C&) [with C = {anonymous}::VisualPick::VisualPick(const SharedPtr&)::<lambda(const ConstSharedPtr&, const ConstSharedPtr&)>; Policy = message_filters::sync_policies::ApproximateTime<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> > >]’
+/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:156:36:   required from here
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: no matching function for call to ‘message_filters::Signal9<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> >, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType>::addCallback<const M0ConstPtr&, const M1ConstPtr&, const M2ConstPtr&, const M3ConstPtr&, const M4ConstPtr&, const M5ConstPtr&, const M6ConstPtr&, const M7ConstPtr&, const M8ConstPtr&>(std::_Bind_helper<false, const {anonymous}::VisualPick::VisualPick(const SharedPtr&)::<lambda(const ConstSharedPtr&, const ConstSharedPtr&)>&, const std::_Placeholder<1>&, const std::_Placeholder<2>&, const std::_Placeholder<3>&, const std::_Placeholder<4>&, const std::_Placeholder<5>&, const std::_Placeholder<6>&, const std::_Placeholder<7>&, const std::_Placeholder<8>&, const std::_Placeholder<9>&>::type)’
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:170:14: note: candidate: ‘message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(const std::function<void(P0, P1, P2, P3, P4, P5, P6, P7, P8)>&) [with P0 = const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&; P1 = const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&; P2 = const std::shared_ptr<const message_filters::NullType>&; P3 = const std::shared_ptr<const message_filters::NullType>&; P4 = const std::shared_ptr<const message_filters::NullType>&; P5 = const std::shared_ptr<const message_filters::NullType>&; P6 = const std::shared_ptr<const message_filters::NullType>&; P7 = const std::shared_ptr<const message_filters::NullType>&; P8 = const std::shared_ptr<const message_filters::NullType>&; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  170 |   Connection addCallback(const std::function<void(P0, P1, P2, P3, P4, P5, P6, P7, P8)>& callback)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:170:89: note:   no known conversion for argument 1 from ‘std::_Bind_helper<false, const {anonymous}::VisualPick::VisualPick(const SharedPtr&)::<lambda(const ConstSharedPtr&, const ConstSharedPtr&)>&, const std::_Placeholder<1>&, const std::_Placeholder<2>&, const std::_Placeholder<3>&, const std::_Placeholder<4>&, const std::_Placeholder<5>&, const std::_Placeholder<6>&, const std::_Placeholder<7>&, const std::_Placeholder<8>&, const std::_Placeholder<9>&>::type’ to ‘const std::function<void(const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&, const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&)>&’
+  170 |   Connection addCallback(const std::function<void(P0, P1, P2, P3, P4, P5, P6, P7, P8)>& callback)
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:180:14: note: candidate: ‘template<class P0, class P1> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1)) [with P0 = P0; P1 = P1; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  180 |   Connection addCallback(void(*callback)(P0, P1))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:180:14: note:   template argument deduction/substitution failed:
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 2)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:180:14: note: provided for ‘template<class P0, class P1> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1)) [with P0 = P0; P1 = P1; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  180 |   Connection addCallback(void(*callback)(P0, P1))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:186:14: note: candidate: ‘template<class P0, class P1, class P2> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2)) [with P0 = P0; P1 = P1; P2 = P2; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  186 |   Connection addCallback(void(*callback)(P0, P1, P2))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:186:14: note:   template argument deduction/substitution failed:
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 3)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:186:14: note: provided for ‘template<class P0, class P1, class P2> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2)) [with P0 = P0; P1 = P1; P2 = P2; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  186 |   Connection addCallback(void(*callback)(P0, P1, P2))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:192:14: note: candidate: ‘template<class P0, class P1, class P2, class P3> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  192 |   Connection addCallback(void(*callback)(P0, P1, P2, P3))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:192:14: note:   template argument deduction/substitution failed:
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 4)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:192:14: note: provided for ‘template<class P0, class P1, class P2, class P3> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  192 |   Connection addCallback(void(*callback)(P0, P1, P2, P3))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:198:14: note: candidate: ‘template<class P0, class P1, class P2, class P3, class P4> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3, P4)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  198 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:198:14: note:   template argument deduction/substitution failed:
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 5)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:198:14: note: provided for ‘template<class P0, class P1, class P2, class P3, class P4> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3, P4)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  198 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:204:14: note: candidate: ‘template<class P0, class P1, class P2, class P3, class P4, class P5> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3, P4, P5)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  204 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4, P5))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:204:14: note:   template argument deduction/substitution failed:
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 6)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:204:14: note: provided for ‘template<class P0, class P1, class P2, class P3, class P4, class P5> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3, P4, P5)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  204 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4, P5))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:210:14: note: candidate: ‘template<class P0, class P1, class P2, class P3, class P4, class P5, class P6> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3, P4, P5, P6)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; P6 = P6; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  210 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4, P5, P6))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:210:14: note:   template argument deduction/substitution failed:
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 7)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:210:14: note: provided for ‘template<class P0, class P1, class P2, class P3, class P4, class P5, class P6> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3, P4, P5, P6)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; P6 = P6; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  210 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4, P5, P6))
+      |              ^~~~~~~~~~~
+In file included from /opt/ros/humble/include/message_filters/message_filters/sync_policies/approximate_time.h:52,
+                 from /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:17:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:216:14: note: candidate: ‘template<class P0, class P1, class P2, class P3, class P4, class P5, class P6, class P7> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3, P4, P5, P6, P7)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; P6 = P6; P7 = P7; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  216 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4, P5, P6, P7))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:216:14: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 8)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:216:14: note: provided for ‘template<class P0, class P1, class P2, class P3, class P4, class P5, class P6, class P7> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3, P4, P5, P6, P7)) [with P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; P6 = P6; P7 = P7; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  216 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4, P5, P6, P7))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:222:14: note: candidate: ‘message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (*)(P0, P1, P2, P3, P4, P5, P6, P7, P8)) [with P0 = const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&; P1 = const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&; P2 = const std::shared_ptr<const message_filters::NullType>&; P3 = const std::shared_ptr<const message_filters::NullType>&; P4 = const std::shared_ptr<const message_filters::NullType>&; P5 = const std::shared_ptr<const message_filters::NullType>&; P6 = const std::shared_ptr<const message_filters::NullType>&; P7 = const std::shared_ptr<const message_filters::NullType>&; P8 = const std::shared_ptr<const message_filters::NullType>&; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  222 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4, P5, P6, P7, P8))
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:222:32: note:   no known conversion for argument 1 from ‘std::_Bind_helper<false, const {anonymous}::VisualPick::VisualPick(const SharedPtr&)::<lambda(const ConstSharedPtr&, const ConstSharedPtr&)>&, const std::_Placeholder<1>&, const std::_Placeholder<2>&, const std::_Placeholder<3>&, const std::_Placeholder<4>&, const std::_Placeholder<5>&, const std::_Placeholder<6>&, const std::_Placeholder<7>&, const std::_Placeholder<8>&, const std::_Placeholder<9>&>::type’ to ‘void (*)(const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&, const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&, const std::shared_ptr<const message_filters::NullType>&)’
+  222 |   Connection addCallback(void(*callback)(P0, P1, P2, P3, P4, P5, P6, P7, P8))
+      |                          ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:228:14: note: candidate: ‘template<class T, class P0, class P1> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1), T*) [with T = T; P0 = P0; P1 = P1; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  228 |   Connection addCallback(void(T::*callback)(P0, P1), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:228:14: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 3)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:228:14: note: provided for ‘template<class T, class P0, class P1> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1), T*) [with T = T; P0 = P0; P1 = P1; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  228 |   Connection addCallback(void(T::*callback)(P0, P1), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:234:14: note: candidate: ‘template<class T, class P0, class P1, class P2> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  234 |   Connection addCallback(void(T::*callback)(P0, P1, P2), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:234:14: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 4)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:234:14: note: provided for ‘template<class T, class P0, class P1, class P2> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  234 |   Connection addCallback(void(T::*callback)(P0, P1, P2), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:240:14: note: candidate: ‘template<class T, class P0, class P1, class P2, class P3> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2, P3), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; P3 = P3; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  240 |   Connection addCallback(void(T::*callback)(P0, P1, P2, P3), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:240:14: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 5)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:240:14: note: provided for ‘template<class T, class P0, class P1, class P2, class P3> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2, P3), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; P3 = P3; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  240 |   Connection addCallback(void(T::*callback)(P0, P1, P2, P3), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:246:14: note: candidate: ‘template<class T, class P0, class P1, class P2, class P3, class P4> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2, P3, P4), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  246 |   Connection addCallback(void(T::*callback)(P0, P1, P2, P3, P4), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:246:14: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 6)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:246:14: note: provided for ‘template<class T, class P0, class P1, class P2, class P3, class P4> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2, P3, P4), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  246 |   Connection addCallback(void(T::*callback)(P0, P1, P2, P3, P4), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:252:14: note: candidate: ‘template<class T, class P0, class P1, class P2, class P3, class P4, class P5> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2, P3, P4, P5), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  252 |   Connection addCallback(void(T::*callback)(P0, P1, P2, P3, P4, P5), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:252:14: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 7)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:252:14: note: provided for ‘template<class T, class P0, class P1, class P2, class P3, class P4, class P5> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2, P3, P4, P5), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  252 |   Connection addCallback(void(T::*callback)(P0, P1, P2, P3, P4, P5), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:258:14: note: candidate: ‘template<class T, class P0, class P1, class P2, class P3, class P4, class P5, class P6> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2, P3, P4, P5, P6), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; P6 = P6; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  258 |   Connection addCallback(void(T::*callback)(P0, P1, P2, P3, P4, P5, P6), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:258:14: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 8)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:258:14: note: provided for ‘template<class T, class P0, class P1, class P2, class P3, class P4, class P5, class P6> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2, P3, P4, P5, P6), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; P6 = P6; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  258 |   Connection addCallback(void(T::*callback)(P0, P1, P2, P3, P4, P5, P6), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:264:14: note: candidate: ‘template<class T, class P0, class P1, class P2, class P3, class P4, class P5, class P6, class P7> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(void (T::*)(P0, P1, P2, P3, P4, P5, P6, P7), T*) [with T = T; P0 = P0; P1 = P1; P2 = P2; P3 = P3; P4 = P4; P5 = P5; P6 = P6; P7 = P7; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  264 |   Connection addCallback(void(T::*callback)(P0, P1, P2, P3, P4, P5, P6, P7), T* t)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:264:14: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h: In substitution of ‘template<class T, class P0, class P1, class P2, class P3, class P4, class P5, class P6, class P7> message_filters::Connection message_filters::Signal9<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> >, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType, message_filters::NullType>::addCallback<T, P0, P1, P2, P3, P4, P5, P6, P7>(void (T::*)(P0, P1, P2, P3, P4, P5, P6, P7), T*) [with T = const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&; P0 = const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&; P1 = const std::shared_ptr<const message_filters::NullType>&; P2 = const std::shared_ptr<const message_filters::NullType>&; P3 = const std::shared_ptr<const message_filters::NullType>&; P4 = const std::shared_ptr<const message_filters::NullType>&; P5 = const std::shared_ptr<const message_filters::NullType>&; P6 = const std::shared_ptr<const message_filters::NullType>&; P7 = const std::shared_ptr<const message_filters::NullType>&]’:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40:   required from ‘message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(C&) [with C = const {anonymous}::VisualPick::VisualPick(const SharedPtr&)::<lambda(const ConstSharedPtr&, const ConstSharedPtr&)>; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+/opt/ros/humble/include/message_filters/message_filters/synchronizer.h:298:31:   required from ‘message_filters::Connection message_filters::Synchronizer<Policy>::registerCallback(const C&) [with C = {anonymous}::VisualPick::VisualPick(const SharedPtr&)::<lambda(const ConstSharedPtr&, const ConstSharedPtr&)>; Policy = message_filters::sync_policies::ApproximateTime<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> > >]’
+/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:156:36:   required from here
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:264:14: error: forming pointer to reference type ‘const std::shared_ptr<const sensor_msgs::msg::Image_<std::allocator<void> > >&’
+/opt/ros/humble/include/message_filters/message_filters/signal9.h: In instantiation of ‘message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(C&) [with C = const {anonymous}::VisualPick::VisualPick(const SharedPtr&)::<lambda(const ConstSharedPtr&, const ConstSharedPtr&)>; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’:
+/opt/ros/humble/include/message_filters/message_filters/synchronizer.h:298:31:   required from ‘message_filters::Connection message_filters::Synchronizer<Policy>::registerCallback(const C&) [with C = {anonymous}::VisualPick::VisualPick(const SharedPtr&)::<lambda(const ConstSharedPtr&, const ConstSharedPtr&)>; Policy = message_filters::sync_policies::ApproximateTime<sensor_msgs::msg::Image_<std::allocator<void> >, sensor_msgs::msg::Image_<std::allocator<void> > >]’
+/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp:156:36:   required from here
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:270:14: note: candidate: ‘template<class C> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(C&) [with C = C; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  270 |   Connection addCallback( C& callback)
+      |              ^~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:270:14: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:280:40: error: wrong number of template arguments (9, should be 1)
+  272 |     return addCallback<const M0ConstPtr&,
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  273 |                      const M1ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  274 |                      const M2ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  275 |                      const M3ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  276 |                      const M4ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  277 |                      const M5ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  278 |                      const M6ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  279 |                      const M7ConstPtr&,
+      |                      ~~~~~~~~~~~~~~~~~~ 
+  280 |                      const M8ConstPtr&>(std::bind(callback, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3, std::placeholders::_4, std::placeholders::_5, std::placeholders::_6, std::placeholders::_7, std::placeholders::_8, std::placeholders::_9));
+      |                      ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/message_filters/message_filters/signal9.h:270:14: note: provided for ‘template<class C> message_filters::Connection message_filters::Signal9<M0, M1, M2, M3, M4, M5, M6, M7, M8>::addCallback(C&) [with C = C; M0 = sensor_msgs::msg::Image_<std::allocator<void> >; M1 = sensor_msgs::msg::Image_<std::allocator<void> >; M2 = message_filters::NullType; M3 = message_filters::NullType; M4 = message_filters::NullType; M5 = message_filters::NullType; M6 = message_filters::NullType; M7 = message_filters::NullType; M8 = message_filters::NullType]’
+  270 |   Connection addCallback( C& callback)
+      |              ^~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/visual_pick_node.dir/build.make:76: CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/visual_pick_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

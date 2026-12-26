@@ -1,0 +1,10 @@
+timestamp: 20261226_134931_887
+image_file: camera_20261226_134931_887.png
+width: 640
+height: 480
+shoulder_pan_joint: -0.351175081
+shoulder_lift_joint: -0.907059387
+elbow_joint: 0.765607067
+wrist_1_joint: -0.858615443
+wrist_2_joint: -1.351219975
+wrist_3_joint: -0.532976438

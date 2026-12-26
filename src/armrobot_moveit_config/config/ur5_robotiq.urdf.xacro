@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="ur5_robotiq">
+    <!--
+      这是 MoveIt 的“纯 RViz 演示入口”，由 demo.launch.py 展开。
+
+      它与 armrobot_description/urdf/ur5_robotiq.urdf.xacro 的关系是：
+        - 原始组合模型：只提供 UR5、夹爪、相机的 link、joint、碰撞模型；
+        - 本文件：关闭原始模型的 ros2_control，并额外加入 MoveIt 演示专用 FakeSystem。
+
+      因此 demo.launch.py 不会启动 Gazebo，也不会连接 Gazebo 里的 arm_controller。
+      RViz 中点击 Execute 时，运动的是 FakeSystem 发布的关节状态，供学习规划流程使用。
+      真正控制 Gazebo 时，应另写 gazebo_moveit.launch.py，而不是复用本演示入口。
+    -->
+
+    <!--
+      原始 UR 宏需要的初始姿态文件：格式为“关节名: 弧度值”。
+      必须使用包路径而不是相对路径，否则被 include 的 ur_description 可能在其 urdf/
+      目录中错误查找该文件，导致此前的 FileNotFoundError。
+    -->
+    <xacro:arg name="initial_positions_file"
+               default="$(find armrobot_description)/config/initial_positions.yaml" />
+
+    <!--
+      Setup Assistant 生成的 FakeSystem 使用另一份 YAML，格式为：
+        initial_positions:
+          joint_name: value
+      与原始 UR 宏的格式不同，所以专门使用不同的参数名，不能共用上面的文件。
+    -->
+    <xacro:arg name="fake_initial_positions_file"
+               default="$(find armrobot_moveit_config)/config/initial_positions.yaml" />
+
+    <!--
+      下列值会传递到被 include 的组合模型及其上游 UR/Robotiq 宏：
+        sim_gazebo=false：不生成 Gazebo 相机和仿真插件；
+        generate_ros2_control_tag=false：不生成 UR 原始 ros2_control 系统；
+        include_gripper_ros2_control=false：不生成 Robotiq 原始 ros2_control 系统。
+      原始控制接口必须关闭，否则同一关节会同时被原始硬件系统与 FakeSystem 声明。
+    -->
+    <xacro:arg name="sim_gazebo" default="false" />
+    <xacro:arg name="generate_ros2_control_tag" default="false" />
+    <xacro:arg name="include_gripper_ros2_control" default="false" />
+
+    <!-- 导入组合模型的几何、运动学链和碰撞模型。 -->
+    <xacro:include filename="$(find armrobot_description)/urdf/ur5_robotiq.urdf.xacro" />
+
+    <!-- 导入并实例化 MoveIt 演示专用的虚拟 ros2_control 硬件系统。 -->
+    <xacro:include filename="ur5_robotiq.ros2_control.xacro" />
+    <xacro:ur5_robotiq_ros2_control
+        name="FakeSystem"
+        initial_positions_file="$(arg fake_initial_positions_file)" />
+
+</robot>

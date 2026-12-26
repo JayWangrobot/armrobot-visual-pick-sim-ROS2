@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/PKG-INFO
+writing dependency_links to ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/dependency_links.txt
+writing entry points to ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/entry_points.txt
+writing requirements to ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/requires.txt
+writing top-level names to ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/top_level.txt
+reading manifest file '../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/SOURCES.txt'
+writing manifest file '../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/SOURCES.txt'
+running build
+running build_py
+copying armrobot_debug_ui/armrobot_debug_ui.py -> /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build/lib/armrobot_debug_ui
+running install
+running install_lib
+copying /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build/lib/armrobot_debug_ui/armrobot_debug_ui.py -> /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui
+byte-compiling /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui/armrobot_debug_ui.py to armrobot_debug_ui.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info to /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui-0.0.0-py3.10.egg-info
+running install_scripts
+Installing armrobot_debug_ui script to /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/armrobot_debug_ui
+writing list of installed files to '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/install.log'

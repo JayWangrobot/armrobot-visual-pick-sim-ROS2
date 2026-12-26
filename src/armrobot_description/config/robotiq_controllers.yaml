@@ -1,0 +1,88 @@
+# UR5 + Robotiq 2F-85 仿真控制器配置（Gazebo Classic + gazebo_ros2_control）
+#
+# 这个文件同时给机械臂和夹爪用，所以名字叫 robotiq_controllers 有点窄，
+# 但它就是 gazebo_sim.launch.py 里 controllers_file 指向的那份。
+#
+# 只保留仿真真正要用的 4 个控制器。上游 ur_controllers.yaml 里的
+# io_and_status_controller / speed_scaling_state_broadcaster /
+# force_torque_sensor_broadcaster / scaled_joint_trajectory_controller 都是给
+# 真机 UR 驱动用的，这里不需要，定义了反而干扰排查。
+#
+# 注意：夹爪在 Gazebo Classic 下不能用 <mimic>（sdformat9 根本不认识这个标签），
+# 所以 6 个关节全部由 gripper_controller 显式控制，倍率如下：
+#   left_knuckle        = q      （主动）
+#   right_knuckle       = -q
+#   left_inner_knuckle  = q
+#   right_inner_knuckle = -q
+#   left_finger_tip     = -q
+#   right_finger_tip    = q
+# 发目标时必须 6 个一起给，而且要保持这个比例，否则手指会互相打架。
+
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz，与 Gazebo 物理步长匹配
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    gripper_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+arm_controller:
+  ros__parameters:
+    joints:
+      - shoulder_pan_joint
+      - shoulder_lift_joint
+      - elbow_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - wrist_3_joint
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    state_publish_rate: 100.0
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: false
+    constraints:
+      stopped_velocity_tolerance: 0.2
+      goal_time: 0.0
+      shoulder_pan_joint: { trajectory: 0.2, goal: 0.1 }
+      shoulder_lift_joint: { trajectory: 0.2, goal: 0.1 }
+      elbow_joint: { trajectory: 0.2, goal: 0.1 }
+      wrist_1_joint: { trajectory: 0.2, goal: 0.1 }
+      wrist_2_joint: { trajectory: 0.2, goal: 0.1 }
+      wrist_3_joint: { trajectory: 0.2, goal: 0.1 }
+
+
+gripper_controller:
+  ros__parameters:
+    joints:
+      - robotiq_85_left_knuckle_joint
+      - robotiq_85_right_knuckle_joint
+      - robotiq_85_left_inner_knuckle_joint
+      - robotiq_85_right_inner_knuckle_joint
+      - robotiq_85_left_finger_tip_joint
+      - robotiq_85_right_finger_tip_joint
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: false
+    constraints:
+      stopped_velocity_tolerance: 0.2
+      goal_time: 1.0
+      robotiq_85_left_knuckle_joint: { trajectory: 0.2, goal: 0.2 }
+      robotiq_85_right_knuckle_joint: { trajectory: 0.2, goal: 0.2 }
+      robotiq_85_left_inner_knuckle_joint: { trajectory: 0.2, goal: 0.2 }
+      robotiq_85_right_inner_knuckle_joint: { trajectory: 0.2, goal: 0.2 }
+      robotiq_85_left_finger_tip_joint: { trajectory: 0.2, goal: 0.2 }
+      robotiq_85_right_finger_tip_joint: { trajectory: 0.2, goal: 0.2 }

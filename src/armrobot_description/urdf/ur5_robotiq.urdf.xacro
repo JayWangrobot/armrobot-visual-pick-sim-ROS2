@@ -1,0 +1,133 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://wiki.ros.org/xacro" name="ur5_robotiq">
+  <!-- ================= 顶层启动参数 =================
+       本文件既可被 ros2 launch 间接加载，也可由 xacro 单独展开。所有可由启动文件覆盖的
+       配置都集中定义为 xacro 参数，并必须以 $(arg 参数名) 的形式读取；${参数名} 用于
+       读取 xacro property，误用会导致“name ... is not defined”之类的展开错误。
+       参数必须位于 include 之前：被导入文件也可能定义相同参数，而 xacro 对参数采用
+       “先声明者保留”的规则。本文件先声明，才能确保外部传入的配置会传递给 UR 和夹爪宏。 -->
+  <!-- 机械臂实例名称；主要供 UR 宏生成 ros2_control、控制器等资源名称时使用。 -->
+  <xacro:arg name="name" default="ur5"/>
+  <!-- UR 机械臂型号；决定 UR 描述包选择的尺寸、关节极限和标定参数。 -->
+  <xacro:arg name="ur_type" default="ur5"/>
+  <!-- TF 坐标系名称前缀；多台机械臂共用同一 ROS 图时可用此前缀避免 frame 重名。 -->
+  <xacro:arg name="tf_prefix" default=""/>
+  <!-- 是否使用假硬件接口；true 时不连接真实 UR 控制柜，适用于规划和非 Gazebo 调试。 -->
+  <xacro:arg name="use_fake_hardware" default="false"/>
+  <!-- 是否生成 Gazebo Classic 仿真相关标签和 ros2_control 仿真插件配置。 -->
+  <xacro:arg name="sim_gazebo" default="false"/>
+  <!-- 仿真控制器 YAML 文件路径；由 UR 描述宏传给仿真控制系统。空字符串表示不额外指定。 -->
+  <xacro:arg name="simulation_controllers" default=""/>
+  <!-- Robotiq 夹爪串口设备；仅在连接实体夹爪且未使用假硬件时生效。 -->
+  <xacro:arg name="com_port" default="/dev/ttyUSB0"/>
+  <!-- 是否为夹爪生成 ros2_control 接口；纯视觉模型或由其他系统控制夹爪时可关闭。 -->
+  <xacro:arg name="include_gripper_ros2_control" default="true"/>
+  <!-- 夹爪「闭合」对应的主动关节角度。默认值跟 robotiq_2f_85_macro 保持一致。
+       仿真里 gazebo_sim.launch.py 会覆盖成 0.0，原因见那个文件的注释：
+       Gazebo Classic 没有 <mimic>，6 个关节各自独立，跟随关节的初值由
+       initial_value 按倍率算出来，只有 0.0 能和它们默认的 0 对得上。 -->
+  <xacro:arg name="gripper_closed_position" default="0.7929"/>
+
+  <!-- ================= 导入 UR 机械臂描述 =================
+       ur.urdf.xacro 是完整的入口文件，而不是仅声明宏的库文件。它自己已经完成了：
+         - include ur_macro.xacro
+         - 创建 world link
+         - 内部调用一次 xacro:ur_robot（parent="world"，origin 为单位阵）
+         - 在 sim_gazebo:=true 时注入 libgazebo_ros2_control.so 插件
+       因此本文件不能再次创建 <link name="world"/>、调用 xacro:ur_robot 或添加同一
+       Gazebo 控制插件；否则生成的 URDF 会含有重名 link 或重复插件，urdfdom 会报错。 -->
+  <xacro:include filename="$(find ur_description)/urdf/ur.urdf.xacro"/>
+
+  <!-- ================= 导入 Robotiq 夹爪宏库 =================
+       下列文件只提供可复用的 xacro 宏，导入本身不会创建 link、joint 或控制接口；
+       因而仍需在后文显式调用转接件宏与夹爪宏，才能将夹爪加入机器人模型。 -->
+  <!-- 从 UR 法兰盘到 Robotiq 安装面的刚性转接件，负责两种机械接口之间的坐标连接。 -->
+  <xacro:include filename="$(find robotiq_description)/urdf/ur_to_robotiq_adapter.urdf.xacro"/>
+  <!-- Robotiq 2F-85 夹爪本体宏，其中还包含可选的 2F-85 ros2_control 描述。 -->
+  <xacro:include filename="$(find robotiq_description)/urdf/robotiq_2f_85_macro.urdf.xacro"/>
+  <!-- 腕部 RGB-D 相机宏：挂在夹爪安装链上，使 RGB/深度视角随末端移动。 -->
+  <xacro:include filename="$(find armrobot_description)/urdf/depth_camera.urdf.xacro"/>
+
+  <!-- ================= 机械臂末端、转接件与夹爪的挂接关系 =================
+       连接链为 flange -> 转接件 -> robotiq_parent_link -> 夹爪本体。parent 指向 UR 宏
+       已创建的法兰坐标系；tf_prefix 为空时其名称为 "flange"。转接件新建的
+       robotiq_parent_link 将作为夹爪和腕部相机共同的上游坐标系。 -->
+  <xacro:ur_to_robotiq
+    prefix=""
+    parent="$(arg tf_prefix)flange"
+    child="robotiq_parent_link"
+  />
+
+  <!-- 实例化夹爪模型，并将启动参数透传给硬件、仿真和夹爪闭合位置配置。原点为零表示
+       夹爪宏定义的安装姿态直接相对 robotiq_parent_link 生效，无额外平移或旋转。 -->
+  <xacro:robotiq_gripper
+    name="RobotiqGripperHardwareInterface"
+    prefix=""
+    parent="robotiq_parent_link"
+    use_fake_hardware="$(arg use_fake_hardware)"
+    sim_gazebo="$(arg sim_gazebo)"
+    include_ros2_control="$(arg include_gripper_ros2_control)"
+    com_port="$(arg com_port)"
+    gripper_closed_position="$(arg gripper_closed_position)"
+  >
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:robotiq_gripper>
+
+  <!-- 抓取附着服务会按名称操作 robotiq_85_base_joint 对应的链接。Gazebo Classic 将
+       URDF 转为 SDF 时通常会合并固定关节；保留该关节可避免它被并入 wrist_3_link，
+       从而保证附着服务仍能找到正确的夹爪基座链接。 -->
+  <xacro:if value="$(arg sim_gazebo)">
+    <gazebo reference="robotiq_85_base_joint">
+      <preserveFixedJoint>true</preserveFixedJoint>
+    </gazebo>
+  </xacro:if>
+
+  <!-- 抓取附着插件按两个 link 的原点对齐物体。此处专门建立一个位于两指夹持中心的
+       轻量级固定链接，而非直接使用夹爪掌心原点；这样被抓取的方块会落在手指之间，
+       不会与夹爪本体相交。质量和惯量设为极小的非零值，以满足 URDF 惯性参数要求，
+       同时尽量不影响仿真动力学。 -->
+  <link name="grasp_attachment_link">
+    <inertial>
+      <mass value="0.001"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="grasp_attachment_joint" type="fixed">
+    <parent link="robotiq_85_base_link"/>
+    <child link="grasp_attachment_link"/>
+    <!-- 50 mm 开口时，指垫平面中心约在夹爪基座 Z=0.141 m。
+         Y 为左右内侧指垫中心的平均值，X 位于两指中间。 -->
+    <origin xyz="0 -0.000375 0.141" rpy="0 0 0"/>
+  </joint>
+  <!-- 与上方相同：仅在 Gazebo 仿真中保留附着关节，确保插件可通过该 joint/link 定位。 -->
+  <xacro:if value="$(arg sim_gazebo)">
+    <gazebo reference="grasp_attachment_joint">
+      <preserveFixedJoint>true</preserveFixedJoint>
+    </gazebo>
+    <!-- Gazebo 的 URDF 转换会忽略 collision 内的 SDF surface 标签。
+         在 Gazebo 扩展中明确设置两侧指垫的摩擦与接触参数。 -->
+    <gazebo reference="robotiq_85_left_finger_tip_link">
+      <mu1>4.0</mu1>
+      <mu2>4.0</mu2>
+      <kp>100000.0</kp>
+      <kd>10.0</kd>
+      <maxVel>0.03</maxVel>
+      <minDepth>0.0005</minDepth>
+    </gazebo>
+    <gazebo reference="robotiq_85_right_finger_tip_link">
+      <mu1>4.0</mu1>
+      <mu2>4.0</mu2>
+      <kp>100000.0</kp>
+      <kd>10.0</kd>
+      <maxVel>0.03</maxVel>
+      <minDepth>0.0005</minDepth>
+    </gazebo>
+  </xacro:if>
+
+  <!-- 将 RGB-D 相机固定在转接件坐标系，使彩色图像、深度图和相机 TF 始终随末端执行器运动。 -->
+  <xacro:wrist_depth_camera
+    name="wrist_depth_camera"
+    parent="robotiq_parent_link"
+    sim_gazebo="$(arg sim_gazebo)"
+  />
+</robot>

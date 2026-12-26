@@ -1,0 +1,32 @@
+[0.527s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui': PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build
+[0.738s] running develop
+[0.879s] Removing /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot-debug-ui.egg-link (link to .)
+[0.906s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui' returned '0': PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build
+[0.908s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_debug_ui': PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/armrobot_debug_ui build --build-base /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build install --record /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/install.log --install-scripts $base/lib/armrobot_debug_ui --single-version-externally-managed install_data --force
+[1.113s] running egg_info
+[1.114s] writing ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/PKG-INFO
+[1.114s] writing dependency_links to ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/dependency_links.txt
+[1.114s] writing entry points to ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/entry_points.txt
+[1.114s] writing requirements to ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/requires.txt
+[1.114s] writing top-level names to ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/top_level.txt
+[1.116s] reading manifest file '../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/SOURCES.txt'
+[1.117s] writing manifest file '../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/SOURCES.txt'
+[1.117s] running build
+[1.117s] running build_py
+[1.117s] running install
+[1.117s] running install_lib
+[1.119s] creating /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui
+[1.119s] copying /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build/lib/armrobot_debug_ui/__init__.py -> /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui
+[1.119s] copying /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build/lib/armrobot_debug_ui/armrobot_debug_ui.py -> /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui
+[1.119s] byte-compiling /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui/__init__.py to __init__.cpython-310.pyc
+[1.120s] byte-compiling /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui/armrobot_debug_ui.py to armrobot_debug_ui.cpython-310.pyc
+[1.121s] running install_data
+[1.121s] copying resource/armrobot_debug_ui -> /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/ament_index/resource_index/packages
+[1.121s] copying package.xml -> /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui
+[1.121s] copying launch/debug_ui.launch.py -> /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/launch
+[1.121s] running install_egg_info
+[1.123s] Copying ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info to /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui-0.0.0-py3.10.egg-info
+[1.124s] running install_scripts
+[1.140s] Installing armrobot_debug_ui script to /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/armrobot_debug_ui
+[1.140s] writing list of installed files to '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/install.log'
+[1.164s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_debug_ui' returned '0': PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/armrobot_debug_ui build --build-base /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build install --record /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/install.log --install-scripts $base/lib/armrobot_debug_ui --single-version-externally-managed install_data --force

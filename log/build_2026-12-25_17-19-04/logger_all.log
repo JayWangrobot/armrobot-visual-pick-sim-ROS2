@@ -1,0 +1,681 @@
+[0.089s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.089s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=['ur_description'], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x755738a6d480>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x755738b62b60>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x755738b62b60>>)
+[0.234s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.234s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.234s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.234s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.234s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.234s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.234s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/robot/find_job/ROS2_learning/robot_3d'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ros'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['cmake', 'python']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'cmake'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['python_setup_py']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python_setup_py'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ros'
+[0.248s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Description' with type 'ros.ament_cmake' and name 'ur_description'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_bringup) by extension 'ignore'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_bringup) by extension 'ignore_ament_install'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_bringup) by extensions ['colcon_pkg']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_bringup) by extension 'colcon_pkg'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_bringup) by extensions ['colcon_meta']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_bringup) by extension 'colcon_meta'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_bringup) by extensions ['ros']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_bringup) by extension 'ros'
+[0.249s] DEBUG:colcon.colcon_core.package_identification:Package 'src/armrobot_bringup' with type 'ros.ament_cmake' and name 'armrobot_bringup'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_debug_ui) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_debug_ui) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_debug_ui) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_debug_ui) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_debug_ui) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_debug_ui) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_debug_ui) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_debug_ui) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_debug_ui) by extension 'ros'
+[0.250s] DEBUG:colcon.colcon_core.package_identification:Package 'src/armrobot_debug_ui' with type 'ros.ament_python' and name 'armrobot_debug_ui'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_description) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_description) by extension 'ignore_ament_install'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_description) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_description) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_description) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_description) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_description) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_description) by extension 'ros'
+[0.251s] DEBUG:colcon.colcon_core.package_identification:Package 'src/armrobot_description' with type 'ros.ament_cmake' and name 'armrobot_description'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_handeye_calibration) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_handeye_calibration) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_handeye_calibration) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_handeye_calibration) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_handeye_calibration) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_handeye_calibration) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_handeye_calibration) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_handeye_calibration) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_handeye_calibration) by extension 'ros'
+[0.251s] DEBUG:colcon.colcon_core.package_identification:Package 'src/armrobot_handeye_calibration' with type 'ros.ament_cmake' and name 'armrobot_handeye_calibration'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_motion) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_motion) by extension 'ignore'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_motion) by extension 'ignore_ament_install'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_motion) by extensions ['colcon_pkg']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_motion) by extension 'colcon_pkg'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_motion) by extensions ['colcon_meta']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_motion) by extension 'colcon_meta'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_motion) by extensions ['ros']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_motion) by extension 'ros'
+[0.252s] DEBUG:colcon.colcon_core.package_identification:Package 'src/armrobot_motion' with type 'ros.ament_cmake' and name 'armrobot_motion'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_moveit_config) by extension 'ignore'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_moveit_config) by extension 'ignore_ament_install'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_moveit_config) by extensions ['colcon_pkg']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_moveit_config) by extension 'colcon_pkg'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_moveit_config) by extensions ['colcon_meta']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_moveit_config) by extension 'colcon_meta'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_moveit_config) by extensions ['ros']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_moveit_config) by extension 'ros'
+[0.253s] DEBUG:colcon.colcon_core.package_identification:Package 'src/armrobot_moveit_config' with type 'ros.ament_cmake' and name 'armrobot_moveit_config'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_planning_scene) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_planning_scene) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_planning_scene) by extension 'ignore_ament_install'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_planning_scene) by extensions ['colcon_pkg']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_planning_scene) by extension 'colcon_pkg'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_planning_scene) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_planning_scene) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_planning_scene) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/armrobot_planning_scene) by extension 'ros'
+[0.254s] DEBUG:colcon.colcon_core.package_identification:Package 'src/armrobot_planning_scene' with type 'ros.ament_cmake' and name 'armrobot_planning_scene'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extension 'ignore'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extension 'ignore_ament_install'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extensions ['colcon_pkg']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extension 'colcon_pkg'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extensions ['colcon_meta']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extension 'colcon_meta'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extensions ['ros']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extension 'ros'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extensions ['cmake', 'python']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extension 'cmake'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extension 'python'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extensions ['python_setup_py']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper) by extension 'python_setup_py'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper/robotiq_description) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper/robotiq_description) by extension 'ignore'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper/robotiq_description) by extension 'ignore_ament_install'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper/robotiq_description) by extensions ['colcon_pkg']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper/robotiq_description) by extension 'colcon_pkg'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper/robotiq_description) by extensions ['colcon_meta']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper/robotiq_description) by extension 'colcon_meta'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper/robotiq_description) by extensions ['ros']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotiq_gripper/robotiq_description) by extension 'ros'
+[0.256s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_robotiq_gripper/robotiq_description' with type 'ros.ament_cmake' and name 'robotiq_description'
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.288s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/robot/find_job/ROS2_learning/robot_3d/install
+[0.290s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 435 installed packages in /opt/ros/humble
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_motion' build argument 'cmake_args' from command line to 'None'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_motion' build argument 'cmake_target' from command line to 'None'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_motion' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_motion' build argument 'cmake_clean_cache' from command line to 'False'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_motion' build argument 'cmake_clean_first' from command line to 'False'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_motion' build argument 'cmake_force_configure' from command line to 'False'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_motion' build argument 'ament_cmake_args' from command line to 'None'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_motion' build argument 'catkin_cmake_args' from command line to 'None'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_motion' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.336s] DEBUG:colcon.colcon_core.verb:Building package 'armrobot_motion' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_motion', 'symlink_install': False, 'test_result_base': None}
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_planning_scene' build argument 'cmake_args' from command line to 'None'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_planning_scene' build argument 'cmake_target' from command line to 'None'
+[0.336s] Level 5:colcon.colcon_core.verb:set package 'armrobot_planning_scene' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'armrobot_planning_scene' build argument 'cmake_clean_cache' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'armrobot_planning_scene' build argument 'cmake_clean_first' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'armrobot_planning_scene' build argument 'cmake_force_configure' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'armrobot_planning_scene' build argument 'ament_cmake_args' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'armrobot_planning_scene' build argument 'catkin_cmake_args' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'armrobot_planning_scene' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.337s] DEBUG:colcon.colcon_core.verb:Building package 'armrobot_planning_scene' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_planning_scene', 'symlink_install': False, 'test_result_base': None}
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'robotiq_description' build argument 'cmake_args' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'robotiq_description' build argument 'cmake_target' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'robotiq_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'robotiq_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'robotiq_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'robotiq_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'robotiq_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'robotiq_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'robotiq_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.337s] DEBUG:colcon.colcon_core.verb:Building package 'robotiq_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/robot_3d/src/ros2_robotiq_gripper/robotiq_description', 'symlink_install': False, 'test_result_base': None}
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_args' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target' from command line to 'None'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.337s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.338s] DEBUG:colcon.colcon_core.verb:Building package 'ur_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description', 'symlink_install': False, 'test_result_base': None}
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_description' build argument 'cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_description' build argument 'cmake_target' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.338s] DEBUG:colcon.colcon_core.verb:Building package 'armrobot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_description', 'symlink_install': False, 'test_result_base': None}
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_moveit_config' build argument 'cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_moveit_config' build argument 'cmake_target' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_moveit_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_moveit_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_moveit_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_moveit_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_moveit_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_moveit_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.338s] Level 5:colcon.colcon_core.verb:set package 'armrobot_moveit_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.338s] DEBUG:colcon.colcon_core.verb:Building package 'armrobot_moveit_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_moveit_config', 'symlink_install': False, 'test_result_base': None}
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_bringup' build argument 'cmake_args' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_bringup' build argument 'cmake_target' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.339s] DEBUG:colcon.colcon_core.verb:Building package 'armrobot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_handeye_calibration' build argument 'cmake_args' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_handeye_calibration' build argument 'cmake_target' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_handeye_calibration' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_handeye_calibration' build argument 'cmake_clean_cache' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_handeye_calibration' build argument 'cmake_clean_first' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_handeye_calibration' build argument 'cmake_force_configure' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_handeye_calibration' build argument 'ament_cmake_args' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_handeye_calibration' build argument 'catkin_cmake_args' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'armrobot_handeye_calibration' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.339s] DEBUG:colcon.colcon_core.verb:Building package 'armrobot_handeye_calibration' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_handeye_calibration', 'symlink_install': False, 'test_result_base': None}
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'armrobot_debug_ui' build argument 'cmake_args' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'armrobot_debug_ui' build argument 'cmake_target' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'armrobot_debug_ui' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'armrobot_debug_ui' build argument 'cmake_clean_cache' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'armrobot_debug_ui' build argument 'cmake_clean_first' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'armrobot_debug_ui' build argument 'cmake_force_configure' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'armrobot_debug_ui' build argument 'ament_cmake_args' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'armrobot_debug_ui' build argument 'catkin_cmake_args' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'armrobot_debug_ui' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.340s] DEBUG:colcon.colcon_core.verb:Building package 'armrobot_debug_ui' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_debug_ui', 'symlink_install': False, 'test_result_base': None}
+[0.340s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.341s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.341s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_planning_scene' with build type 'ament_cmake'
+[0.341s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_planning_scene'
+[0.343s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.343s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.343s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.347s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/robot_3d/src/ros2_robotiq_gripper/robotiq_description' with build type 'ament_cmake'
+[0.347s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/robot_3d/src/ros2_robotiq_gripper/robotiq_description'
+[0.347s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.347s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.351s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description' with build type 'ament_cmake'
+[0.351s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description'
+[0.351s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.351s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.355s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_motion' with build type 'ament_cmake'
+[0.355s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_motion'
+[0.356s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.356s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.365s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_planning_scene -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene
+[0.367s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/ros2_robotiq_gripper/robotiq_description -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description
+[0.370s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description
+[0.375s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion -- -j16 -l16
+[0.445s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion -- -j16 -l16
+[0.456s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion
+[0.465s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_motion)
+[0.466s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion
+[0.468s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion' for CMake module files
+[0.469s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion' for CMake config files
+[0.469s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_motion', 'cmake_prefix_path')
+[0.469s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/hook/cmake_prefix_path.ps1'
+[0.470s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/hook/cmake_prefix_path.dsv'
+[0.470s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/hook/cmake_prefix_path.sh'
+[0.471s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/lib'
+[0.471s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/bin'
+[0.471s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/lib/pkgconfig/armrobot_motion.pc'
+[0.471s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/lib/python3.10/site-packages'
+[0.472s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/bin'
+[0.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.ps1'
+[0.473s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.dsv'
+[0.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.sh'
+[0.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.bash'
+[0.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.zsh'
+[0.475s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/colcon-core/packages/armrobot_motion)
+[0.476s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_motion)
+[0.476s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion' for CMake module files
+[0.477s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion' for CMake config files
+[0.477s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_motion', 'cmake_prefix_path')
+[0.477s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/hook/cmake_prefix_path.ps1'
+[0.478s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/hook/cmake_prefix_path.dsv'
+[0.478s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/hook/cmake_prefix_path.sh'
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/lib'
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/bin'
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/lib/pkgconfig/armrobot_motion.pc'
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/lib/python3.10/site-packages'
+[0.480s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/bin'
+[0.480s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.ps1'
+[0.481s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.dsv'
+[0.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.sh'
+[0.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.bash'
+[0.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.zsh'
+[0.482s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/colcon-core/packages/armrobot_motion)
+[0.559s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/ros2_robotiq_gripper/robotiq_description -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description
+[0.561s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description -- -j16 -l16
+[0.599s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description -- -j16 -l16
+[0.601s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description
+[0.628s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotiq_description)
+[0.629s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description' for CMake module files
+[0.629s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/robotiq_description
+[0.629s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description' for CMake config files
+[0.630s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_description', 'cmake_prefix_path')
+[0.630s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/hook/cmake_prefix_path.ps1'
+[0.630s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/hook/cmake_prefix_path.dsv'
+[0.631s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/hook/cmake_prefix_path.sh'
+[0.631s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/bin'
+[0.631s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/lib/pkgconfig/robotiq_description.pc'
+[0.631s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/lib/python3.10/site-packages'
+[0.632s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/bin'
+[0.632s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.ps1'
+[0.632s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.dsv'
+[0.633s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.sh'
+[0.633s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.bash'
+[0.633s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.zsh'
+[0.633s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/colcon-core/packages/robotiq_description)
+[0.634s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotiq_description)
+[0.634s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description' for CMake module files
+[0.634s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description' for CMake config files
+[0.635s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_description', 'cmake_prefix_path')
+[0.635s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/hook/cmake_prefix_path.ps1'
+[0.635s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/hook/cmake_prefix_path.dsv'
+[0.635s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/hook/cmake_prefix_path.sh'
+[0.636s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/bin'
+[0.636s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/lib/pkgconfig/robotiq_description.pc'
+[0.636s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/lib/python3.10/site-packages'
+[0.636s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/bin'
+[0.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.ps1'
+[0.637s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.dsv'
+[0.637s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.sh'
+[0.638s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.bash'
+[0.638s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/robotiq_description/package.zsh'
+[0.639s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description/share/colcon-core/packages/robotiq_description)
+[1.085s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description
+[1.087s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/ur_description -- -j16 -l16
+[1.124s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/ur_description -- -j16 -l16
+[1.126s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/ur_description
+[1.129s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_planning_scene -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene
+[1.131s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene -- -j16 -l16
+[1.174s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[1.174s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/ur_description
+[1.174s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description' for CMake module files
+[1.175s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description' for CMake config files
+[1.175s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[1.175s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[1.176s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[1.176s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[1.176s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/bin'
+[1.177s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/lib/pkgconfig/ur_description.pc'
+[1.177s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/lib/python3.10/site-packages'
+[1.177s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/bin'
+[1.177s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.ps1'
+[1.178s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.dsv'
+[1.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.sh'
+[1.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.bash'
+[1.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.zsh'
+[1.179s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/colcon-core/packages/ur_description)
+[1.180s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[1.180s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description' for CMake module files
+[1.180s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description' for CMake config files
+[1.180s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[1.181s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[1.181s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[1.181s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[1.182s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/bin'
+[1.182s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/lib/pkgconfig/ur_description.pc'
+[1.182s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/lib/python3.10/site-packages'
+[1.182s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/bin'
+[1.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.ps1'
+[1.183s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.dsv'
+[1.183s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.sh'
+[1.184s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.bash'
+[1.184s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/ur_description/package.zsh'
+[1.184s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description/share/colcon-core/packages/ur_description)
+[1.208s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene -- -j16 -l16
+[1.210s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene
+[1.229s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_planning_scene)
+[1.230s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene
+[1.230s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene' for CMake module files
+[1.230s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene' for CMake config files
+[1.231s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_planning_scene', 'cmake_prefix_path')
+[1.231s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/hook/cmake_prefix_path.ps1'
+[1.231s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/hook/cmake_prefix_path.dsv'
+[1.231s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/hook/cmake_prefix_path.sh'
+[1.232s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib'
+[1.232s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/bin'
+[1.232s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib/pkgconfig/armrobot_planning_scene.pc'
+[1.232s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib/python3.10/site-packages'
+[1.232s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/bin'
+[1.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.ps1'
+[1.233s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.dsv'
+[1.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.sh'
+[1.234s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.bash'
+[1.234s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.zsh'
+[1.234s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/colcon-core/packages/armrobot_planning_scene)
+[1.235s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_planning_scene)
+[1.235s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene' for CMake module files
+[1.235s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene' for CMake config files
+[1.235s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_planning_scene', 'cmake_prefix_path')
+[1.236s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/hook/cmake_prefix_path.ps1'
+[1.236s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/hook/cmake_prefix_path.dsv'
+[1.236s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/hook/cmake_prefix_path.sh'
+[1.237s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib'
+[1.237s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/bin'
+[1.237s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib/pkgconfig/armrobot_planning_scene.pc'
+[1.237s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib/python3.10/site-packages'
+[1.237s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/bin'
+[1.237s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.ps1'
+[1.238s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.dsv'
+[1.238s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.sh'
+[1.238s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.bash'
+[1.239s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.zsh'
+[1.239s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/colcon-core/packages/armrobot_planning_scene)
+[1.239s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_description' with build type 'ament_cmake'
+[1.239s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_description'
+[1.239s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.239s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.250s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_description -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description
+[1.426s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_description -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description
+[1.426s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description -- -j16 -l16
+[1.459s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description -- -j16 -l16
+[1.460s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description
+[1.479s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_description)
+[1.480s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description
+[1.480s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description' for CMake module files
+[1.480s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description' for CMake config files
+[1.481s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_description', 'cmake_prefix_path')
+[1.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/hook/cmake_prefix_path.ps1'
+[1.481s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/hook/cmake_prefix_path.dsv'
+[1.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/hook/cmake_prefix_path.sh'
+[1.482s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/bin'
+[1.482s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/lib/pkgconfig/armrobot_description.pc'
+[1.482s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/lib/python3.10/site-packages'
+[1.482s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/bin'
+[1.483s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.ps1'
+[1.483s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.dsv'
+[1.483s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.sh'
+[1.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.bash'
+[1.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.zsh'
+[1.484s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/colcon-core/packages/armrobot_description)
+[1.485s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_description)
+[1.485s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description' for CMake module files
+[1.485s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description' for CMake config files
+[1.485s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_description', 'cmake_prefix_path')
+[1.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/hook/cmake_prefix_path.ps1'
+[1.486s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/hook/cmake_prefix_path.dsv'
+[1.486s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/hook/cmake_prefix_path.sh'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/bin'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/lib/pkgconfig/armrobot_description.pc'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/lib/python3.10/site-packages'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/bin'
+[1.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.ps1'
+[1.488s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.dsv'
+[1.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.sh'
+[1.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.bash'
+[1.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.zsh'
+[1.489s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/colcon-core/packages/armrobot_description)
+[1.489s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_moveit_config' with build type 'ament_cmake'
+[1.489s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_moveit_config'
+[1.489s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.489s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.500s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_moveit_config -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config
+[1.668s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_moveit_config -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config
+[1.669s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config -- -j16 -l16
+[1.703s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config -- -j16 -l16
+[1.704s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config
+[1.725s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_moveit_config)
+[1.725s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config
+[1.725s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config' for CMake module files
+[1.726s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config' for CMake config files
+[1.726s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_moveit_config', 'cmake_prefix_path')
+[1.726s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/hook/cmake_prefix_path.ps1'
+[1.727s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/hook/cmake_prefix_path.dsv'
+[1.727s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/hook/cmake_prefix_path.sh'
+[1.727s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/bin'
+[1.728s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/lib/pkgconfig/armrobot_moveit_config.pc'
+[1.728s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/lib/python3.10/site-packages'
+[1.728s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/bin'
+[1.728s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.ps1'
+[1.729s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.dsv'
+[1.729s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.sh'
+[1.729s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.bash'
+[1.730s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.zsh'
+[1.730s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/colcon-core/packages/armrobot_moveit_config)
+[1.730s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_moveit_config)
+[1.730s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config' for CMake module files
+[1.731s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config' for CMake config files
+[1.731s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_moveit_config', 'cmake_prefix_path')
+[1.731s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/hook/cmake_prefix_path.ps1'
+[1.731s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/hook/cmake_prefix_path.dsv'
+[1.732s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/hook/cmake_prefix_path.sh'
+[1.732s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/bin'
+[1.732s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/lib/pkgconfig/armrobot_moveit_config.pc'
+[1.732s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/lib/python3.10/site-packages'
+[1.733s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/bin'
+[1.733s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.ps1'
+[1.733s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.dsv'
+[1.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.sh'
+[1.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.bash'
+[1.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.zsh'
+[1.734s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/colcon-core/packages/armrobot_moveit_config)
+[1.735s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup' with build type 'ament_cmake'
+[1.735s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup'
+[1.735s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.735s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.746s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup
+[1.918s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup
+[1.919s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup -- -j16 -l16
+[1.953s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup -- -j16 -l16
+[1.955s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup
+[1.974s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_bringup)
+[1.975s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup' for CMake module files
+[1.975s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup
+[1.975s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup' for CMake config files
+[1.976s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_bringup', 'cmake_prefix_path')
+[1.976s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/hook/cmake_prefix_path.ps1'
+[1.976s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/hook/cmake_prefix_path.dsv'
+[1.976s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/hook/cmake_prefix_path.sh'
+[1.977s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/bin'
+[1.977s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/lib/pkgconfig/armrobot_bringup.pc'
+[1.977s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/lib/python3.10/site-packages'
+[1.977s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/bin'
+[1.978s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.ps1'
+[1.978s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.dsv'
+[1.978s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.sh'
+[1.979s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.bash'
+[1.979s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.zsh'
+[1.979s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/colcon-core/packages/armrobot_bringup)
+[1.979s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_bringup)
+[1.980s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup' for CMake module files
+[1.980s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup' for CMake config files
+[1.980s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_bringup', 'cmake_prefix_path')
+[1.980s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/hook/cmake_prefix_path.ps1'
+[1.981s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/hook/cmake_prefix_path.dsv'
+[1.981s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/hook/cmake_prefix_path.sh'
+[1.981s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/bin'
+[1.981s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/lib/pkgconfig/armrobot_bringup.pc'
+[1.981s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/lib/python3.10/site-packages'
+[1.982s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/bin'
+[1.982s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.ps1'
+[1.982s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.dsv'
+[1.983s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.sh'
+[1.983s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.bash'
+[1.983s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.zsh'
+[1.984s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/colcon-core/packages/armrobot_bringup)
+[1.984s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_handeye_calibration' with build type 'ament_cmake'
+[1.984s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_handeye_calibration'
+[1.984s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.984s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.998s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_handeye_calibration -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration
+[2.175s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_handeye_calibration -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration
+[2.176s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration -- -j16 -l16
+[2.211s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration -- -j16 -l16
+[2.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration
+[2.231s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_handeye_calibration)
+[2.232s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration' for CMake module files
+[2.232s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration
+[2.232s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration' for CMake config files
+[2.233s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_handeye_calibration', 'cmake_prefix_path')
+[2.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/hook/cmake_prefix_path.ps1'
+[2.233s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/hook/cmake_prefix_path.dsv'
+[2.234s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/hook/cmake_prefix_path.sh'
+[2.234s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/bin'
+[2.234s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/lib/pkgconfig/armrobot_handeye_calibration.pc'
+[2.234s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/lib/python3.10/site-packages'
+[2.234s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/bin'
+[2.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.ps1'
+[2.235s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.dsv'
+[2.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.sh'
+[2.236s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.bash'
+[2.236s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.zsh'
+[2.236s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/colcon-core/packages/armrobot_handeye_calibration)
+[2.237s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_handeye_calibration)
+[2.237s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration' for CMake module files
+[2.237s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration' for CMake config files
+[2.238s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_handeye_calibration', 'cmake_prefix_path')
+[2.238s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/hook/cmake_prefix_path.ps1'
+[2.238s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/hook/cmake_prefix_path.dsv'
+[2.238s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/hook/cmake_prefix_path.sh'
+[2.239s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/bin'
+[2.239s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/lib/pkgconfig/armrobot_handeye_calibration.pc'
+[2.239s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/lib/python3.10/site-packages'
+[2.239s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/bin'
+[2.239s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.ps1'
+[2.240s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.dsv'
+[2.240s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.sh'
+[2.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.bash'
+[2.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/package.zsh'
+[2.241s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/colcon-core/packages/armrobot_handeye_calibration)
+[2.242s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_debug_ui' with build type 'ament_python'
+[2.242s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_debug_ui', 'ament_prefix_path')
+[2.242s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/hook/ament_prefix_path.ps1'
+[2.242s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/hook/ament_prefix_path.dsv'
+[2.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/hook/ament_prefix_path.sh'
+[2.243s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.243s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.467s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_debug_ui'
+[2.467s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.467s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.768s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: update_catalog, extract_messages, bdist_dumb, alias, build_py, install_egg_info, setopt, clean, init_catalog, build_scripts, build_clib, install_data, install_lib, saveopts, install_headers, develop, install, check, bdist_wheel, bdist_egg, symlink_data, rotate, upload_docs, build, build_ext, sdist, dist_info, test, easy_install, install_scripts, bdist, register, compile_catalog, bdist_rpm, upload, egg_info
+[2.769s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui': PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build
+[3.149s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui' returned '0': PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build
+[3.151s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_debug_ui': PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/armrobot_debug_ui build --build-base /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build install --record /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/install.log --install-scripts $base/lib/armrobot_debug_ui --single-version-externally-managed install_data --force
+[3.406s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui' for CMake module files
+[3.407s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_debug_ui' returned '0': PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/armrobot_debug_ui build --build-base /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/build install --record /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_debug_ui/install.log --install-scripts $base/lib/armrobot_debug_ui --single-version-externally-managed install_data --force
+[3.407s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui' for CMake config files
+[3.407s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib'
+[3.407s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/bin'
+[3.408s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/pkgconfig/armrobot_debug_ui.pc'
+[3.408s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages'
+[3.408s] Level 1:colcon.colcon_core.shell:create_environment_hook('armrobot_debug_ui', 'pythonpath')
+[3.408s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/hook/pythonpath.ps1'
+[3.408s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/hook/pythonpath.dsv'
+[3.409s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/hook/pythonpath.sh'
+[3.409s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/bin'
+[3.409s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armrobot_debug_ui)
+[3.410s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/package.ps1'
+[3.410s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/package.dsv'
+[3.411s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/package.sh'
+[3.411s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/package.bash'
+[3.411s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/package.zsh'
+[3.412s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/colcon-core/packages/armrobot_debug_ui)
+[3.412s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.412s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.412s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.412s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.417s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.417s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.417s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.426s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.426s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/find_job/ROS2_learning/robot_3d/install/local_setup.ps1'
+[3.427s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/find_job/ROS2_learning/robot_3d/install/_local_setup_util_ps1.py'
+[3.429s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/find_job/ROS2_learning/robot_3d/install/setup.ps1'
+[3.430s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/find_job/ROS2_learning/robot_3d/install/local_setup.sh'
+[3.431s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/find_job/ROS2_learning/robot_3d/install/_local_setup_util_sh.py'
+[3.431s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/find_job/ROS2_learning/robot_3d/install/setup.sh'
+[3.432s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/find_job/ROS2_learning/robot_3d/install/local_setup.bash'
+[3.433s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/find_job/ROS2_learning/robot_3d/install/setup.bash'
+[3.434s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/find_job/ROS2_learning/robot_3d/install/local_setup.zsh'
+[3.435s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/find_job/ROS2_learning/robot_3d/install/setup.zsh'

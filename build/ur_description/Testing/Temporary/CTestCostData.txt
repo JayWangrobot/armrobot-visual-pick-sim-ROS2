@@ -1,0 +1,3 @@
+ur_urdf_xacro 3 2.85177
+view_ur_launch 3 0.281184
+---

@@ -1,0 +1,3 @@
+[console_scripts]
+armrobot_debug_ui = armrobot_debug_ui.armrobot_debug_ui:main
+

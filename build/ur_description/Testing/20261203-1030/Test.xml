@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20261203-1030-Experimental"
+	Name="WP"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="11.4.0"
+	OSName="Linux"
+	Hostname="WP"
+	OSRelease="6.8.0-149-generic"
+	OSVersion="#149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC "
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="25"
+	ModelID="80"
+	ProcessorCacheSize="512"
+	NumberOfLogicalCPU="16"
+	NumberOfPhysicalCPU="8"
+	TotalVirtualMemory="9536"
+	TotalPhysicalMemory="13825"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="3292.32"
+	>
+	<Testing>
+		<StartDateTime>Dec 03 18:30 CST</StartDateTime>
+		<StartTestTime>1796293832</StartTestTime>
+		<TestList>
+			<Test>./ur_urdf_xacro</Test>
+			<Test>./view_ur_launch</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>ur_urdf_xacro</Name>
+			<Path>.</Path>
+			<FullName>./ur_urdf_xacro</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/ur_urdf_xacro.xunit.xml" "--package-name" "ur_description" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/ur_urdf_xacro.txt" "--command" "/usr/bin/python3" "-u" "-m" "pytest" "/home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description/test/test_ur_urdf_xacro.py" "-o" "cache_dir=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/ur_urdf_xacro/.cache" "--junit-xml=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/ur_urdf_xacro.xunit.xml" "--junit-prefix=ur_description"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>9.18301</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/ur_urdf_xacro.xunit.xml" "--package-name" "ur_description" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/ur_urdf_xacro.txt" "--command" "/usr/bin/python3" "-u" "-m" "pytest" "/home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description/test/test_ur_urdf_xacro.py" "-o" "cache_dir=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/ur_urdf_xacro/.cache" "--junit-xml=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/ur_urdf_xacro.xunit.xml" "--junit-prefix=ur_description"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description':
+ - /usr/bin/python3 -u -m pytest /home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description/test/test_ur_urdf_xacro.py -o cache_dir=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/ur_urdf_xacro/.cache --junit-xml=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/ur_urdf_xacro.xunit.xml --junit-prefix=ur_description
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+cachedir: build/ur_description/ament_cmake_pytest/ur_urdf_xacro/.cache
+rootdir: /home/robot/find_job/ROS2_learning/robot_3d
+plugins: ament-flake8-0.12.15, ament-copyright-0.12.15, launch-testing-ros-0.19.14, ament-lint-0.12.15, launch-testing-1.0.16, ament-pep257-0.12.15, ament-xmllint-0.12.15, colcon-core-0.21.3, cov-3.0.0
+collected 56 items
+
+../../src/Universal_Robots_ROS2_Description/test/test_ur_urdf_xacro.py . [  1%]
+.......................................................                  [100%]
+
+- generated xml file: /home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/ur_urdf_xacro.xunit.xml -
+============================== 56 passed in 8.87s ==============================
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/ur_urdf_xacro.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>pytest</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>view_ur_launch</Name>
+			<Path>.</Path>
+			<FullName>./view_ur_launch</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/view_ur_launch.xunit.xml" "--package-name" "ur_description" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/view_ur_launch.txt" "--command" "/usr/bin/python3" "-u" "-m" "pytest" "/home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description/test/test_view_ur_launch.py" "-o" "cache_dir=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/view_ur_launch/.cache" "--junit-xml=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/view_ur_launch.xunit.xml" "--junit-prefix=ur_description"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.835934</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/view_ur_launch.xunit.xml" "--package-name" "ur_description" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/view_ur_launch.txt" "--command" "/usr/bin/python3" "-u" "-m" "pytest" "/home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description/test/test_view_ur_launch.py" "-o" "cache_dir=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/view_ur_launch/.cache" "--junit-xml=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/view_ur_launch.xunit.xml" "--junit-prefix=ur_description"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description':
+ - /usr/bin/python3 -u -m pytest /home/robot/find_job/ROS2_learning/robot_3d/src/Universal_Robots_ROS2_Description/test/test_view_ur_launch.py -o cache_dir=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_pytest/view_ur_launch/.cache --junit-xml=/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/view_ur_launch.xunit.xml --junit-prefix=ur_description
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+cachedir: build/ur_description/ament_cmake_pytest/view_ur_launch/.cache
+rootdir: /home/robot/find_job/ROS2_learning/robot_3d
+plugins: ament-flake8-0.12.15, ament-copyright-0.12.15, launch-testing-ros-0.19.14, ament-lint-0.12.15, launch-testing-1.0.16, ament-pep257-0.12.15, ament-xmllint-0.12.15, colcon-core-0.21.3, cov-3.0.0
+collected 1 item
+
+../../src/Universal_Robots_ROS2_Description/test/test_view_ur_launch.py . [100%]
+
+- generated xml file: /home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/view_ur_launch.xunit.xml -
+============================== 1 passed in 0.48s ===============================
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/test_results/ur_description/view_ur_launch.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>pytest</Label>
+			</Labels>
+		</Test>
+		<EndDateTime>Dec 03 18:30 CST</EndDateTime>
+		<EndTestTime>1796293842</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

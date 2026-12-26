@@ -1,0 +1,10 @@
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_description':
+ - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description/test_results/armrobot_description/pep257.xunit.xml
+
+checking ./launch/display.launch.py
+checking ./launch/gazebo_sim.launch.py
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description/test_results/armrobot_description/pep257.xunit.xml'

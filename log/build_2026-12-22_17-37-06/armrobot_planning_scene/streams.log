@@ -1,0 +1,26 @@
+[0.017s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene -- -j16 -l16
+[0.085s] [ 50%] Building CXX object CMakeFiles/table_collision_node.dir/src/table_collision_node.cpp.o
+[6.165s] [100%] Linking CXX executable table_collision_node
+[6.417s] [100%] Built target table_collision_node
+[6.429s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene -- -j16 -l16
+[6.430s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene
+[6.438s] -- Install configuration: ""
+[6.438s] -- Execute custom install script
+[6.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib/armrobot_planning_scene/table_collision_node
+[6.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/launch/planning_scene.launch.py
+[6.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/ament_index/resource_index/package_run_dependencies/armrobot_planning_scene
+[6.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/ament_index/resource_index/parent_prefix_path/armrobot_planning_scene
+[6.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/ament_prefix_path.sh
+[6.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/ament_prefix_path.dsv
+[6.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/path.sh
+[6.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/path.dsv
+[6.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.bash
+[6.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.sh
+[6.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.zsh
+[6.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.dsv
+[6.440s] -- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.dsv
+[6.451s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/ament_index/resource_index/packages/armrobot_planning_scene
+[6.451s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/cmake/armrobot_planning_sceneConfig.cmake
+[6.451s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/cmake/armrobot_planning_sceneConfig-version.cmake
+[6.451s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.xml
+[6.453s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene

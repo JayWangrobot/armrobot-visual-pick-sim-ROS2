@@ -1,0 +1,1 @@
+/home/robot/find_job/ROS2_learning/robot_3d/build/ur_description/ament_cmake_core/ur_descriptionConfig-version.cmake

@@ -1,0 +1,37 @@
+# MoveIt 连接 Gazebo 仿真控制器的配置。
+#
+# 注意：这里的控制器名称必须与 armrobot_description/config/
+# robotiq_controllers.yaml 中由 Gazebo 加载的名称完全一致。不要使用
+# demo.launch.py 中 FakeSystem 的 ur5_arm_controller / robotiq_gripper_controller。
+
+moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+
+moveit_simple_controller_manager:
+  controller_names:
+    - arm_controller
+    - gripper_controller
+
+  # MoveIt 将执行轨迹发送到：/arm_controller/follow_joint_trajectory。
+  arm_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: true
+    joints:
+      - shoulder_pan_joint
+      - shoulder_lift_joint
+      - elbow_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - wrist_3_joint
+
+  # 当前 Gazebo 配置要求六个夹爪关节同时接收目标，符号关系由调用者保持。
+  gripper_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    joints:
+      - robotiq_85_left_knuckle_joint
+      - robotiq_85_right_knuckle_joint
+      - robotiq_85_left_inner_knuckle_joint
+      - robotiq_85_right_inner_knuckle_joint
+      - robotiq_85_left_finger_tip_joint
+      - robotiq_85_right_finger_tip_joint

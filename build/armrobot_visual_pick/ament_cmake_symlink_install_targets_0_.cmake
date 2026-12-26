@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/visual_pick_node" "TARGETS" "visual_pick_node" "DESTINATION" "lib/armrobot_visual_pick")

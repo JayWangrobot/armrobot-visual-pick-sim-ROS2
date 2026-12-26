@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20261203-1026-Experimental"
+	Name="WP"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="11.4.0"
+	OSName="Linux"
+	Hostname="WP"
+	OSRelease="6.8.0-149-generic"
+	OSVersion="#149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC "
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="25"
+	ModelID="80"
+	ProcessorCacheSize="512"
+	NumberOfLogicalCPU="16"
+	NumberOfPhysicalCPU="8"
+	TotalVirtualMemory="9536"
+	TotalPhysicalMemory="13825"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="3512.71"
+	>
+	<Testing>
+		<StartDateTime>Dec 03 18:26 CST</StartDateTime>
+		<StartTestTime>1796293613</StartTestTime>
+		<TestList>
+			<Test>./cppcheck</Test>
+			<Test>./flake8</Test>
+			<Test>./lint_cmake</Test>
+			<Test>./pep257</Test>
+			<Test>./uncrustify</Test>
+			<Test>./xmllint</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>cppcheck</Name>
+			<Path>.</Path>
+			<FullName>./cppcheck</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/humble/bin/ament_cppcheck" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml" "--include_dirs" "/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place/include"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.123398</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/humble/bin/ament_cppcheck" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml" "--include_dirs" "/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place/include"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_cppcheck --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml --include_dirs /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place/include
+cppcheck 2.7 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/cppcheck.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>cppcheck</Label>
+				<Label>linter</Label>
+			</Labels>
+		</Test>
+		<Test Status="failed">
+			<Name>flake8</Name>
+			<Path>.</Path>
+			<FullName>./flake8</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_flake8/flake8.txt" "--command" "/opt/ros/humble/bin/ament_flake8" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="text/string" name="Exit Code">
+					<Value>Failed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Exit Value">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.208046</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_flake8/flake8.txt" "--command" "/opt/ros/humble/bin/ament_flake8" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml
+        DeclareLaunchArgument("robot_x", default_value="-0.35", description="Gazebo robot base x."),
+                                                                                                   ^
+        DeclareLaunchArgument("robot_yaw", default_value="0.0", description="Gazebo robot base yaw."),
+                                                                                                   ^
+        DeclareLaunchArgument("robot_x", default_value="-0.35", description="Gazebo robot base x."),
+                                                                                                   ^
+        DeclareLaunchArgument("robot_yaw", default_value="0.0", description="Gazebo robot base yaw."),
+                                                                                                   ^
+    return LaunchDescription(declared_arguments + [gazebo_moveit_launch, delayed_pick_place_launch])
+                                                                                                   ^
+5     E501 line too long (100 &gt; 99 characters)
+
+./launch/pick_place.launch.py:63:100: E501 line too long (100 &gt; 99 characters)
+
+./launch/pick_place.launch.py:66:100: E501 line too long (102 &gt; 99 characters)
+
+./launch/gazebo_pick_place.launch.py:56:100: E501 line too long (100 &gt; 99 characters)
+
+./launch/gazebo_pick_place.launch.py:59:100: E501 line too long (102 &gt; 99 characters)
+
+./launch/gazebo_pick_place.launch.py:64:100: E501 line too long (100 &gt; 99 characters)
+
+
+2 files checked
+5 errors
+
+'E'-type errors: 5
+
+Checked files:
+
+* ./launch/pick_place.launch.py
+* ./launch/gazebo_pick_place.launch.py
+-- run_test.py: return code 1
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>flake8</Label>
+				<Label>linter</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>lint_cmake</Name>
+			<Path>.</Path>
+			<FullName>./lint_cmake</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/humble/bin/ament_lint_cmake" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.106262</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/humble/bin/ament_lint_cmake" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml
+
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/lint_cmake.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>lint_cmake</Label>
+				<Label>linter</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>pep257</Name>
+			<Path>.</Path>
+			<FullName>./pep257</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_pep257/pep257.txt" "--command" "/opt/ros/humble/bin/ament_pep257" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.150074</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_pep257/pep257.txt" "--command" "/opt/ros/humble/bin/ament_pep257" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml
+checking ./launch/gazebo_pick_place.launch.py
+checking ./launch/pick_place.launch.py
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/pep257.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>linter</Label>
+				<Label>pep257</Label>
+			</Labels>
+		</Test>
+		<Test Status="failed">
+			<Name>uncrustify</Name>
+			<Path>.</Path>
+			<FullName>./uncrustify</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/humble/bin/ament_uncrustify" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="text/string" name="Exit Code">
+					<Value>Failed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Exit Value">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.196309</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/humble/bin/ament_uncrustify" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_uncrustify --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml
+Code style divergence in file 'src/clients/gripper_client.cpp':
+
+--- src/clients/gripper_client.cpp
++++ src/clients/gripper_client.cpp.uncrustify
+@@ -55 +55,3 @@
+-  if (goal_handle_future.wait_for(std::chrono::duration&lt;double&gt;(timeout_sec)) != std::future_status::ready) {
++  if (goal_handle_future.wait_for(std::chrono::duration&lt;double&gt;(timeout_sec)) !=
++    std::future_status::ready)
++  {
+@@ -75 +77 @@
+-      wrapped_result.result-&gt;error_code != FollowJointTrajectory::Result::SUCCESSFUL)
++    wrapped_result.result-&gt;error_code != FollowJointTrajectory::Result::SUCCESSFUL)
+
+Code style divergence in file 'src/nodes/pick_place_node.cpp':
+
+--- src/nodes/pick_place_node.cpp
++++ src/nodes/pick_place_node.cpp.uncrustify
+@@ -68 +68,3 @@
+-    move_group_(std::make_unique&lt;moveit::planning_interface::MoveGroupInterface&gt;(node_, arm_group_)),
++    move_group_(std::make_unique&lt;moveit::planning_interface::MoveGroupInterface&gt;(
++        node_,
++        arm_group_)),
+@@ -144,6 +146,6 @@
+-        "robotiq_85_left_knuckle_joint",
+-        "robotiq_85_right_knuckle_joint",
+-        "robotiq_85_left_inner_knuckle_joint",
+-        "robotiq_85_right_inner_knuckle_joint",
+-        "robotiq_85_left_finger_tip_joint",
+-        "robotiq_85_right_finger_tip_joint"});
++      "robotiq_85_left_knuckle_joint",
++      "robotiq_85_right_knuckle_joint",
++      "robotiq_85_left_inner_knuckle_joint",
++      "robotiq_85_right_inner_knuckle_joint",
++      "robotiq_85_left_finger_tip_joint",
++      "robotiq_85_right_finger_tip_joint"});
+@@ -185 +187,3 @@
+-    RCLCPP_INFO(node_-&gt;get_logger(), "Pick-place task will start in %.1f seconds", start_delay_sec_);
++    RCLCPP_INFO(
++      node_-&gt;get_logger(), "Pick-place task will start in %.1f seconds",
++      start_delay_sec_);
+@@ -191 +195,2 @@
+-      RCLCPP_ERROR(node_-&gt;get_logger(), "Could not reach the configured initial home pose; aborting task");
++      RCLCPP_ERROR(
++        node_-&gt;get_logger(), "Could not reach the configured initial home pose; aborting task");
+@@ -256 +261,2 @@
+-    RCLCPP_INFO(node_-&gt;get_logger(), "Lifted cube world position: %.5f %.5f %.5f",
++    RCLCPP_INFO(
++      node_-&gt;get_logger(), "Lifted cube world position: %.5f %.5f %.5f",
+@@ -268 +274,2 @@
+-    RCLCPP_INFO(node_-&gt;get_logger(), "Before release cube world position: %.5f %.5f %.5f",
++    RCLCPP_INFO(
++      node_-&gt;get_logger(), "Before release cube world position: %.5f %.5f %.5f",
+@@ -288 +295,2 @@
+-        RCLCPP_ERROR(node_-&gt;get_logger(), "Could not place the detached cube at the configured drop pose");
++        RCLCPP_ERROR(
++          node_-&gt;get_logger(), "Could not place the detached cube at the configured drop pose");
+@@ -301 +309,2 @@
+-      RCLCPP_INFO(node_-&gt;get_logger(), "Released cube world position: %.5f %.5f %.5f",
++      RCLCPP_INFO(
++        node_-&gt;get_logger(), "Released cube world position: %.5f %.5f %.5f",
+@@ -305,2 +314,3 @@
+-          p.y &lt; bin_world_y_ - 0.086 || p.y &gt; bin_world_y_ + 0.086 ||
+-          p.z &lt; 0.048 || p.z &gt; 0.080) {
++        p.y &lt; bin_world_y_ - 0.086 || p.y &gt; bin_world_y_ + 0.086 ||
++        p.z &lt; 0.048 || p.z &gt; 0.080)
++      {
+@@ -692,2 +702,3 @@
+-      objects.push_back(makeBoxCollisionObject(
+-        "work_tabletop_reachable_area", 0.36, 0.0, -0.025, 1.08, 0.85, 0.05));
++      objects.push_back(
++        makeBoxCollisionObject(
++          "work_tabletop_reachable_area", 0.36, 0.0, -0.025, 1.08, 0.85, 0.05));
+@@ -697,10 +708,20 @@
+-      objects.push_back(makeBoxCollisionObject(
+-        "storage_bin_bottom", bin_world_x_, bin_world_y_, 0.015, 0.36 + margin, 0.26 + margin, 0.03));
+-      objects.push_back(makeBoxCollisionObject(
+-        "storage_bin_left_wall", bin_world_x_, bin_world_y_ + 0.145, 0.155, 0.36 + margin, 0.03 + margin, 0.25));
+-      objects.push_back(makeBoxCollisionObject(
+-        "storage_bin_right_wall", bin_world_x_, bin_world_y_ - 0.145, 0.155, 0.36 + margin, 0.03 + margin, 0.25));
+-      objects.push_back(makeBoxCollisionObject(
+-        "storage_bin_front_wall", bin_world_x_ - 0.195, bin_world_y_, 0.155, 0.03 + margin, 0.32 + margin, 0.25));
+-      objects.push_back(makeBoxCollisionObject(
+-        "storage_bin_back_wall", bin_world_x_ + 0.195, bin_world_y_, 0.155, 0.03 + margin, 0.32 + margin, 0.25));
++      objects.push_back(
++        makeBoxCollisionObject(
++          "storage_bin_bottom", bin_world_x_, bin_world_y_, 0.015, 0.36 + margin, 0.26 + margin,
++          0.03));
++      objects.push_back(
++        makeBoxCollisionObject(
++          "storage_bin_left_wall", bin_world_x_, bin_world_y_ + 0.145, 0.155, 0.36 + margin,
++          0.03 + margin, 0.25));
++      objects.push_back(
++        makeBoxCollisionObject(
++          "storage_bin_right_wall", bin_world_x_, bin_world_y_ - 0.145, 0.155, 0.36 + margin,
++          0.03 + margin, 0.25));
++      objects.push_back(
++        makeBoxCollisionObject(
++          "storage_bin_front_wall", bin_world_x_ - 0.195, bin_world_y_, 0.155, 0.03 + margin,
++          0.32 + margin, 0.25));
++      objects.push_back(
++        makeBoxCollisionObject(
++          "storage_bin_back_wall", bin_world_x_ + 0.195, bin_world_y_, 0.155, 0.03 + margin,
++          0.32 + margin, 0.25));
+@@ -715 +736,3 @@
+-    RCLCPP_INFO(node_-&gt;get_logger(), "Added environment collision objects to MoveIt planning scene");
++    RCLCPP_INFO(
++      node_-&gt;get_logger(),
++      "Added environment collision objects to MoveIt planning scene");
+@@ -791 +814 @@
+-  std::thread spin_thread([&amp;executor]() { executor.spin(); });
++  std::thread spin_thread([&amp;executor]() {executor.spin();});
+
+Code style divergence in file 'src/nodes/red_cube_detector_node.cpp':
+
+--- src/nodes/red_cube_detector_node.cpp
++++ src/nodes/red_cube_detector_node.cpp.uncrustify
+@@ -33 +33,3 @@
+-    camera_frame_ = declare_parameter&lt;std::string&gt;("camera_frame", "wrist_depth_camera_optical_frame");
++    camera_frame_ = declare_parameter&lt;std::string&gt;(
++      "camera_frame",
++      "wrist_depth_camera_optical_frame");
+@@ -40 +42,3 @@
+-    const auto output_pose_topic = declare_parameter&lt;std::string&gt;("output_pose_topic", "/red_cube_pose");
++    const auto output_pose_topic = declare_parameter&lt;std::string&gt;(
++      "output_pose_topic",
++      "/red_cube_pose");
+@@ -53,8 +57,12 @@
+-    hsv_lower_1_ = vectorToScalar(declare_parameter&lt;std::vector&lt;int64_t&gt;&gt;(
+-      "hsv_lower_1", std::vector&lt;int64_t&gt;{0, 80, 50}));
+-    hsv_upper_1_ = vectorToScalar(declare_parameter&lt;std::vector&lt;int64_t&gt;&gt;(
+-      "hsv_upper_1", std::vector&lt;int64_t&gt;{10, 255, 255}));
+-    hsv_lower_2_ = vectorToScalar(declare_parameter&lt;std::vector&lt;int64_t&gt;&gt;(
+-      "hsv_lower_2", std::vector&lt;int64_t&gt;{170, 80, 50}));
+-    hsv_upper_2_ = vectorToScalar(declare_parameter&lt;std::vector&lt;int64_t&gt;&gt;(
+-      "hsv_upper_2", std::vector&lt;int64_t&gt;{180, 255, 255}));
++    hsv_lower_1_ = vectorToScalar(
++      declare_parameter&lt;std::vector&lt;int64_t&gt;&gt;(
++        "hsv_lower_1", std::vector&lt;int64_t&gt;{0, 80, 50}));
++    hsv_upper_1_ = vectorToScalar(
++      declare_parameter&lt;std::vector&lt;int64_t&gt;&gt;(
++        "hsv_upper_1", std::vector&lt;int64_t&gt;{10, 255, 255}));
++    hsv_lower_2_ = vectorToScalar(
++      declare_parameter&lt;std::vector&lt;int64_t&gt;&gt;(
++        "hsv_lower_2", std::vector&lt;int64_t&gt;{170, 80, 50}));
++    hsv_upper_2_ = vectorToScalar(
++      declare_parameter&lt;std::vector&lt;int64_t&gt;&gt;(
++        "hsv_upper_2", std::vector&lt;int64_t&gt;{180, 255, 255}));
+@@ -163,2 +171,3 @@
+-      depth_msg ? std::abs(stampNanoseconds(depth_msg-&gt;header.stamp) -
+-      stampNanoseconds(msg-&gt;header.stamp)) * 1e-9 : -1.0);
++      depth_msg ? std::abs(
++        stampNanoseconds(depth_msg-&gt;header.stamp) -
++        stampNanoseconds(msg-&gt;header.stamp)) * 1e-9 : -1.0);
+@@ -226 +235,2 @@
+-        get_logger(), *get_clock(), 3000,
++        get_logger(),
++        *get_clock(), 3000,
+@@ -255 +265,2 @@
+-        get_logger(), *get_clock(), 3000,
++        get_logger(),
++        *get_clock(), 3000,
+
+3 files with code style divergence
+No code style divergence in file 'include/armrobot_pick_place/gazebo_attachment_client.hpp'
+
+No code style divergence in file 'include/armrobot_pick_place/gripper_client.hpp'
+
+No code style divergence in file 'src/clients/gazebo_attachment_client.cpp'
+
+-- run_test.py: return code 1
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>linter</Label>
+				<Label>uncrustify</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>xmllint</Name>
+			<Path>.</Path>
+			<FullName>./xmllint</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_xmllint/xmllint.txt" "--command" "/opt/ros/humble/bin/ament_xmllint" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.813903</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml" "--package-name" "armrobot_pick_place" "--output-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/ament_xmllint/xmllint.txt" "--command" "/opt/ros/humble/bin/ament_xmllint" "--xunit-file" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_xmllint --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml
+File 'package.xml' is valid
+
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>linter</Label>
+				<Label>xmllint</Label>
+			</Labels>
+		</Test>
+		<EndDateTime>Dec 03 18:26 CST</EndDateTime>
+		<EndTestTime>1796293615</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-993a0da18507988145b0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "armrobot_pick_place",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "armrobot_pick_place_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armrobot_pick_place_uninstall-5b0fb24f0d92c308969e.json",
+					"name" : "armrobot_pick_place_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pick_place_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pick_place_node-438ca61cfe32d375512f.json",
+					"name" : "pick_place_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "red_cube_detector_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-red_cube_detector_node-b4540bceb09ca9523d63.json",
+					"name" : "red_cube_detector_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a4f860fb0c1855ca0402.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place",
+		"source" : "/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

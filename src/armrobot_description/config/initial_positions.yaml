@@ -1,0 +1,14 @@
+# UR5 在 Gazebo 仿真刚生成时采用的六个关节角度，单位均为弧度（rad）。
+#
+# 这不是运动轨迹：Gazebo 只在机器人创建时读取一次，用它确定初始姿态。
+# 后续的机械臂运动由 arm_controller 接收的轨迹目标决定。
+#
+# 当前姿态含义：肩部和 wrist_1 约为 -90°，其余关节为 0°。
+# 修改后需要重新启动 gazebo_sim.launch.py 才会生效。
+
+shoulder_pan_joint: 0.0
+shoulder_lift_joint: -1.57
+elbow_joint: 0.0
+wrist_1_joint: -1.57
+wrist_2_joint: 0.0
+wrist_3_joint: 0.0

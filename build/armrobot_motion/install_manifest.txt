@@ -1,0 +1,16 @@
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/lib/armrobot_motion/move_to_pose
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/ament_index/resource_index/package_run_dependencies/armrobot_motion
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/ament_index/resource_index/parent_prefix_path/armrobot_motion
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/environment/ament_prefix_path.sh
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/environment/ament_prefix_path.dsv
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/environment/path.sh
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/environment/path.dsv
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/local_setup.bash
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/local_setup.sh
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/local_setup.zsh
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/local_setup.dsv
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.dsv
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/ament_index/resource_index/packages/armrobot_motion
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/cmake/armrobot_motionConfig.cmake
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/cmake/armrobot_motionConfig-version.cmake
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.xml

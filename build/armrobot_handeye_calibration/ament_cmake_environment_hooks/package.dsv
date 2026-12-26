@@ -1,0 +1,4 @@
+source;share/armrobot_handeye_calibration/local_setup.bash
+source;share/armrobot_handeye_calibration/local_setup.dsv
+source;share/armrobot_handeye_calibration/local_setup.sh
+source;share/armrobot_handeye_calibration/local_setup.zsh

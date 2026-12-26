@@ -1,0 +1,9 @@
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_description':
+ - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description/test_results/armrobot_description/lint_cmake.xunit.xml
+
+
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_description/test_results/armrobot_description/lint_cmake.xunit.xml'

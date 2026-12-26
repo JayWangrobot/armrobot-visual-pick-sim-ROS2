@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <!-- 本包集中声明各启动入口会 include 的运行时包，避免用户手动拼接多个 launch。 -->
+  <name>armrobot_bringup</name>
+  <version>0.0.0</version>
+  <description>Central launch entry points for the UR5 Robotiq simulation and MoveIt setup.</description>
+  <maintainer email="1468203193@qq.com">robot</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>armrobot_description</exec_depend>
+  <exec_depend>armrobot_moveit_config</exec_depend>
+  <exec_depend>armrobot_planning_scene</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

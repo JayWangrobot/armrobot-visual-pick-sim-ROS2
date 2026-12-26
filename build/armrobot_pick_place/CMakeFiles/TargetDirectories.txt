@@ -1,0 +1,11 @@
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/uninstall.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/armrobot_pick_place_uninstall.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/red_cube_detector_node.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/pick_place_node.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/test.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/edit_cache.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/rebuild_cache.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/list_install_components.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/install.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/install/local.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/CMakeFiles/install/strip.dir

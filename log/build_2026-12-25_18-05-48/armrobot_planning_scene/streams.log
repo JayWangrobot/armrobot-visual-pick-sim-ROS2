@@ -1,0 +1,78 @@
+[0.008s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_planning_scene -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene
+[0.165s] -- The C compiler identification is GNU 11.4.0
+[0.220s] -- The CXX compiler identification is GNU 11.4.0
+[0.229s] -- Detecting C compiler ABI info
+[0.294s] -- Detecting C compiler ABI info - done
+[0.299s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.300s] -- Detecting C compile features
+[0.301s] -- Detecting C compile features - done
+[0.303s] -- Detecting CXX compiler ABI info
+[0.375s] -- Detecting CXX compiler ABI info - done
+[0.381s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.381s] -- Detecting CXX compile features
+[0.381s] -- Detecting CXX compile features - done
+[0.387s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.509s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.557s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.586s] -- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)
+[0.624s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.629s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.637s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.648s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.663s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.700s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.702s] -- Found rmw_cyclonedds_cpp: 1.3.6 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.720s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.729s] -- Looking for pthread.h
+[0.795s] -- Looking for pthread.h - found
+[0.795s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.858s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.859s] -- Found Threads: TRUE  
+[0.906s] -- Found moveit_ros_planning_interface: 2.5.10 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[0.928s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[1.073s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[1.115s] -- Found tcb_span: 1.3.2 (/opt/ros/humble/share/tcb_span/cmake)
+[1.128s] -- Found rclcpp_lifecycle: 16.0.23 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[1.145s] -- Found parameter_traits: 0.7.7 (/opt/ros/humble/share/parameter_traits/cmake)
+[1.243s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[1.270s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.270s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.387s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[1.414s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[1.486s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[1.567s] -- Configuring done
+[1.601s] -- Generating done
+[1.612s] -- Build files have been written to: /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene
+[1.626s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_planning_scene -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene
+[1.628s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene -- -j16 -l16
+[1.674s] Consolidate compiler generated dependencies of target table_collision_node
+[1.674s] Consolidate compiler generated dependencies of target handeye_collision_node
+[1.689s] [ 50%] Building CXX object CMakeFiles/handeye_collision_node.dir/src/handeye_collision_node.cpp.o
+[1.689s] [ 50%] Building CXX object CMakeFiles/table_collision_node.dir/src/table_collision_node.cpp.o
+[7.075s] [ 75%] Linking CXX executable table_collision_node
+[7.224s] [100%] Linking CXX executable handeye_collision_node
+[7.265s] [100%] Built target table_collision_node
+[7.411s] [100%] Built target handeye_collision_node
+[7.422s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene -- -j16 -l16
+[7.431s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene
+[7.438s] -- Install configuration: ""
+[7.438s] -- Execute custom install script
+[7.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib/armrobot_planning_scene/table_collision_node
+[7.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib/armrobot_planning_scene/handeye_collision_node
+[7.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/launch/planning_scene.launch.py
+[7.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/ament_index/resource_index/package_run_dependencies/armrobot_planning_scene
+[7.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/ament_index/resource_index/parent_prefix_path/armrobot_planning_scene
+[7.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/ament_prefix_path.sh
+[7.439s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/ament_prefix_path.dsv
+[7.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/path.sh
+[7.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/path.dsv
+[7.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.bash
+[7.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.sh
+[7.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.zsh
+[7.440s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.dsv
+[7.441s] -- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.dsv
+[7.449s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/ament_index/resource_index/packages/armrobot_planning_scene
+[7.449s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/cmake/armrobot_planning_sceneConfig.cmake
+[7.449s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/cmake/armrobot_planning_sceneConfig-version.cmake
+[7.449s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.xml
+[7.451s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene

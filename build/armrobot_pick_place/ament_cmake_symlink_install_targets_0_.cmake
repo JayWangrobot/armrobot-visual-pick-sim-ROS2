@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/red_cube_detector_node" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/pick_place_node" "TARGETS" "red_cube_detector_node" "pick_place_node" "DESTINATION" "lib/armrobot_pick_place")

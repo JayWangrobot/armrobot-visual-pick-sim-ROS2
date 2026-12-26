@@ -1,0 +1,1 @@
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config/ament_cmake_environment_hooks/local_setup.zsh

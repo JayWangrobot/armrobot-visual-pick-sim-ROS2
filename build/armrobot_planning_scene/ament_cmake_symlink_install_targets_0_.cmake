@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene/table_collision_node" "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene/handeye_collision_node" "TARGETS" "table_collision_node" "handeye_collision_node" "DESTINATION" "lib/armrobot_planning_scene")

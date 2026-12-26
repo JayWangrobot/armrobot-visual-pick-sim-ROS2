@@ -1,0 +1,1 @@
+/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup/launch/gazebo_sim.launch.py

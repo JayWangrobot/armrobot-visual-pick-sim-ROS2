@@ -1,0 +1,21 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/launch/__pycache__/gazebo_moveit.launch.cpython-314.pyc
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/launch/__pycache__/gazebo_sim.launch.cpython-314.pyc
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/launch/gazebo_moveit.launch.py
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/launch/gazebo_sim.launch.py
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/ament_index/resource_index/package_run_dependencies/armrobot_bringup
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/ament_index/resource_index/parent_prefix_path/armrobot_bringup
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/environment/ament_prefix_path.sh
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/environment/ament_prefix_path.dsv
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/environment/path.sh
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/environment/path.dsv
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/local_setup.bash
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/local_setup.sh
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/local_setup.zsh
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/local_setup.dsv
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.dsv
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/ament_index/resource_index/packages/armrobot_bringup
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/cmake/armrobot_bringupConfig.cmake
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/cmake/armrobot_bringupConfig-version.cmake
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.xml

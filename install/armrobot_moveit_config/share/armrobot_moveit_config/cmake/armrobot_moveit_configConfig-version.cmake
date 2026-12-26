@@ -1,0 +1,1 @@
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_moveit_config/ament_cmake_core/armrobot_moveit_configConfig-version.cmake

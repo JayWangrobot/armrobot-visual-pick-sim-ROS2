@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="armrobot_pick_place.pep257"
+  tests="2"
+  errors="0"
+  failures="0"
+  time="0.014"
+>
+  <testcase
+    name="./launch/gazebo_pick_place.launch.py"
+    classname="armrobot_pick_place.pep257"/>
+  <testcase
+    name="./launch/pick_place.launch.py"
+    classname="armrobot_pick_place.pep257"/>
+  <system-out>Checked files:
+* ./launch/gazebo_pick_place.launch.py
+* ./launch/pick_place.launch.py</system-out>
+</testsuite>

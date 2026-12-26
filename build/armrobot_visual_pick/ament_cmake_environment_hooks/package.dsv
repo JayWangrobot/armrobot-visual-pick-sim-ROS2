@@ -1,0 +1,4 @@
+source;share/armrobot_visual_pick/local_setup.bash
+source;share/armrobot_visual_pick/local_setup.dsv
+source;share/armrobot_visual_pick/local_setup.sh
+source;share/armrobot_visual_pick/local_setup.zsh

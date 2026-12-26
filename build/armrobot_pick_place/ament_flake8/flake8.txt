@@ -1,0 +1,15 @@
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml
+
+
+2 files checked
+No problems found
+
+Checked files:
+
+* ./launch/pick_place.launch.py
+* ./launch/gazebo_pick_place.launch.py
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/flake8.xunit.xml'

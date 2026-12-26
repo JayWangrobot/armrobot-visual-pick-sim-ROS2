@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="armrobot_pick_place.uncrustify"
+  tests="6"
+  failures="0"
+  errors="0"
+  time="0.049"
+>
+  <testcase
+    name="include/armrobot_pick_place/gazebo_attachment_client.hpp"
+    classname="armrobot_pick_place.uncrustify"/>
+  <testcase
+    name="include/armrobot_pick_place/gripper_client.hpp"
+    classname="armrobot_pick_place.uncrustify"/>
+  <testcase
+    name="src/clients/gazebo_attachment_client.cpp"
+    classname="armrobot_pick_place.uncrustify"/>
+  <testcase
+    name="src/clients/gripper_client.cpp"
+    classname="armrobot_pick_place.uncrustify"/>
+  <testcase
+    name="src/nodes/pick_place_node.cpp"
+    classname="armrobot_pick_place.uncrustify"/>
+  <testcase
+    name="src/nodes/red_cube_detector_node.cpp"
+    classname="armrobot_pick_place.uncrustify"/>
+  <system-out>Checked files:
+* include/armrobot_pick_place/gazebo_attachment_client.hpp
+* include/armrobot_pick_place/gripper_client.hpp
+* src/clients/gazebo_attachment_client.cpp
+* src/clients/gripper_client.cpp
+* src/nodes/pick_place_node.cpp
+* src/nodes/red_cube_detector_node.cpp</system-out>
+</testsuite>

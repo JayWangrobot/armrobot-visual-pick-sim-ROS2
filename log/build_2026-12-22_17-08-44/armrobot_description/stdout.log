@@ -1,0 +1,25 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/config/initial_positions.yaml
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/config/robotiq_controllers.yaml
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/launch/__pycache__/gazebo_sim.launch.cpython-314.pyc
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/launch/display.launch.py
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/rviz/display.rviz
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/urdf/depth_camera.urdf.xacro
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/urdf/ur5_robotiq.urdf.xacro
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/worlds/table_pick_scene.world
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/ament_index/resource_index/package_run_dependencies/armrobot_description
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/ament_index/resource_index/parent_prefix_path/armrobot_description
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/environment/path.sh
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/environment/path.dsv
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/local_setup.bash
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/local_setup.sh
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/local_setup.zsh
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/local_setup.dsv
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.dsv
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/ament_index/resource_index/packages/armrobot_description
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/cmake/armrobot_descriptionConfig.cmake
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/cmake/armrobot_descriptionConfig-version.cmake
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.xml

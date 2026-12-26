@@ -1,0 +1,10 @@
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/uninstall.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/armrobot_motion_uninstall.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/move_to_pose.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/test.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/edit_cache.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/rebuild_cache.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/list_install_components.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/install.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/install/local.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion/CMakeFiles/install/strip.dir

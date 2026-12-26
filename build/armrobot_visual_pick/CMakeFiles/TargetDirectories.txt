@@ -1,0 +1,10 @@
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/uninstall.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/armrobot_visual_pick_uninstall.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/visual_pick_node.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/test.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/edit_cache.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/rebuild_cache.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/list_install_components.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/install.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/install/local.dir
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles/install/strip.dir

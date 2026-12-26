@@ -1,0 +1,10 @@
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_xmllint --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml
+
+File 'package.xml' is valid
+
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/xmllint.xunit.xml'

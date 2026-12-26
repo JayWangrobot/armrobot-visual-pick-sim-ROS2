@@ -1,0 +1,26 @@
+[0.012s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion -- -j16 -l16
+[0.076s] Consolidate compiler generated dependencies of target move_to_pose
+[0.099s] [ 50%] Building CXX object CMakeFiles/move_to_pose.dir/src/move_to_pose.cpp.o
+[7.831s] [100%] Linking CXX executable move_to_pose
+[8.170s] [100%] Built target move_to_pose
+[8.186s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion -- -j16 -l16
+[8.197s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion
+[8.207s] -- Install configuration: ""
+[8.207s] -- Installing: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/lib/armrobot_motion/move_to_pose
+[8.208s] -- Set runtime path of "/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/lib/armrobot_motion/move_to_pose" to ""
+[8.208s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/ament_index/resource_index/package_run_dependencies/armrobot_motion
+[8.208s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/ament_index/resource_index/parent_prefix_path/armrobot_motion
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/environment/ament_prefix_path.sh
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/environment/ament_prefix_path.dsv
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/environment/path.sh
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/environment/path.dsv
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/local_setup.bash
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/local_setup.sh
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/local_setup.zsh
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/local_setup.dsv
+[8.209s] -- Installing: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.dsv
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/ament_index/resource_index/packages/armrobot_motion
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/cmake/armrobot_motionConfig.cmake
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/cmake/armrobot_motionConfig-version.cmake
+[8.209s] -- Up-to-date: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion/share/armrobot_motion/package.xml
+[8.212s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_motion

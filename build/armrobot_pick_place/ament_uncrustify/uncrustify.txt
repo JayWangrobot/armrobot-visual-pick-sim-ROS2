@@ -1,0 +1,20 @@
+-- run_test.py: invoking following command in '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_pick_place':
+ - /opt/ros/humble/bin/ament_uncrustify --xunit-file /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml
+
+No code style divergence in file 'include/armrobot_pick_place/gazebo_attachment_client.hpp'
+
+No code style divergence in file 'include/armrobot_pick_place/gripper_client.hpp'
+
+No code style divergence in file 'src/clients/gazebo_attachment_client.cpp'
+
+No code style divergence in file 'src/clients/gripper_client.cpp'
+
+No code style divergence in file 'src/nodes/pick_place_node.cpp'
+
+No code style divergence in file 'src/nodes/red_cube_detector_node.cpp'
+
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_pick_place/test_results/armrobot_pick_place/uncrustify.xunit.xml'

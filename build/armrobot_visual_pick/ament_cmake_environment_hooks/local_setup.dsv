@@ -1,0 +1,2 @@
+source;share/armrobot_visual_pick/environment/ament_prefix_path.sh
+source;share/armrobot_visual_pick/environment/path.sh

@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: armrobot_description
+    relative_path: urdf/ur5_robotiq.urdf.xacro
+  srdf:
+    relative_path: config/ur5_robotiq.srdf
+  package_settings:
+    author_name: 111
+    author_email: 111@qq.com
+    generated_timestamp: 1796716157
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

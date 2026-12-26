@@ -1,0 +1,1 @@
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_planning_scene/ament_cmake_core/armrobot_planning_sceneConfig-version.cmake
