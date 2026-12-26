@@ -14,7 +14,12 @@ foreach(dependency IN LISTS ros_dependencies)
   find_package(${dependency} REQUIRED)
 endforeach()
 
-add_executable(visual_pick_node src/visual_pick_node.cpp src/cube_vision.cpp)
+add_executable(visual_pick_node
+  src/visual_pick_node.cpp
+  src/rgbd_observation.cpp
+  src/cube_vision.cpp
+  src/pick_motion.cpp
+)
 target_compile_features(visual_pick_node PRIVATE cxx_std_17)
 ament_target_dependencies(visual_pick_node ${ros_dependencies})
 target_link_libraries(visual_pick_node ${OpenCV_LIBS} nlohmann_json::nlohmann_json)

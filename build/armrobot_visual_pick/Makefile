@@ -234,6 +234,54 @@ src/cube_vision.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.s
 .PHONY : src/cube_vision.cpp.s
 
+src/pick_motion.o: src/pick_motion.cpp.o
+.PHONY : src/pick_motion.o
+
+# target to build an object file
+src/pick_motion.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o
+.PHONY : src/pick_motion.cpp.o
+
+src/pick_motion.i: src/pick_motion.cpp.i
+.PHONY : src/pick_motion.i
+
+# target to preprocess a source file
+src/pick_motion.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.i
+.PHONY : src/pick_motion.cpp.i
+
+src/pick_motion.s: src/pick_motion.cpp.s
+.PHONY : src/pick_motion.s
+
+# target to generate assembly for a file
+src/pick_motion.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.s
+.PHONY : src/pick_motion.cpp.s
+
+src/rgbd_observation.o: src/rgbd_observation.cpp.o
+.PHONY : src/rgbd_observation.o
+
+# target to build an object file
+src/rgbd_observation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o
+.PHONY : src/rgbd_observation.cpp.o
+
+src/rgbd_observation.i: src/rgbd_observation.cpp.i
+.PHONY : src/rgbd_observation.i
+
+# target to preprocess a source file
+src/rgbd_observation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.i
+.PHONY : src/rgbd_observation.cpp.i
+
+src/rgbd_observation.s: src/rgbd_observation.cpp.s
+.PHONY : src/rgbd_observation.s
+
+# target to generate assembly for a file
+src/rgbd_observation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.s
+.PHONY : src/rgbd_observation.cpp.s
+
 src/visual_pick_node.o: src/visual_pick_node.cpp.o
 .PHONY : src/visual_pick_node.o
 
@@ -277,6 +325,12 @@ help:
 	@echo "... src/cube_vision.o"
 	@echo "... src/cube_vision.i"
 	@echo "... src/cube_vision.s"
+	@echo "... src/pick_motion.o"
+	@echo "... src/pick_motion.i"
+	@echo "... src/pick_motion.s"
+	@echo "... src/rgbd_observation.o"
+	@echo "... src/rgbd_observation.i"
+	@echo "... src/rgbd_observation.s"
 	@echo "... src/visual_pick_node.o"
 	@echo "... src/visual_pick_node.i"
 	@echo "... src/visual_pick_node.s"

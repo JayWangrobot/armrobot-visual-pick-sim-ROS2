@@ -6,7 +6,10 @@
 
 红色检测给出目标的像素范围，深度给出可见表面的三维点，手眼外参与当前法兰位姿把点变换到基座下。[视觉抓取节点](src/visual_pick_node.cpp)实现一次观察、定位、预抓、接近、闭合和抬升。
 
-视觉处理集中在 [cube_vision.cpp](src/cube_vision.cpp)，按红色掩膜、有效深度、反投影、坐标变换和顶面拟合的顺序阅读。该模块接收 `cv::Mat` 图像、相机内参和光学帧到基座的变换，输出基座下的方块中心和边方向。抓取节点负责 ROS 图像同步、TF 查询和 MoveIt 执行。
+- [cube_vision.cpp](src/cube_vision.cpp) 处理红色掩膜、有效深度、反投影和顶面拟合，返回相机光学坐标系下的方块中心与旋转矩阵。输入包括 RGB-D 图像、相机内参与相机系下的顶面平面先验。
+- [pick_motion.cpp](src/pick_motion.cpp) 负责到达观察位、MoveIt 规划执行、碰撞场景、夹爪动作和抬升验收。抓取接口接收 `base_link` 下的方块位姿。
+- [rgbd_observation.cpp](src/rgbd_observation.cpp) 负责图像同步、停稳判定、TF 查询和手眼坐标转换，并将基座目标发布到 RViz。
+- [visual_pick_node.cpp](src/visual_pick_node.cpp) 按顺序调用运动与观测模块，串起观察、定位、目标显示与抓取。
 
 ## 启动方式
 
@@ -18,7 +21,7 @@ source install/setup.bash
 ros2 launch armrobot_visual_pick visual_pick.launch.py
 ```
 
-观察位是源码 `observe` 里的六轴关节角，沿用 `pose1`。当前 TCP 按 50 mm 方块的指垫中心建模，夹爪闭合目标为 `0.38 rad`。节点无法在观察位获得有效三维目标时会退出。抓取节点退出后，两个窗口继续显示仿真和规划场景，便于查看最后状态。
+观察位是 `pick_motion.cpp` 中 `observation_joints` 里的六轴关节角，沿用 `pose1`。当前 TCP 按 50 mm 方块的指垫中心建模，夹爪闭合目标为 `0.38 rad`。节点无法在观察位获得有效三维目标时会退出。抓取节点退出后，两个窗口继续显示仿真和规划场景，便于查看最后状态。
 
 仿真入口默认在夹爪闭合且两侧实际指垫通过位置检查后，调用 Gazebo 附着插件保持夹持。可传 `simulate_attachment:=false` 单独调试纯摩擦夹持。成功抬升后保持夹爪闭合，下一轮测试前应重置场景。标定结果默认读取项目中的 JSON，运行目录不同时可用 `calibration_file:=绝对路径`。
 
@@ -44,7 +47,7 @@ ros2 launch armrobot_visual_pick visual_pick.launch.py
 
 ## 1. 运动到观察位，采集同步数据
 
-从已有 [pose1–pose4](../armrobot_motion/src/move_to_pose.cpp) 中试选一组观察位，在红方块世界通过 MoveIt 验证可达、无碰撞、夹爪和腕部不会遮挡方块。要求试验区域中整个方块具有足够的像素和有效深度。通过验证后，把该组六轴弧度值记录为 `observe`。
+从已有 [pose1–pose4](../armrobot_motion/src/move_to_pose.cpp) 中试选一组观察位，在红方块世界通过 MoveIt 验证可达、无碰撞、夹爪和腕部不会遮挡方块。要求试验区域中整个方块具有足够的像素和有效深度。通过验证后，把该组六轴弧度值记录为 `observation_joints`。
 
 轨迹执行成功后检查关节速度或连续关节位置，确认停稳。使用 ROS 仿真时间，从停稳后到达的消息中匹配 RGB 与深度帧，优先使用相同时间戳，必要时用近似同步并记录时差。读取对应的相机内参，以图像时间戳查询 `base_link ← flange` 的 TF。若直接做 FK，则用同一时刻的关节角和同一套 URDF。抓取程序应拒绝超时帧、缺失的 TF 和不同步的观测。
 
@@ -73,7 +76,7 @@ p_base = T_base_link_flange(t_image) @ T_flange_camera @ p_camera
 
 这条链应显式使用标定外参。实时 TF 负责提供 `base_link ← flange`，直接查 `base_link ← wrist_depth_camera_optical_frame` 会用 URDF 中的安装外参。可以在 RViz 用 `base_link` 下的 Marker 显示推算点，并用 Gazebo 真值独立验收。方块中心和顶面中心须分别与对应真值比较。
 
-相机看到的是方块表面。俯视时，把目标点云转换到基座后，用接近平行桌面的顶面点拟合高度与水平轮廓，再通过轮廓中心估计顶面中心。确认方块平放后，从顶面中心沿桌面法向朝下偏移半个边长（25 mm），得到方块中心。若点集大多来自侧面、轮廓被遮挡或顶面高度异常，就调整观察位重新采集。
+相机看到的是方块表面。节点把已知顶面平面表示成相机系下的法向与高度。视觉模块据此筛出顶面点，在平行于顶面的二维坐标中拟合矩形，再沿法向朝下偏移半个边长（25 mm）得到相机系方块中心。节点用同一个刚体变换将中心和旋转一起转换到基座。若点集大多来自侧面、轮廓被遮挡或顶面高度异常，就调整观察位重新采集。
 
 抓取位置选在方块两侧可夹持高度，夹爪开口朝向与方块一组对边匹配。首版可先用固定放置朝向调试，改变方块朝向后的测试应从基座 XY 平面上的顶面轮廓拟合边方向。正方形有 90° 对称性，可选择 MoveIt 可达且腕部动作较小的等价方向。
 

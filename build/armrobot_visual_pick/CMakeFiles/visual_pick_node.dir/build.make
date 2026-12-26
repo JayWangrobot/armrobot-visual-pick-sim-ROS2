@@ -83,10 +83,24 @@ CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/visual_pick_node.cpp -o CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.s
 
+CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o: CMakeFiles/visual_pick_node.dir/flags.make
+CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/rgbd_observation.cpp
+CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o: CMakeFiles/visual_pick_node.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o -MF CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o.d -o CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o -c /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/rgbd_observation.cpp
+
+CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/rgbd_observation.cpp > CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.i
+
+CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/rgbd_observation.cpp -o CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.s
+
 CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o: CMakeFiles/visual_pick_node.dir/flags.make
 CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/cube_vision.cpp
 CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o: CMakeFiles/visual_pick_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o -MF CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o.d -o CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o -c /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/cube_vision.cpp
 
 CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.i: cmake_force
@@ -97,16 +111,34 @@ CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/cube_vision.cpp -o CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.s
 
+CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o: CMakeFiles/visual_pick_node.dir/flags.make
+CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/pick_motion.cpp
+CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o: CMakeFiles/visual_pick_node.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o -MF CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o.d -o CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o -c /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/pick_motion.cpp
+
+CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/pick_motion.cpp > CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.i
+
+CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/pick_motion.cpp -o CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.s
+
 # Object files for target visual_pick_node
 visual_pick_node_OBJECTS = \
 "CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.o" \
-"CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o"
+"CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o" \
+"CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o" \
+"CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o"
 
 # External object files for target visual_pick_node
 visual_pick_node_EXTERNAL_OBJECTS =
 
 visual_pick_node: CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.o
+visual_pick_node: CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o
 visual_pick_node: CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o
+visual_pick_node: CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o
 visual_pick_node: CMakeFiles/visual_pick_node.dir/build.make
 visual_pick_node: /opt/ros/humble/lib/libcontrol_msgs__rosidl_typesupport_fastrtps_c.so
 visual_pick_node: /opt/ros/humble/lib/libcontrol_msgs__rosidl_typesupport_fastrtps_cpp.so
@@ -399,7 +431,7 @@ visual_pick_node: /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.4.5.4d
 visual_pick_node: /usr/lib/x86_64-linux-gnu/libopencv_flann.so.4.5.4d
 visual_pick_node: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.5.4d
 visual_pick_node: CMakeFiles/visual_pick_node.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable visual_pick_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable visual_pick_node"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/visual_pick_node.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
