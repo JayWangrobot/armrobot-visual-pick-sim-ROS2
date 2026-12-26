@@ -1,4 +1,4 @@
-# UR5 RGB-D 视觉抓取仿真
+# 基于ROS2的UR5机械臂视觉抓取仿真
 
 基于 ROS 2 Humble、Gazebo Classic 和 MoveIt 2 的机械臂仿真工作区。项目使用 UR5、Robotiq 2F-85 夹爪和腕部 RGB-D 相机，支持关节控制、相机画面与数据采集、眼在手上标定，以及桌面红方块的视觉定位、抓取和抬升。
 
