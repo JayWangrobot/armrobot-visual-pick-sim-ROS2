@@ -1,8 +1,0 @@
-[31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:163 (message):
-  ament_cmake_symlink_install_files() can't find
-  '/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/ur5_forward_kinematics.txt'
-Call Stack (most recent call first):
-  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:325 (ament_cmake_symlink_install_files)
-  cmake_install.cmake:46 (include)
-
-[0m
