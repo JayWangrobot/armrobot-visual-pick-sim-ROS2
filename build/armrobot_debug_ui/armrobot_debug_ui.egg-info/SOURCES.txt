@@ -11,5 +11,6 @@ setup.py
 ../../build/armrobot_debug_ui/armrobot_debug_ui.egg-info/zip-safe
 armrobot_debug_ui/__init__.py
 armrobot_debug_ui/armrobot_debug_ui.py
+armrobot_debug_ui/pointcloud_capture.py
 launch/debug_ui.launch.py
 resource/armrobot_debug_ui

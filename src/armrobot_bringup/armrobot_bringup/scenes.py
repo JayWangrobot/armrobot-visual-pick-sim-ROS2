@@ -14,12 +14,17 @@ class Scene:
     rviz: str
     collision_node: str
     sorting: bool = False
+    reconstruction: bool = False
 
 
 _SCENES = {
     "table": Scene("table_pick_scene.world", "visual_pick.rviz", "table_collision_node"),
     "handeye": Scene("handeye_calibration.world", "handeye_demo.rviz", "handeye_collision_node"),
     "sorting": Scene("color_sorting_scene.world", "color_sorting.rviz", "table_collision_node", sorting=True),
+    "reconstruction": Scene(
+        "reconstruction_scene.world", "reconstruction.rviz", "table_collision_node",
+        reconstruction=True,
+    ),
 }
 SCENE_NAMES = tuple(_SCENES)
 

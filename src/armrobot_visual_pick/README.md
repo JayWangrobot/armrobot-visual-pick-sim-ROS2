@@ -1,15 +1,19 @@
-# UR5 视觉抓取方案
+# armrobot_visual_pick
 
-## 目标与可行性
+通过腕部 RGB-D 定位 50 mm 方块，由 MoveIt 执行单件抓放或三色双料盒分拣。单红方块和整轮自动分拣完成后回 Home。调试界面每次选择一种颜色，单件完成后回观察位。
 
-使用现有 UR5、Robotiq 2F-85、腕部 RGB-D 相机、MoveIt 2 和 Gazebo，完成桌面上单个红色方块的自主定位、抓取和抬升。第一版假设方块静止、平放、边长 50 mm，机械臂到达预设观察姿态后停稳再采集。当前手眼外参在仿真中与 URDF 安装外参相差约 0.352 mm、0.119°，可以作为初版定位的输入。实际定位和抓取精度按后文逐阶段测量。
+## 文件与模块
 
-红色检测给出目标的像素范围，深度给出可见表面的三维点，手眼外参与当前法兰位姿把点变换到基座下。[视觉抓取节点](src/visual_pick_node.cpp)随后调度抓取、抬升、入盒与回 Home。
-
-- [cube_vision.cpp](src/cube_vision.cpp) 处理红色掩膜、有效深度、反投影和顶面拟合，返回相机光学坐标系下的方块中心与旋转矩阵。输入包括 RGB-D 图像、相机内参与相机系下的顶面平面先验。
-- [pick_motion.cpp](src/pick_motion.cpp) 负责到达观察位、MoveIt 规划执行、碰撞场景、夹爪动作以及抬升和入盒验收。抓取接口接收 `base_link` 下的方块位姿。
-- [rgbd_observation.cpp](src/rgbd_observation.cpp) 负责图像同步、停稳判定、TF 查询和手眼坐标转换，并将基座目标发布到 RViz。
-- [visual_pick_node.cpp](src/visual_pick_node.cpp) 按顺序调用运动与观测模块，串起观察、定位、目标显示与抓取。
+| 文件 | 作用 |
+| --- | --- |
+| [visual_pick.launch.py](launch/visual_pick.launch.py) | 加载单红方块世界与 MoveIt，延时启动自动抓放 |
+| [color_sorting.launch.py](launch/color_sorting.launch.py) | 加载三色双料盒工作站，选择自动、服务触发或界面交互模式 |
+| [visual_pick_node.cpp](src/visual_pick_node.cpp) | 节点入口，读取参数，启动 ROS 执行器，按模式串联观测、运动和分拣模块 |
+| [cube_vision.cpp](src/cube_vision.cpp) 与 [cube_vision.hpp](src/cube_vision.hpp) | 视觉算法及其接口。用 OpenCV 按颜色筛选目标，过滤深度，拟合顶面，返回相机光学帧下的方块位姿 |
+| [rgbd_observation.cpp](src/rgbd_observation.cpp) 与 [rgbd_observation.hpp](src/rgbd_observation.hpp) | 同步 RGB-D、判断停稳、检查内参并查询图像时刻的 TF，结合手眼外参得到基座目标并发布 RViz 标记 |
+| [pick_motion.cpp](src/pick_motion.cpp) 与 [pick_motion.hpp](src/pick_motion.hpp) | 运动接口及实现，负责观察位、轨迹规划执行、碰撞场景、夹爪、Gazebo 固定关节及入盒验收 |
+| [sorting_task.cpp](src/sorting_task.cpp) 与 [sorting_task.hpp](src/sorting_task.hpp) | 定义颜色和料盒的映射，并组织整轮分拣与单件抓放 |
+| [sorting_control.cpp](src/sorting_control.cpp) 与 [sorting_control.hpp](src/sorting_control.hpp) | 提供界面使用的 Home、观察位、逐色任务服务以及状态发布 |
 
 ## 启动方式
 
@@ -26,6 +30,18 @@ ros2 launch armrobot_visual_pick visual_pick.launch.py
 仿真入口默认使用 Gazebo 固定关节辅助夹持。可传 `simulate_attachment:=false` 测试纯摩擦夹持。一轮结束后方块留在盒里，下一轮测试前应重置场景。标定结果默认读取项目中的 JSON，运行目录不同时可用 `calibration_file:=绝对路径`。
 
 每帧法兰位姿由同一 URDF 的六轴正运动学决定。固定关节原点矩阵、含关节角的乘积公式和零位矩阵见 [UR5 正运动学 TXT](../armrobot_handeye_calibration/ur5_forward_kinematics.txt)。节点从 TF 读取图像时刻的位姿。
+
+## 调整参数
+
+| 位置 | 参数 |
+| --- | --- |
+| 两个 launch | `start_delay` 默认 8 秒，`gazebo_gui` 和 `use_rviz` 控制窗口，`calibration_file` 指定手眼 JSON，`simulate_attachment` 选择固定关节或摩擦夹持 |
+| 分拣 launch | `auto_start` 控制整轮自动开始，`interactive` 启用逐件服务 |
+| `pick_motion.cpp` | `observation_joints`、`pregrasp_height`、`cartesian_step`、`attachment_grip_angle` 与 `friction_grip_angle`、`single_bin` |
+| `cube_vision.cpp` | 各颜色的 HSV 阈值、目标轮廓与顶面拟合条件 |
+| `sorting_task.cpp` | `items` 中的料盒尺寸、中心及颜色对应落点 |
+
+料盒移动后，需要同步 Gazebo SDF、MoveIt 碰撞物和本包的落点配置。
 
 ## 场景与接口
 

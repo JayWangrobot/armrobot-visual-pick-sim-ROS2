@@ -47,6 +47,11 @@ def configure_scene(context):
     rviz = LaunchConfiguration("rviz_config").perform(context) or PathJoinSubstitution(
         [FindPackageShare("armrobot_bringup"), "rviz", profile.rviz]
     ).perform(context)
+    collision_parameters = {}
+    if profile.sorting:
+        collision_parameters["sorting"] = True
+    if profile.reconstruction:
+        collision_parameters["reconstruction"] = True
     return [
         SetLaunchConfiguration("rviz_config", rviz),
         LogInfo(msg=f"MoveIt 场景 {scene}，RViz 配置 {rviz}"),
@@ -54,7 +59,7 @@ def configure_scene(context):
             package="armrobot_planning_scene",
             executable=profile.collision_node,
             name="sorting_collision_node" if profile.sorting else profile.collision_node,
-            parameters=[{"sorting": True}] if profile.sorting else [],
+            parameters=[collision_parameters] if collision_parameters else [],
             output="screen",
             condition=IfCondition(LaunchConfiguration("load_planning_scene")),
         ),

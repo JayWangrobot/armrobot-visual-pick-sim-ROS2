@@ -3,8 +3,10 @@ import math
 import signal
 import threading
 import tkinter as tk
+from collections import deque
 from datetime import datetime
 from pathlib import Path
+from time import monotonic
 from tkinter import messagebox, ttk
 
 import rclpy
@@ -13,10 +15,12 @@ from rclpy.action import ActionClient
 from rclpy.node import Node
 from rclpy.qos import DurabilityPolicy, QoSProfile
 from rclpy.signals import SignalHandlerOptions
-from sensor_msgs.msg import Image, JointState
+from sensor_msgs.msg import Image, JointState, PointCloud2
 from std_msgs.msg import String
 from std_srvs.srv import Trigger
 from trajectory_msgs.msg import JointTrajectoryPoint
+
+from .pointcloud_capture import save_sample, stamp_ns
 
 
 JOINT_NAMES = [
@@ -42,6 +46,9 @@ class ArmrobotDebugNode(Node):
         self.latest_positions = {}
         self.latest_image = None
         self.image_lock = threading.Lock()
+        self.cloud_lock = threading.Lock()
+        self.latest_cloud = None
+        self.joint_samples = deque(maxlen=200)
         self.last_result = None
         self.sorting_enabled = self.declare_parameter("sorting_enabled", False).value
         self.sorting_state = ("offline", "请使用分拣场景启动", frozenset())
@@ -62,12 +69,41 @@ class ArmrobotDebugNode(Node):
         self.image_sub = self.create_subscription(
             Image, "/wrist_depth_camera/camera/image_raw", self.image_callback, 10
         )
+        self.cloud_sub = self.create_subscription(
+            PointCloud2, "/wrist_depth_camera/camera/points", self.cloud_callback, 1
+        )
         self.trajectory_client = ActionClient(
             self, FollowJointTrajectory, "/arm_controller/follow_joint_trajectory"
         )
 
     def joint_state_callback(self, message):
-        self.latest_positions.update(dict(zip(message.name, message.position)))
+        positions = dict(zip(message.name, message.position))
+        self.latest_positions.update(positions)
+        if all(name in positions and math.isfinite(positions[name]) for name in JOINT_NAMES):
+            with self.cloud_lock:
+                self.joint_samples.append((
+                    stamp_ns(message.header.stamp), {name: positions[name] for name in JOINT_NAMES}
+                ))
+
+    def cloud_callback(self, message):
+        if message.width and message.height and message.data:
+            with self.cloud_lock:
+                self.latest_cloud = (message, monotonic())
+
+    def pointcloud_sample(self):
+        with self.cloud_lock:
+            latest = self.latest_cloud
+            samples = tuple(self.joint_samples)
+        if latest is None or monotonic() - latest[1] > 1.0:
+            raise ValueError("没有收到新鲜的腕部点云")
+        cloud = latest[0]
+        cloud_stamp = stamp_ns(cloud.header.stamp)
+        if not samples:
+            raise ValueError("没有收到完整的六轴关节角")
+        joint_stamp, positions = min(samples, key=lambda sample: abs(sample[0] - cloud_stamp))
+        if abs(joint_stamp - cloud_stamp) > 50_000_000:
+            raise ValueError("点云和关节角的时间差超过 50 ms")
+        return cloud, joint_stamp, positions
 
     def sorting_state_callback(self, message):
         state, _, payload = message.data.partition("|")
@@ -131,10 +167,12 @@ class DebugWindow:
             package_root = Path("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_debug_ui")
         self.image_dir = package_root / "data" / "image"
         self.joint_dir = package_root / "data" / "Joint_angle"
+        self.cloud_data_dir = package_root.parent / "armrobot_3d_reconstruction" / "data"
         self.image_dir.mkdir(parents=True, exist_ok=True)
         self.joint_dir.mkdir(parents=True, exist_ok=True)
         self.status = tk.StringVar(value="等待 /joint_states 和机械臂控制器")
         self.capture_status = tk.StringVar(value="等待图像与关节反馈")
+        self.cloud_status = tk.StringVar(value="保存相机坐标系下的点云及对应关节角")
         self.sorting_status = tk.StringVar(value=self.node.sorting_state[1])
         self.sorting_request = None
         self.sorting_error = None
@@ -190,12 +228,31 @@ class DebugWindow:
             anchor="w", pady=(8, 0)
         )
 
-        calibration = ttk.LabelFrame(content, text="相机画面", padding=10)
-        calibration.grid(row=0, column=1, rowspan=2, sticky="new")
+        sensors = ttk.Frame(content)
+        sensors.grid(row=0, column=1, rowspan=2, sticky="new")
+        calibration = ttk.LabelFrame(sensors, text="相机画面", padding=10)
+        calibration.pack(fill="x")
         self.camera_label = ttk.Label(calibration, text="等待腕部相机图像…")
         self.camera_label.pack(pady=(0, 8))
         ttk.Button(calibration, text="采集当前图像和关节角", command=self.capture_data).pack()
         ttk.Label(calibration, textvariable=self.capture_status, wraplength=340).pack(pady=(8, 0))
+
+        reconstruction = ttk.LabelFrame(sensors, text="三维点云配准", padding=10)
+        reconstruction.pack(fill="x", pady=(12, 0))
+        self.capture_cloud_button = ttk.Button(
+            reconstruction, text="采集点云和当前关节角", command=self.capture_pointcloud
+        )
+        self.capture_cloud_button.pack()
+        ttk.Label(reconstruction, textvariable=self.cloud_status, wraplength=340).pack(pady=(8, 0))
+
+    def capture_pointcloud(self):
+        try:
+            cloud, joint_stamp, positions = self.node.pointcloud_sample()
+            ply, joints, count = save_sample(self.cloud_data_dir, cloud, joint_stamp, positions)
+        except (OSError, TypeError, ValueError) as error:
+            self.cloud_status.set(f"采集失败：{error}")
+            return
+        self.cloud_status.set(f"已保存 {count:,} 个点\n{ply}\n{joints}")
 
     def send_sorting(self, command):
         client = self.node.sorting_clients.get(command)

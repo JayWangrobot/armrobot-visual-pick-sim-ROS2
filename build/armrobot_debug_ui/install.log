@@ -1,7 +1,9 @@
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui/__init__.py
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui/armrobot_debug_ui.py
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui/pointcloud_capture.py
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui/__pycache__/__init__.cpython-310.pyc
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui/__pycache__/armrobot_debug_ui.cpython-310.pyc
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/lib/python3.10/site-packages/armrobot_debug_ui/__pycache__/pointcloud_capture.cpython-310.pyc
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/ament_index/resource_index/packages/armrobot_debug_ui
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/package.xml
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui/share/armrobot_debug_ui/launch/debug_ui.launch.py

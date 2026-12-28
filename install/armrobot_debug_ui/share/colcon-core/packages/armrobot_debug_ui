@@ -1,1 +1,1 @@
-armrobot_bringup:armrobot_visual_pick:control_msgs:launch:launch_ros:python3-tk:rclpy:sensor_msgs:std_msgs:std_srvs:trajectory_msgs
+armrobot_bringup:armrobot_visual_pick:control_msgs:launch:launch_ros:python3-numpy:python3-tk:rclpy:sensor_msgs:sensor_msgs_py:std_msgs:std_srvs:trajectory_msgs

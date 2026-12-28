@@ -4041,20 +4041,19 @@ CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o
  /opt/ros/humble/include/rclcpp/rclcpp/create_timer.hpp
  /opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/get_node_base_interface.hpp
  /opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_base_interface_traits.hpp
- /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/pick_motion.hpp
- /usr/include/eigen3/Eigen/Geometry
- /usr/include/eigen3/Eigen/Core
- /usr/include/eigen3/Eigen/src/Core/util/DisableStupidWarnings.h
- /usr/include/eigen3/Eigen/src/Core/util/Macros.h
- /usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h
- /usr/lib/gcc/x86_64-linux-gnu/11/include/mmintrin.h
+ /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/cube_vision.hpp
+ /usr/include/opencv4/opencv2/core.hpp
+ /usr/include/opencv4/opencv2/core/cvdef.h
+ /usr/include/opencv4/opencv2/core/version.hpp
+ /usr/include/opencv4/opencv2/core/hal/interface.h
+ /usr/include/c++/11/cstddef
+ /usr/include/opencv4/opencv2/core/cv_cpu_dispatch.h
  /usr/lib/gcc/x86_64-linux-gnu/11/include/emmintrin.h
  /usr/lib/gcc/x86_64-linux-gnu/11/include/xmmintrin.h
+ /usr/lib/gcc/x86_64-linux-gnu/11/include/mmintrin.h
  /usr/lib/gcc/x86_64-linux-gnu/11/include/mm_malloc.h
- /usr/include/c++/11/complex
- /usr/include/eigen3/Eigen/src/Core/util/MKL_support.h
- /usr/include/c++/11/cstddef
- /usr/include/c++/11/cassert
+ /usr/include/opencv4/opencv2/core/base.hpp
+ /usr/include/opencv4/opencv2/opencv_modules.hpp
  /usr/include/c++/11/climits
  /usr/lib/gcc/x86_64-linux-gnu/11/include/limits.h
  /usr/lib/gcc/x86_64-linux-gnu/11/include/syslimits.h
@@ -4065,6 +4064,37 @@ CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o
  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h
  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h
  /usr/include/x86_64-linux-gnu/bits/uio_lim.h
+ /usr/include/opencv4/opencv2/core/cvstd.hpp
+ /usr/include/opencv4/opencv2/core/cvstd_wrapper.hpp
+ /usr/include/opencv4/opencv2/core/neon_utils.hpp
+ /usr/include/opencv4/opencv2/core/vsx_utils.hpp
+ /usr/include/opencv4/opencv2/core/check.hpp
+ /usr/include/opencv4/opencv2/core/traits.hpp
+ /usr/include/opencv4/opencv2/core/matx.hpp
+ /usr/include/opencv4/opencv2/core/saturate.hpp
+ /usr/include/opencv4/opencv2/core/fast_math.hpp
+ /usr/include/opencv4/opencv2/core/types.hpp
+ /usr/include/c++/11/cfloat
+ /usr/lib/gcc/x86_64-linux-gnu/11/include/float.h
+ /usr/include/opencv4/opencv2/core/mat.hpp
+ /usr/include/opencv4/opencv2/core/bufferpool.hpp
+ /usr/include/opencv4/opencv2/core/mat.inl.hpp
+ /usr/include/opencv4/opencv2/core/persistence.hpp
+ /usr/include/opencv4/opencv2/core/operations.hpp
+ /usr/include/opencv4/opencv2/core/cvstd.inl.hpp
+ /usr/include/c++/11/complex
+ /usr/include/opencv4/opencv2/core/utility.hpp
+ /usr/include/opencv4/opencv2/core/optim.hpp
+ /usr/include/opencv4/opencv2/core/ovx.hpp
+ /usr/include/opencv4/opencv2/core/cvdef.h
+ /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/pick_motion.hpp
+ /usr/include/eigen3/Eigen/Geometry
+ /usr/include/eigen3/Eigen/Core
+ /usr/include/eigen3/Eigen/src/Core/util/DisableStupidWarnings.h
+ /usr/include/eigen3/Eigen/src/Core/util/Macros.h
+ /usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h
+ /usr/include/eigen3/Eigen/src/Core/util/MKL_support.h
+ /usr/include/c++/11/cassert
  /usr/include/eigen3/Eigen/src/Core/util/Constants.h
  /usr/include/eigen3/Eigen/src/Core/util/Meta.h
  /usr/include/eigen3/Eigen/src/Core/util/ForwardDeclarations.h
@@ -4745,8 +4775,6 @@ CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o
  /opt/ros/humble/include/tf2/tf2/LinearMath/Matrix3x3.hpp
  /opt/ros/humble/include/tf2/tf2/LinearMath/Vector3.hpp
  /opt/ros/humble/include/tf2/tf2/LinearMath/Scalar.hpp
- /usr/include/c++/11/cfloat
- /usr/lib/gcc/x86_64-linux-gnu/11/include/float.h
  /opt/ros/humble/include/tf2/tf2/LinearMath/MinMax.hpp
  /opt/ros/humble/include/tf2/tf2/visibility_control.h
  /opt/ros/humble/include/tf2/tf2/LinearMath/Quaternion.hpp

@@ -85,9 +85,17 @@ int main(int argc, char ** argv)
       "work_table_back_right_leg", world_frame,
       {leg_x_size, leg_y_size, leg_z_size}, {1.17, -0.36, leg_z_center}));
 
-  // 分拣世界的初始碰撞几何与 color_sorting_scene.world 对应。
-  // 视觉节点在每次抓取前用观测结果更新目标工件的位姿。
-  if (node->declare_parameter("sorting", false)) {
+  if (node->declare_parameter("reconstruction", false)) {
+    // 三段箱体与 reconstruction_scene.world 的阶梯块一致，底部都接触桌面。
+    constexpr std::array<double, 3> heights{0.02, 0.05, 0.08};
+    for (std::size_t i = 0; i < heights.size(); ++i) {
+      const double x = 0.49 + 0.06 * i;
+      const double height = heights[i];
+      scene_objects.push_back(make_box("reference_step_" + std::to_string(i + 1), world_frame,
+        {0.06, 0.14, height}, {x, 0.0, height / 2}));
+    }
+  } else if (node->declare_parameter("sorting", false)) {
+    // 分拣世界的初始碰撞几何与 color_sorting_scene.world 对应。
     const auto add_bin = [&](const std::string & name, double y) {
       constexpr double x = 0.62;
       scene_objects.push_back(make_box(name + "_bottom", world_frame,
@@ -153,7 +161,7 @@ int main(int argc, char ** argv)
   if (applied) {
     RCLCPP_INFO(
       node->get_logger(),
-      "已向 MoveIt Planning Scene 添加 %zu 个场景碰撞物（桌子、料盒和工件；参考坐标系：%s）。",
+      "已向 MoveIt Planning Scene 添加 %zu 个场景碰撞物（参考坐标系：%s）。",
       scene_objects.size(), world_frame.c_str());
     rclcpp::shutdown();
     return 0;

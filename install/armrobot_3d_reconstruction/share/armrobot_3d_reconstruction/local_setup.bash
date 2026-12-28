@@ -1,0 +1,1 @@
+/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_3d_reconstruction/ament_cmake_environment_hooks/local_setup.bash

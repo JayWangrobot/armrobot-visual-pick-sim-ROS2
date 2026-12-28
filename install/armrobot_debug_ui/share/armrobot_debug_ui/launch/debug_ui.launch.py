@@ -41,8 +41,8 @@ def launch_scene(context):
 def generate_launch_description():
     return LaunchDescription([
         DeclareLaunchArgument(
-            "scene", default_value="sorting", choices=SCENE_NAMES,
-            description="三色分拣、手眼标定或原来的单方块场景。",
+            "scene", default_value="reconstruction", choices=SCENE_NAMES,
+            description="三色分拣、手眼标定、单方块或三维重建场景。",
         ),
         DeclareLaunchArgument(
             "gazebo_gui", default_value="true", description="是否显示 Gazebo 图形窗口。",
@@ -52,3 +52,11 @@ def generate_launch_description():
         ),
         OpaqueFunction(function=launch_scene),
     ])
+# _SCENES = {
+#     "table": Scene("table_pick_scene.world", "visual_pick.rviz", "table_collision_node"),
+#     "handeye": Scene("handeye_calibration.world", "handeye_demo.rviz", "handeye_collision_node"),
+#     "sorting": Scene("color_sorting_scene.world", "color_sorting.rviz", "table_collision_node", sorting=True),
+#     "reconstruction": Scene(
+#         "reconstruction_scene.world", "reconstruction.rviz", "table_collision_node",
+#         reconstruction=True,
+#     ),

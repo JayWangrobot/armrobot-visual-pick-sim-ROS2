@@ -1,0 +1,183 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <!-- 三维重建用的已知尺寸阶梯块。桌面高度为 world Z=0。 -->
+  <world name="reconstruction_scene">
+    <gravity>0 0 -9.81</gravity>
+
+    <light name="sun" type="directional">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.2 -1</direction>
+    </light>
+
+    <model name="ground_plane">
+      <pose>0 0 -0.75 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>100</mu>
+                <mu2>100</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="visual">
+          <cast_shadows>false</cast_shadows>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+          <material>
+            <ambient>0.55 0.55 0.55 1</ambient>
+            <diffuse>0.55 0.55 0.55 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="work_table">
+      <pose>0.55 0 0 0 0 0</pose>
+      <static>true</static>
+      <link name="tabletop">
+        <pose>0 0 -0.025 0 0 0</pose>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.4 0.85 0.05</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1.4 0.85 0.05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.45 0.27 0.12 1</ambient>
+            <diffuse>0.45 0.27 0.12 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <link name="front_left_leg">
+        <pose>-0.62 0.36 -0.375 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.05 0.05 0.75</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.05 0.05 0.75</size></box></geometry>
+          <material>
+            <ambient>0.35 0.35 0.35 1</ambient>
+            <diffuse>0.35 0.35 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="front_right_leg">
+        <pose>-0.62 -0.36 -0.375 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.05 0.05 0.75</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.05 0.05 0.75</size></box></geometry>
+          <material>
+            <ambient>0.35 0.35 0.35 1</ambient>
+            <diffuse>0.35 0.35 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="back_left_leg">
+        <pose>0.62 0.36 -0.375 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.05 0.05 0.75</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.05 0.05 0.75</size></box></geometry>
+          <material>
+            <ambient>0.35 0.35 0.35 1</ambient>
+            <diffuse>0.35 0.35 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="back_right_leg">
+        <pose>0.62 -0.36 -0.375 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.05 0.05 0.75</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.05 0.05 0.75</size></box></geometry>
+          <material>
+            <ambient>0.35 0.35 0.35 1</ambient>
+            <diffuse>0.35 0.35 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- 模型中心与桌面中心重合。三个连续台面沿 X 轴依次升高。 -->
+    <model name="reference_step_block">
+      <pose>0.55 0 0 0 0 0</pose>
+      <static>true</static>
+      <link name="block">
+        <collision name="low">
+          <pose>-0.06 0 0.01 0 0 0</pose>
+          <geometry><box><size>0.06 0.14 0.02</size></box></geometry>
+        </collision>
+        <visual name="low">
+          <pose>-0.06 0 0.01 0 0 0</pose>
+          <geometry><box><size>0.06 0.14 0.02</size></box></geometry>
+          <material>
+            <ambient>0.29 0.42 0.48 1</ambient>
+            <diffuse>0.38 0.55 0.63 1</diffuse>
+            <specular>0.04 0.04 0.04 1</specular>
+          </material>
+        </visual>
+        <collision name="middle">
+          <pose>0 0 0.025 0 0 0</pose>
+          <geometry><box><size>0.06 0.14 0.05</size></box></geometry>
+        </collision>
+        <visual name="middle">
+          <pose>0 0 0.025 0 0 0</pose>
+          <geometry><box><size>0.06 0.14 0.05</size></box></geometry>
+          <material>
+            <ambient>0.29 0.42 0.48 1</ambient>
+            <diffuse>0.38 0.55 0.63 1</diffuse>
+            <specular>0.04 0.04 0.04 1</specular>
+          </material>
+        </visual>
+        <collision name="high">
+          <pose>0.06 0 0.04 0 0 0</pose>
+          <geometry><box><size>0.06 0.14 0.08</size></box></geometry>
+        </collision>
+        <visual name="high">
+          <pose>0.06 0 0.04 0 0 0</pose>
+          <geometry><box><size>0.06 0.14 0.08</size></box></geometry>
+          <material>
+            <ambient>0.29 0.42 0.48 1</ambient>
+            <diffuse>0.38 0.55 0.63 1</diffuse>
+            <specular>0.04 0.04 0.04 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

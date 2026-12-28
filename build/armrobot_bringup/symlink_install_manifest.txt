@@ -12,6 +12,7 @@
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/launch/gazebo_sim.launch.py
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/rviz/color_sorting.rviz
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/rviz/handeye_demo.rviz
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/rviz/reconstruction.rviz
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/rviz/visual_pick.rviz
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/ament_index/resource_index/package_run_dependencies/armrobot_bringup
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/ament_index/resource_index/parent_prefix_path/armrobot_bringup

@@ -19,6 +19,7 @@
 """
 
 import os
+from pathlib import Path
 
 from launch import LaunchDescription
 from launch.actions import (
@@ -71,9 +72,15 @@ def _gazebo_model_path():
 def configure_world(context):
     scene = LaunchConfiguration("scene").perform(context)
     profile = get_scene(scene)
-    world = LaunchConfiguration("world_file").perform(context) or PathJoinSubstitution(
-        [FindPackageShare("armrobot_description"), "worlds", profile.world]
-    ).perform(context)
+    world = LaunchConfiguration("world_file").perform(context)
+    if not world:
+        world = PathJoinSubstitution(
+            [FindPackageShare("armrobot_description"), "worlds", profile.world]
+        ).perform(context)
+        if not Path(world).is_file():
+            raise FileNotFoundError(
+                f"场景 {scene} 的世界文件未安装：{world}。请重新构建 armrobot_description。"
+            )
     return [SetLaunchConfiguration("world_file", world), LogInfo(msg=f"Gazebo 世界 {world}")]
 
 

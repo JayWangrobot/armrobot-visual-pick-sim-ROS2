@@ -7,6 +7,7 @@
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/urdf/ur5_robotiq.urdf.xacro
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/worlds/color_sorting_scene.world
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/worlds/handeye_calibration.world
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/worlds/reconstruction_scene.world
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/worlds/table_pick_scene.world
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/ament_index/resource_index/package_run_dependencies/armrobot_description
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/ament_index/resource_index/parent_prefix_path/armrobot_description

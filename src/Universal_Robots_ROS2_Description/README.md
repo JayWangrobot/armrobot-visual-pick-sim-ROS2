@@ -2,6 +2,25 @@
 
 This repository contains description files and meshes for *Universal Robots* manipulators.
 
+## 在本项目中的用途
+
+`ur_description` 提供 UR 系列的网格、关节链、限位和标称几何。本项目的 [UR5 组合模型](../armrobot_description/urdf/ur5_robotiq.urdf.xacro) 引用其中的 UR5 宏，再装配 Robotiq 和腕部相机。
+
+```bash
+ros2 launch ur_description view_ur.launch.xml ur_type:=ur5
+```
+
+| 文件 | 作用 |
+| --- | --- |
+| [view_ur.launch.xml](launch/view_ur.launch.xml) | 展开所选型号的 Xacro，启动关节滑块、状态发布和 RViz |
+| [view_ur.launch.py](launch/view_ur.launch.py) | Python 包装入口，将 `ur_type` 转交给 XML launch |
+| [ur.urdf.xacro](urdf/ur.urdf.xacro) | 独立 UR 模型入口 |
+| [ur_macro.xacro](urdf/ur_macro.xacro) | 供组合机器人调用的 UR 关节链、连杆和几何宏 |
+| [ur.ros2_control.xacro](urdf/ur.ros2_control.xacro) | 定义 UR 的 ros2_control 硬件接口 |
+| [ur_common.xacro](urdf/inc/ur_common.xacro) 与 [ur_transmissions.xacro](urdf/inc/ur_transmissions.xacro) | 通用型号参数处理与传动描述宏 |
+| [config/ur5](config/ur5) | 本项目所用型号的标称运动学、关节限位、惯性及视觉参数 |
+| [test_ur_urdf_xacro.py](test/test_ur_urdf_xacro.py) 与 [test_view_ur_launch.py](test/test_view_ur_launch.py) | 上游 Xacro 展开与模型查看启动测试 |
+
 ## Build status
 
 ROS2 Distro | Branch | Build status | Released packages

@@ -1,0 +1,13 @@
+timestamp: 20261228_164103_302657
+pointcloud_file: cloud_20261228_164103_302657.ply
+frame_id: wrist_depth_camera_optical_frame
+cloud_stamp_ns: 132069000000
+joint_stamp_ns: 132068000000
+time_difference_ms: 1.000
+joint_unit: rad
+shoulder_pan_joint: -0.815565013
+shoulder_lift_joint: -0.612711137
+elbow_joint: 0.099352992
+wrist_1_joint: -0.234383918
+wrist_2_joint: -1.194912706
+wrist_3_joint: -1.229461872

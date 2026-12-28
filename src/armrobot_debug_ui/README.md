@@ -1,30 +1,41 @@
-# UR5 Gazebo 调试界面
+# armrobot_debug_ui
 
-在工作区根目录构建并启动：
+Tkinter 调试界面，用于查看关节状态和腕部相机、手动运动、采集数据与单件分拣。入口同时启动选中的 Gazebo 场景，默认还打开 MoveIt RViz。
+
+| 文件 | 作用 |
+| --- | --- |
+| [debug_ui.launch.py](launch/debug_ui.launch.py) | 解析 `scene`，启动 Gazebo 和 MoveIt；分拣场景额外启动交互后端 |
+| [armrobot_debug_ui.py](armrobot_debug_ui/armrobot_debug_ui.py) | 订阅关节状态、RGB、点云和分拣状态；实现关节输入、实时画面、采集按钮及 Home、观察位和颜色按钮 |
+| [pointcloud_capture.py](armrobot_debug_ui/pointcloud_capture.py) | 读取 PointCloud2 的坐标和颜色，保存二进制 PLY 与匹配的关节 TXT |
+| [__init__.py](armrobot_debug_ui/__init__.py) | Python 包入口 |
+| [setup.py](setup.py) 和 [setup.cfg](setup.cfg) | 安装 Python 节点、launch 资源并注册 `armrobot_debug_ui` 控制台脚本 |
+
+## 运行与场景选择
+
+在项目根目录加载构建好的工作区，选择一种启动方式：
 
 ```bash
-source /opt/ros/humble/setup.bash
-colcon build --packages-select armrobot_description armrobot_planning_scene armrobot_bringup armrobot_visual_pick armrobot_debug_ui
-source install/setup.bash
-ros2 launch armrobot_debug_ui debug_ui.launch.py
+ros2 launch armrobot_debug_ui debug_ui.launch.py scene:=sorting
+ros2 launch armrobot_debug_ui debug_ui.launch.py scene:=handeye
+ros2 launch armrobot_debug_ui debug_ui.launch.py scene:=reconstruction
 ```
 
-## 三色分拣
+支持 `scene:=table`。省略 `scene` 当前默认 `reconstruction`。修改 [启动文件](launch/debug_ui.launch.py) 中 `scene` 的 `default_value` 可调整默认场景。可以追加 `gazebo_gui:=false` 或 `show_rviz:=false` 关闭相应窗口。
 
-默认启动分拣场景，同时打开 Gazebo 和 MoveIt RViz。点击 **观察位置**，等六轴角度通过核对后，选择 **分拣红色方块**、**分拣黄色方块**或**分拣蓝色方块**。每次只分拣所选颜色，红、黄进入暖色料盒，蓝色进入冷色料盒。单件入盒后机械臂自动返回观察位，到位后可直接继续其他颜色。**返回 Home** 可在空闲或到达观察位后直接使用。
+## 关节与分拣操作
 
-运动期间分拣按钮锁定，成功入盒的颜色在本轮内保持禁用。重启仿真可复位工件。若夹持或搬运异常导致任务中止，界面会显示失败原因。
+「关节调试」可先填入当前角度，再输入六轴目标（弧度）和运动时间（秒），通过 `/arm_controller/follow_joint_trajectory` 发送轨迹。该接口直接下发控制器，运动路径需要在仿真中检查碰撞间隙。相机预览订阅 `/wrist_depth_camera/camera/image_raw`。
+
+分拣场景中点 **观察位置**，到位后选 **分拣红色方块**、**分拣黄色方块** 或 **分拣蓝色方块**。每次只执行所选工件。单件入盒后自动回到观察位，等待下一次选择。**返回 Home** 可在空闲时使用。运行期间按钮锁定，已入盒颜色在本轮保持禁用。重启仿真可复位工件。后端接口见 [视觉抓取包](../armrobot_visual_pick/README.md#三色双料盒分拣)。
 
 ## 手眼标定采集
 
-用标定板场景启动：
+使用 `scene:=handeye`，机械臂停稳后，在「相机画面」点击 **采集当前图像和关节角**。程序将最近收到的原分辨率图像写入 `data/image/`，将六轴角度写入 `data/Joint_angle/`。PNG 和 TXT 共用文件名时间戳，TXT 的 `image_file` 记录图像文件名。求解方法见 [手眼标定包](../armrobot_handeye_calibration/README.md)。
 
-```bash
-ros2 launch armrobot_debug_ui debug_ui.launch.py scene:=handeye
-```
+## 三维点云配准采集
 
-在「关节调试」输入六轴角度（弧度）和运动时间，点击发送，或先用「填入当前角度」复制实测值。在「手眼标定采集」查看腕部相机画面，点击采集后保存完整分辨率 PNG 与配对的六轴关节角 TXT。两种文件用同一时间戳命名，仍分别位于 `data/image` 和 `data/Joint_angle`。
+使用 `scene:=reconstruction`，从不同视角观察阶梯块并停稳，在「三维点云配准」点击 **采集点云和当前关节角**。点云来自 `/wrist_depth_camera/camera/points`，对应关节角取时间戳最接近的完整六轴反馈。点云距接收超过一秒或两条消息相差超过 50 ms 时拒绝本次采集。
 
-原单方块场景可用 `scene:=table`。可用 `gazebo_gui:=false` 关闭 Gazebo 窗口，`show_rviz:=false` 关闭 RViz。
+数据写到重建包的 `data/pointcloud/` 和 `data/Joint_angle/`。二进制 PLY 与 TXT 共用文件名时间戳，TXT 包含 PLY 文件名、光学帧、ROS 时间戳和关节弧度值。配准操作见 [三维重建包](../armrobot_3d_reconstruction/README.md)。
 
-调试界面通过统一的 `load_scene(scene)` 接口加载世界、MoveIt 碰撞物和 RViz。 [场景加载接口](../armrobot_bringup/armrobot_bringup/scenes.py)
+采集路径由 `DebugWindow.__init__` 内的 `package_root` 派生。代码优先识别源码目录，识别失败时使用源码中写定的工作区路径。迁移工作区后可用 `--symlink-install` 保持源码路径可解析，或更新该回退路径。
