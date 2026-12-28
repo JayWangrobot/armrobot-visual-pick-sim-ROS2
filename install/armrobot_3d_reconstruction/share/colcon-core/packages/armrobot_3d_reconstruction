@@ -1,1 +1,1 @@
-armrobot_bringup:launch
+armrobot_bringup:launch:python3-numpy:python3-scipy:xacro

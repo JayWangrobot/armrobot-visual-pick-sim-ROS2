@@ -10,6 +10,20 @@ ROS 2 Humble 仿真工作区，使用 UR5、Robotiq 2F-85 和腕部 RGB-D 相机
 | 三色双料盒分拣 | 红、黄进入暖色盒的两个落点，蓝进入冷色盒。可自动运行整轮，也可在界面逐件触发，单件完成后回观察位 |
 | 多视角点云配准 | 采集腕部彩色点云和关节角，离线将各帧转换到 `base_link`，按体素融合并输出彩色 PLY |
 
+## 演示视频
+
+### 单方块视觉抓取与放置
+
+<video controls preload="metadata" src="video/单方块视觉抓取放置.webm" title="单方块视觉抓取与放置"></video>
+
+[打开单方块抓放视频（WebM）](video/单方块视觉抓取放置.webm)
+
+### 三色方块视觉分拣
+
+<video controls preload="metadata" src="video/三色块视觉分拣.webm" title="三色方块视觉分拣"></video>
+
+[打开三色方块分拣视频（WebM）](video/三色块视觉分拣.webm)
+
 ## 环境与依赖
 
 推荐 **Ubuntu 22.04、ROS 2 Humble Desktop、系统 Python 3.10、Gazebo Classic 11**。Gazebo、RViz 和 Tk 调试界面需要可用的图形会话。构建使用 C++、CMake、ament 和 colcon。核心依赖包括 MoveIt 2、ros2_control 与轨迹控制器、Gazebo ROS 与 Gazebo ros2_control、Xacro、OpenCV（C++ 和 Python）、cv_bridge、nlohmann-json、NumPy、SciPy 和 Tk。UR 与 Robotiq 的模型包随源码提供。
@@ -102,6 +116,40 @@ ros2 launch armrobot_bringup gazebo_moveit.launch.py scene:=handeye
 - **手眼标定**：调试界面将 PNG 和六轴关节角 TXT 保存到 `src/armrobot_debug_ui/data/{image,Joint_angle}`。标定以 TXT 的 `image_file` 配对。PnP 提供 `T_camera_board`，URDF 正运动学提供 `T_base_flange(q)`，Park 方法计算相机到法兰的 `T_flange_camera`。默认写入 [handeye_calibration_result.json](src/armrobot_debug_ui/data/handeye_calibration_result.json)。现有 30 组样本中 28 组参与，外参与仿真安装值相差约 0.352 mm、0.119°。相机内参与正运动学导出文件见 [标定包](src/armrobot_handeye_calibration/README.md)。
 - **视觉抓放**：同步 RGB、深度和在线 `CameraInfo`。OpenCV 分割颜色，使用内参反投影并拟合方块顶面。以图像时间查询法兰 TF，再乘手眼外参得到基座系目标。MoveIt 比较方块的四个等价抓取方向并优先选用局部笛卡尔路径。搬运到固定盒口上方后松爪，使用仿真落点更新碰撞物。
 - **三维重建**：调试界面将配对的 PLY/TXT 写入 `src/armrobot_3d_reconstruction/data/{pointcloud,Joint_angle}`。离线脚本使用 `T_base_camera = T_base_flange(q) × T_flange_camera` 统一坐标并融合。现有 [registered_pointcloud.ply](src/armrobot_3d_reconstruction/registered_pointcloud.ply) 由 4 帧融合得到，共 193,360 点。三处台阶中心区域的中值高度约为 20.1、50.1、80.1 mm。
+
+## 手眼标定与点云配准误差
+
+### 手眼标定
+
+![手眼标定误差折线图](docs/误差分析/handeye_errors.png)
+
+30 帧中有 28 帧参与标定。第 12、22 帧未检测到完整棋盘格内角点，折线在对应帧断开。
+
+| 指标 | RMS |
+| --- | ---: |
+| 棋盘角点重投影误差 | 0.094 px |
+| 固定棋盘闭环位置残差 | 0.227 mm |
+| 固定棋盘闭环姿态残差 | 0.067° |
+| 留一验证位置残差 | 0.248 mm |
+| 留一验证姿态残差 | 0.073° |
+
+外参与仿真 URDF 安装值相差 **0.352 mm、0.119°**。对于距相机光心 500 mm 的点，该角度差在最不利方向上可产生约 **1.04 mm** 的位置偏移。
+
+### 点云配准
+
+![点云配准误差折线图](docs/误差分析/pointcloud_errors.png)
+
+4 帧点云经正运动学和手眼外参变换后，以 3 mm 体素融合。下表将融合点云中三个台面中心区域的高度与 SDF 名义值对比。
+
+| 名义高度（mm） | 融合中值高度（mm） | 中值偏差（mm） | 高度 RMS（mm） |
+| ---: | ---: | ---: | ---: |
+| 20 | 20.092 | +0.092 | 0.166 |
+| 50 | 50.102 | +0.102 | 0.161 |
+| 80 | 80.102 | +0.102 | 0.102 |
+
+六组帧对的双向最近邻距离合并后，中位数为 **0.955 mm**、RMS 为 **1.437 mm**、P95 为 **1.414 mm**。高度表衡量融合后台面中心的 Z 向误差，帧对统计衡量融合前的三维重合程度。第 3 帧局部覆盖不足，使相关帧对出现较大的最近邻距离。
+
+[完整误差统计与评估方法](docs/误差分析/README.md)
 
 ## 排查运行问题
 

@@ -41,7 +41,7 @@ def launch_scene(context):
 def generate_launch_description():
     return LaunchDescription([
         DeclareLaunchArgument(
-            "scene", default_value="reconstruction", choices=SCENE_NAMES,
+            "scene", default_value="sorting", choices=SCENE_NAMES,
             description="三色分拣、手眼标定、单方块或三维重建场景。",
         ),
         DeclareLaunchArgument(
