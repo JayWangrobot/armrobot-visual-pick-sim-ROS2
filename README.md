@@ -14,13 +14,13 @@ ROS 2 Humble 仿真工作区，使用 UR5、Robotiq 2F-85 和腕部 RGB-D 相机
 
 ### 单方块视觉抓取与放置
 
-<video controls preload="metadata" src="video/单方块视觉抓取放置.webm" title="单方块视觉抓取与放置"></video>
+![单方块视觉抓取与放置演示](video/单方块视觉抓取放置.gif)
 
 [打开单方块抓放视频（WebM）](video/单方块视觉抓取放置.webm)
 
 ### 三色方块视觉分拣
 
-<video controls preload="metadata" src="video/三色块视觉分拣.webm" title="三色方块视觉分拣"></video>
+![三色方块视觉分拣演示](video/三色块视觉分拣.gif)
 
 [打开三色方块分拣视频（WebM）](video/三色块视觉分拣.webm)
 
@@ -178,5 +178,3 @@ ros2 topic hz /wrist_depth_camera/camera/points
 | [armrobot_3d_reconstruction](src/armrobot_3d_reconstruction/README.md) | 阶梯块演示与离线多视角点云配准 |
 | [ur_description](src/Universal_Robots_ROS2_Description/README.md) | 随项目提供的 UR 模型与参数 |
 | [robotiq_description](src/ros2_robotiq_gripper/robotiq_description/README.md) | 随项目提供的 Robotiq 夹爪模型与演示 |
-
-项目的阶段目标与开发记录见 [项目学习与开发路线](docs/项目学习与开发路线.md)。
