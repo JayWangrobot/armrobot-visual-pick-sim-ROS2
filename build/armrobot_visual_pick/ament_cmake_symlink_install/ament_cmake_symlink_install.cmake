@@ -318,8 +318,8 @@ message(STATUS "Execute custom install script")
 # install("TARGETS" "visual_pick_node" "DESTINATION" "lib/armrobot_visual_pick")
 include("/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
-# install(DIRECTORY "launch" "rviz" "DESTINATION" "share/armrobot_visual_pick")
-ament_cmake_symlink_install_directory("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick" DIRECTORY "launch" "rviz" "DESTINATION" "share/armrobot_visual_pick")
+# install(DIRECTORY "launch" "DESTINATION" "share/armrobot_visual_pick")
+ament_cmake_symlink_install_directory("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick" DIRECTORY "launch" "DESTINATION" "share/armrobot_visual_pick")
 
 # install(FILES "README.md" "DESTINATION" "share/armrobot_visual_pick")
 ament_cmake_symlink_install_files("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick" FILES "README.md" "DESTINATION" "share/armrobot_visual_pick")

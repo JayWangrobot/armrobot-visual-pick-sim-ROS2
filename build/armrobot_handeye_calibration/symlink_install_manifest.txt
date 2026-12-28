@@ -1,7 +1,5 @@
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/launch/__pycache__/handeye_demo.launch.cpython-314.pyc
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/launch/handeye_demo.launch.py
-/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/rviz/handeye_demo.rviz
-/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/worlds/handeye_calibration.world
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/ament_index/resource_index/package_run_dependencies/armrobot_handeye_calibration
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/ament_index/resource_index/parent_prefix_path/armrobot_handeye_calibration
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration/share/armrobot_handeye_calibration/environment/ament_prefix_path.sh

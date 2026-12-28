@@ -125,12 +125,42 @@ CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/pick_motion.cpp -o CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.s
 
+CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o: CMakeFiles/visual_pick_node.dir/flags.make
+CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/sorting_task.cpp
+CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o: CMakeFiles/visual_pick_node.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o -MF CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o.d -o CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o -c /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/sorting_task.cpp
+
+CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/sorting_task.cpp > CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.i
+
+CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/sorting_task.cpp -o CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.s
+
+CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o: CMakeFiles/visual_pick_node.dir/flags.make
+CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o: /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/sorting_control.cpp
+CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o: CMakeFiles/visual_pick_node.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o -MF CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o.d -o CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o -c /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/sorting_control.cpp
+
+CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/sorting_control.cpp > CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.i
+
+CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_visual_pick/src/sorting_control.cpp -o CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.s
+
 # Object files for target visual_pick_node
 visual_pick_node_OBJECTS = \
 "CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.o" \
 "CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o" \
 "CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o" \
-"CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o"
+"CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o" \
+"CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o" \
+"CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o"
 
 # External object files for target visual_pick_node
 visual_pick_node_EXTERNAL_OBJECTS =
@@ -139,6 +169,8 @@ visual_pick_node: CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.o
 visual_pick_node: CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o
 visual_pick_node: CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o
 visual_pick_node: CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o
+visual_pick_node: CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o
+visual_pick_node: CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o
 visual_pick_node: CMakeFiles/visual_pick_node.dir/build.make
 visual_pick_node: /opt/ros/humble/lib/libcontrol_msgs__rosidl_typesupport_fastrtps_c.so
 visual_pick_node: /opt/ros/humble/lib/libcontrol_msgs__rosidl_typesupport_fastrtps_cpp.so
@@ -366,60 +398,60 @@ visual_pick_node: /opt/ros/humble/lib/libtf2.so
 visual_pick_node: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.1.0
 visual_pick_node: /opt/ros/humble/lib/libtf2_msgs__rosidl_typesupport_fastrtps_c.so
 visual_pick_node: /opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_c.so
-visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_fastrtps_c.so
-visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_fastrtps_c.so
 visual_pick_node: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_fastrtps_c.so
+visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_fastrtps_c.so
 visual_pick_node: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so
+visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_fastrtps_c.so
 visual_pick_node: /opt/ros/humble/lib/librosidl_typesupport_fastrtps_c.so
 visual_pick_node: /opt/ros/humble/lib/libtf2_msgs__rosidl_typesupport_introspection_c.so
 visual_pick_node: /opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so
-visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_introspection_c.so
-visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_introspection_c.so
 visual_pick_node: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_introspection_c.so
+visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_introspection_c.so
 visual_pick_node: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so
+visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_introspection_c.so
 visual_pick_node: /opt/ros/humble/lib/libtf2_msgs__rosidl_typesupport_fastrtps_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_cpp.so
-visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_fastrtps_cpp.so
-visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_fastrtps_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_fastrtps_cpp.so
+visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_fastrtps_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_cpp.so
+visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_fastrtps_cpp.so
 visual_pick_node: /opt/ros/humble/lib/librosidl_typesupport_fastrtps_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libfastcdr.so.1.0.29
 visual_pick_node: /opt/ros/humble/lib/librmw.so
 visual_pick_node: /opt/ros/humble/lib/libtf2_msgs__rosidl_typesupport_introspection_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_introspection_cpp.so
-visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_introspection_cpp.so
-visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_introspection_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_introspection_cpp.so
+visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_introspection_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_cpp.so
+visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_introspection_cpp.so
 visual_pick_node: /opt/ros/humble/lib/librosidl_typesupport_introspection_cpp.so
 visual_pick_node: /opt/ros/humble/lib/librosidl_typesupport_introspection_c.so
 visual_pick_node: /opt/ros/humble/lib/libtf2_msgs__rosidl_typesupport_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_cpp.so
-visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_cpp.so
-visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_cpp.so
+visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_cpp.so
+visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_cpp.so
 visual_pick_node: /opt/ros/humble/lib/librosidl_typesupport_cpp.so
 visual_pick_node: /opt/ros/humble/lib/libtf2_msgs__rosidl_generator_py.so
 visual_pick_node: /opt/ros/humble/lib/libgeometry_msgs__rosidl_generator_py.so
-visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_generator_py.so
-visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_generator_py.so
 visual_pick_node: /opt/ros/humble/lib/libstd_msgs__rosidl_generator_py.so
+visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_generator_py.so
 visual_pick_node: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_generator_py.so
+visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_generator_py.so
 visual_pick_node: /usr/lib/x86_64-linux-gnu/libpython3.10.so
 visual_pick_node: /opt/ros/humble/lib/libtf2_msgs__rosidl_typesupport_c.so
 visual_pick_node: /opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_c.so
-visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_c.so
-visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_c.so
 visual_pick_node: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_c.so
+visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_typesupport_c.so
 visual_pick_node: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_c.so
+visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_typesupport_c.so
 visual_pick_node: /opt/ros/humble/lib/libtf2_msgs__rosidl_generator_c.so
 visual_pick_node: /opt/ros/humble/lib/libgeometry_msgs__rosidl_generator_c.so
-visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_generator_c.so
-visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_generator_c.so
 visual_pick_node: /opt/ros/humble/lib/libstd_msgs__rosidl_generator_c.so
+visual_pick_node: /opt/ros/humble/lib/libaction_msgs__rosidl_generator_c.so
 visual_pick_node: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_generator_c.so
+visual_pick_node: /opt/ros/humble/lib/libunique_identifier_msgs__rosidl_generator_c.so
 visual_pick_node: /opt/ros/humble/lib/librosidl_typesupport_c.so
 visual_pick_node: /opt/ros/humble/lib/librosidl_runtime_c.so
 visual_pick_node: /opt/ros/humble/lib/librcpputils.so
@@ -431,7 +463,7 @@ visual_pick_node: /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.4.5.4d
 visual_pick_node: /usr/lib/x86_64-linux-gnu/libopencv_flann.so.4.5.4d
 visual_pick_node: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.5.4d
 visual_pick_node: CMakeFiles/visual_pick_node.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable visual_pick_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable visual_pick_node"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/visual_pick_node.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

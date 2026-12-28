@@ -1,6 +1,6 @@
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/lib/armrobot_visual_pick/visual_pick_node
+/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/launch/color_sorting.launch.py
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/launch/visual_pick.launch.py
-/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/rviz/visual_pick.rviz
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/README.md
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/ament_index/resource_index/package_run_dependencies/armrobot_visual_pick
 /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/ament_index/resource_index/parent_prefix_path/armrobot_visual_pick

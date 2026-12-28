@@ -1,33 +1,19 @@
-"""启动红方块世界、MoveIt 和一次性视觉抓取节点。"""
+"""启动红方块世界、MoveIt 和一次性视觉抓放节点。"""
 
 from launch import LaunchDescription
-from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription, TimerAction
-from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
+from launch.actions import DeclareLaunchArgument, TimerAction
+from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
-from launch_ros.substitutions import FindPackageShare
+
+from armrobot_bringup.scenes import load_scene
 
 
 def generate_launch_description():
-    world = PathJoinSubstitution([
-        FindPackageShare("armrobot_description"), "worlds", "table_pick_scene.world"
-    ])
-    rviz_config = PathJoinSubstitution([
-        FindPackageShare("armrobot_visual_pick"), "rviz", "visual_pick.rviz"
-    ])
-    bringup = IncludeLaunchDescription(
-        PythonLaunchDescriptionSource(PathJoinSubstitution([
-            FindPackageShare("armrobot_bringup"), "launch", "gazebo_moveit.launch.py"
-        ])),
-        launch_arguments={
-            "world_file": world,
-            "planning_scene_type": "table",
-            "load_planning_scene": "true",
-            "gazebo_gui": LaunchConfiguration("gazebo_gui"),
-            "use_rviz": LaunchConfiguration("use_rviz"),
-            "rviz_config": rviz_config,
-        }.items(),
+    bringup = load_scene(
+        "table",
+        gazebo_gui=LaunchConfiguration("gazebo_gui"),
+        use_rviz=LaunchConfiguration("use_rviz"),
     )
     pick = Node(
         package="armrobot_visual_pick",

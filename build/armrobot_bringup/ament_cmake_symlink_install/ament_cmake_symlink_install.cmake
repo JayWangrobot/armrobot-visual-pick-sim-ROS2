@@ -315,8 +315,20 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install(DIRECTORY "launch" "DESTINATION" "share/armrobot_bringup")
-ament_cmake_symlink_install_directory("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup" DIRECTORY "launch" "DESTINATION" "share/armrobot_bringup")
+# install(FILES "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup/ament_cmake_environment_hooks/pythonpath.sh" "DESTINATION" "share/armrobot_bringup/environment")
+ament_cmake_symlink_install_files("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup" FILES "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup/ament_cmake_environment_hooks/pythonpath.sh" "DESTINATION" "share/armrobot_bringup/environment")
+
+# install(FILES "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup/ament_cmake_environment_hooks/pythonpath.dsv" "DESTINATION" "share/armrobot_bringup/environment")
+ament_cmake_symlink_install_files("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup" FILES "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup/ament_cmake_environment_hooks/pythonpath.dsv" "DESTINATION" "share/armrobot_bringup/environment")
+
+# install(DIRECTORY "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup/ament_cmake_python/armrobot_bringup/armrobot_bringup.egg-info/" "DESTINATION" "local/lib/python3.10/dist-packages/armrobot_bringup-0.0.0-py3.10.egg-info")
+ament_cmake_symlink_install_directory("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup" DIRECTORY "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup/ament_cmake_python/armrobot_bringup/armrobot_bringup.egg-info/" "DESTINATION" "local/lib/python3.10/dist-packages/armrobot_bringup-0.0.0-py3.10.egg-info")
+
+# install(DIRECTORY "/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup/armrobot_bringup/" "DESTINATION" "local/lib/python3.10/dist-packages/armrobot_bringup" "PATTERN_EXCLUDE" "*.pyc" "PATTERN_EXCLUDE" "__pycache__")
+ament_cmake_symlink_install_directory("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup" DIRECTORY "/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup/armrobot_bringup/" "DESTINATION" "local/lib/python3.10/dist-packages/armrobot_bringup" "PATTERN_EXCLUDE" "*.pyc" "PATTERN_EXCLUDE" "__pycache__")
+
+# install(DIRECTORY "launch" "rviz" "DESTINATION" "share/armrobot_bringup")
+ament_cmake_symlink_install_directory("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup" DIRECTORY "launch" "rviz" "DESTINATION" "share/armrobot_bringup")
 
 # install(FILES "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/armrobot_bringup" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 ament_cmake_symlink_install_files("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup" FILES "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_bringup/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/armrobot_bringup" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

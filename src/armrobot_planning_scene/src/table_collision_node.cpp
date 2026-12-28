@@ -85,29 +85,53 @@ int main(int argc, char ** argv)
       "work_table_back_right_leg", world_frame,
       {leg_x_size, leg_y_size, leg_z_size}, {1.17, -0.36, leg_z_center}));
 
-  // 收纳盒由底板和四块侧板组成，模型原点为 (0.77, 0.24, 0)。每块 link 的
-  // SDF 局部 pose 加上模型 pose 后，得到下列 world 中心位置。
-  scene_objects.push_back(make_box(
-      "storage_bin_bottom", world_frame,
-      {0.36, 0.26, 0.03}, {0.77, 0.24, 0.015}));
-  scene_objects.push_back(make_box(
-      "storage_bin_left_wall", world_frame,
-      {0.36, 0.03, 0.25}, {0.77, 0.385, 0.155}));
-  scene_objects.push_back(make_box(
-      "storage_bin_right_wall", world_frame,
-      {0.36, 0.03, 0.25}, {0.77, 0.095, 0.155}));
-  scene_objects.push_back(make_box(
-      "storage_bin_front_wall", world_frame,
-      {0.03, 0.32, 0.25}, {0.575, 0.24, 0.155}));
-  scene_objects.push_back(make_box(
-      "storage_bin_back_wall", world_frame,
-      {0.03, 0.32, 0.25}, {0.965, 0.24, 0.155}));
+  // 分拣世界的初始碰撞几何与 color_sorting_scene.world 对应。
+  // 视觉节点在每次抓取前用观测结果更新目标工件的位姿。
+  if (node->declare_parameter("sorting", false)) {
+    const auto add_bin = [&](const std::string & name, double y) {
+      constexpr double x = 0.62;
+      scene_objects.push_back(make_box(name + "_bottom", world_frame,
+        {0.26, 0.22, 0.02}, {x, y, 0.01}));
+      scene_objects.push_back(make_box(name + "_left_wall", world_frame,
+        {0.26, 0.015, 0.06}, {x, y + 0.1025, 0.05}));
+      scene_objects.push_back(make_box(name + "_right_wall", world_frame,
+        {0.26, 0.015, 0.06}, {x, y - 0.1025, 0.05}));
+      scene_objects.push_back(make_box(name + "_front_wall", world_frame,
+        {0.015, 0.19, 0.06}, {x - 0.1225, y, 0.05}));
+      scene_objects.push_back(make_box(name + "_back_wall", world_frame,
+        {0.015, 0.19, 0.06}, {x + 0.1225, y, 0.05}));
+    };
+    add_bin("warm_bin", 0.24);
+    add_bin("cool_bin", -0.24);
+    constexpr std::array<double, 3> size{0.05, 0.05, 0.05};
+    scene_objects.push_back(make_box("red_cube", world_frame, size, {0.41, -0.20, 0.025}, 0.2));
+    scene_objects.push_back(make_box("yellow_cube", world_frame, size, {0.32, -0.20, 0.025}, -0.3));
+    scene_objects.push_back(make_box("blue_cube", world_frame, size, {0.41, -0.10, 0.025}, 0.4));
+  } else {
+    // 收纳盒由底板和四块侧板组成，模型原点为 (0.77, 0.24, 0)。每块 link 的
+    // SDF 局部 pose 加上模型 pose 后，得到下列 world 中心位置。
+    scene_objects.push_back(make_box(
+        "storage_bin_bottom", world_frame,
+        {0.36, 0.26, 0.03}, {0.77, 0.24, 0.015}));
+    scene_objects.push_back(make_box(
+        "storage_bin_left_wall", world_frame,
+        {0.36, 0.03, 0.25}, {0.77, 0.385, 0.155}));
+    scene_objects.push_back(make_box(
+        "storage_bin_right_wall", world_frame,
+        {0.36, 0.03, 0.25}, {0.77, 0.095, 0.155}));
+    scene_objects.push_back(make_box(
+        "storage_bin_front_wall", world_frame,
+        {0.03, 0.32, 0.25}, {0.575, 0.24, 0.155}));
+    scene_objects.push_back(make_box(
+        "storage_bin_back_wall", world_frame,
+        {0.03, 0.32, 0.25}, {0.965, 0.24, 0.155}));
 
-  // 红色可抓取方块的位置、尺寸和 yaw 直接取自 world 中的模型 pose 与碰撞几何。
-  // 该物体加入后是 Planning Scene 中的静态初始快照，Gazebo 中方块运动时不会自动同步。
-  constexpr std::array<double, 3> cube_size{0.05, 0.05, 0.05};
-  scene_objects.push_back(make_box(
-      "red_cube", world_frame, cube_size, {0.41, -0.20, 0.025}, 0.2));
+    // 红色可抓取方块的位置、尺寸和 yaw 直接取自 world 中的模型 pose 与碰撞几何。
+    // 该物体加入后是 Planning Scene 中的静态初始快照，Gazebo 中方块运动时不会自动同步。
+    constexpr std::array<double, 3> cube_size{0.05, 0.05, 0.05};
+    scene_objects.push_back(make_box(
+        "red_cube", world_frame, cube_size, {0.41, -0.20, 0.025}, 0.2));
+  }
 
   // Gazebo 启动和 move_group 建立 Planning Scene 服务需要一些时间。短暂重试，
   // 避免 launch 中两个进程并发启动时碰撞物提交早于 /apply_planning_scene 服务。
@@ -129,7 +153,7 @@ int main(int argc, char ** argv)
   if (applied) {
     RCLCPP_INFO(
       node->get_logger(),
-      "已向 MoveIt Planning Scene 添加 %zu 个场景碰撞物（桌子、收纳盒和红色方块；参考坐标系：%s）。",
+      "已向 MoveIt Planning Scene 添加 %zu 个场景碰撞物（桌子、料盒和工件；参考坐标系：%s）。",
       scene_objects.size(), world_frame.c_str());
     rclcpp::shutdown();
     return 0;

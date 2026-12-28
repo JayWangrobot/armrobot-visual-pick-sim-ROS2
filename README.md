@@ -39,11 +39,26 @@ source install/setup.bash
 ros2 launch armrobot_visual_pick visual_pick.launch.py
 ```
 
-入口打开 Gazebo 和带 MoveIt 的 RViz。Gazebo 显示桌子、收纳盒和红色方块，RViz 显示碰撞场景、腕部 RGB 图像及视觉定位标记。默认预留 8 秒给窗口加载，随后节点等待控制器和规划场景就绪，执行一轮抓取。想多留一点窗口准备时间可加 `start_delay:=15`。
+入口打开 Gazebo 和带 MoveIt 的 RViz。Gazebo 显示桌子、收纳盒和红色方块，RViz 显示碰撞场景、腕部 RGB 图像及视觉定位标记。默认预留 8 秒给窗口加载，随后节点等待控制器和规划场景就绪，执行一轮抓取、入盒和回 Home。想多留一点窗口准备时间可加 `start_delay:=15`。
 
-默认读取 [手眼标定 JSON](src/armrobot_debug_ui/data/handeye_calibration_result.json)。从其他目录启动时，可用 `calibration_file:=绝对路径` 指定文件。成功抬升后夹爪保持闭合，重新开始一轮时重启仿真场景。
+默认读取 [手眼标定 JSON](src/armrobot_debug_ui/data/handeye_calibration_result.json)。从其他目录启动时，可用 `calibration_file:=绝对路径` 指定文件。重新开始一轮时重启仿真场景，让方块回到桌面。
 
-默认在闭合并验证两侧指垫对位后，使用 Gazebo 固定关节保持夹持。传入 `simulate_attachment:=false` 可单独测试纯摩擦夹持。当前纯摩擦试验尚未稳定抬升。验收覆盖抓取与抬升，放置流程留待后续实现。
+默认闭合夹爪并验证指垫对位，再用 Gazebo 固定关节保持夹持。到盒口上方后张爪并解除固定关节，确认方块落到盒底，再回 MoveIt 的 `home`。可用 `simulate_attachment:=false` 测试纯摩擦夹持。
+
+## 三色双料盒分拣
+
+运行 `ros2 launch armrobot_visual_pick color_sorting.launch.py` 启动分拣工站。红色和黄色方块进入暖色盒的两个落点，蓝色方块进入冷色盒。原来的 `visual_pick.launch.py` 仍可启动单方块场景。[分拣启动与接口说明](src/armrobot_visual_pick/README.md#三色双料盒分拣)
+
+## 切换仿真场景
+
+`scene` 支持 `table`（单红方块）、`handeye`（标定板）和 `sorting`（三色分拣）。调试界面默认选择 `sorting`，基础仿真入口默认选择 `table`。
+
+```bash
+ros2 launch armrobot_debug_ui debug_ui.launch.py scene:=handeye
+ros2 launch armrobot_bringup gazebo_moveit.launch.py scene:=sorting
+```
+
+在 Python 启动文件里，用 `load_scene("handeye")` 加载场景，只需改这个名称即可切换。接口会配套加载 Gazebo 世界、MoveIt 碰撞物和 RViz。 [场景加载接口](src/armrobot_bringup/armrobot_bringup/scenes.py) · [世界文件](src/armrobot_description/worlds)
 
 ## 功能入口
 
@@ -52,7 +67,8 @@ ros2 launch armrobot_visual_pick visual_pick.launch.py
 | 在 RViz 查看机器人模型和关节 | `ros2 launch armrobot_description display.launch.py` |
 | 用 MoveIt FakeSystem 演示规划 | `ros2 launch armrobot_moveit_config demo.launch.py` |
 | 在桌面场景中联动 Gazebo 和 MoveIt | `ros2 launch armrobot_bringup gazebo_moveit.launch.py` |
-| 打开关节调试界面和腕部相机 | `ros2 launch armrobot_debug_ui debug_ui.launch.py` |
+| 打开带 Home、观察位和开始按钮的分拣调试界面 | `ros2 launch armrobot_debug_ui debug_ui.launch.py` |
+| 在标定板场景调试关节与采集手眼标定数据 | `ros2 launch armrobot_debug_ui debug_ui.launch.py scene:=handeye` |
 | 查看标定板世界、MoveIt 和相机点云 | `ros2 launch armrobot_handeye_calibration handeye_demo.launch.py` |
 | 离线计算手眼外参 | `ros2 run armrobot_handeye_calibration handeye_calibration_node` |
 | 执行源码中选定的一组关节姿态 | `ros2 run armrobot_motion move_to_pose` |
@@ -82,6 +98,7 @@ ros2 launch armrobot_visual_pick visual_pick.launch.py
 2. **检测与反投影。** OpenCV 在 HSV 空间分割红色区域，筛掉无效深度，通过相机内参恢复三维表面点。
 3. **转换与对齐。** 按图像时间戳查询 `base_link ← flange`，乘手眼变换，将点转换到基座下。用顶面最小外接矩形求方块边方向，结合方块尺寸估计中心。
 4. **规划与夹持。** 对四个等价抓取方向尝试局部笛卡尔路径。选择完整、关节无明显跳变且累计关节运动最小的路径，再下降、核对对齐、闭合夹爪并抬升。
+5. **入盒与回位。** 搬运优先竖直抬高再水平移至盒口，直线不可用时用 MoveIt 全局避障。松爪后按 Gazebo 落点更新碰撞场景，再回 SRDF 定义的 `home`。
 
 坐标变换按 `p_base = T_base_link_flange(t_image) × T_flange_camera × p_camera` 计算。在线法兰位姿由 `robot_state_publisher` 根据实际关节角发布，手眼外参来自标定文件。两轮仿真验收中，闭合前指间中心与真实方块中心相差约 **0.23 mm**，开合轴与方块边相差在 **0.02°** 以内，方块实际抬升约 **88.6 mm**。
 
@@ -96,7 +113,7 @@ ros2 launch armrobot_visual_pick visual_pick.launch.py
 | [armrobot_motion](src/armrobot_motion) | 通过 MoveIt 执行预设六轴关节姿态 |
 | [armrobot_debug_ui](src/armrobot_debug_ui) | 关节控制、相机预览和数据采集 |
 | [armrobot_handeye_calibration](src/armrobot_handeye_calibration) | 标定世界、离线求解和标定结果检查 |
-| [armrobot_visual_pick](src/armrobot_visual_pick) | OpenCV 定位、预抓规划、闭合抬升与 Gazebo 验收 |
+| [armrobot_visual_pick](src/armrobot_visual_pick) | OpenCV 定位、抓取抬升、入盒、回 Home 与 Gazebo 验收 |
 
 UR 和 Robotiq 模型依赖随工作区提供，分别位于 `src/Universal_Robots_ROS2_Description` 与 `src/ros2_robotiq_gripper`。详细的 [视觉抓取实现说明](src/armrobot_visual_pick/README.md) 包含关键源码与接口。历史学习笔记见 [项目学习与开发路线](docs/项目学习与开发路线.md)，当前命令以本 README 为准。
 

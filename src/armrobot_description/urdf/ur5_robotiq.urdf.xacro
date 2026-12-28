@@ -105,20 +105,21 @@
       <preserveFixedJoint>true</preserveFixedJoint>
     </gazebo>
     <!-- Gazebo 的 URDF 转换会忽略 collision 内的 SDF surface 标签。
-         在 Gazebo 扩展中明确设置两侧指垫的摩擦与接触参数。 -->
+         两片指垫在这里配置摩擦和柔顺接触。较低的接触刚度与较大的阻尼
+         让力矩控制下的浅接触更稳定，减少闭合时的冲击。 -->
     <gazebo reference="robotiq_85_left_finger_tip_link">
       <mu1>4.0</mu1>
       <mu2>4.0</mu2>
-      <kp>100000.0</kp>
-      <kd>10.0</kd>
+      <kp>10000.0</kp>
+      <kd>20.0</kd>
       <maxVel>0.03</maxVel>
       <minDepth>0.0005</minDepth>
     </gazebo>
     <gazebo reference="robotiq_85_right_finger_tip_link">
       <mu1>4.0</mu1>
       <mu2>4.0</mu2>
-      <kp>100000.0</kp>
-      <kd>10.0</kd>
+      <kp>10000.0</kp>
+      <kd>20.0</kd>
       <maxVel>0.03</maxVel>
       <minDepth>0.0005</minDepth>
     </gazebo>

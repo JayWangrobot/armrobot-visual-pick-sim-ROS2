@@ -24,8 +24,11 @@ from launch import LaunchDescription
 from launch.actions import (
     DeclareLaunchArgument,
     IncludeLaunchDescription,
+    LogInfo,
+    OpaqueFunction,
     RegisterEventHandler,
     SetEnvironmentVariable,
+    SetLaunchConfiguration,
 )
 from launch.conditions import IfCondition
 from launch.event_handlers import OnProcessExit
@@ -38,6 +41,8 @@ from launch.substitutions import (
 )
 from launch_ros.actions import Node
 from launch_ros.substitutions import FindPackageShare
+
+from armrobot_bringup.scenes import SCENE_NAMES, get_scene
 
 
 def _gazebo_model_path():
@@ -61,6 +66,15 @@ def _gazebo_model_path():
         if prefix:
             paths.append(os.path.join(prefix, "share"))
     return os.pathsep.join(paths)
+
+
+def configure_world(context):
+    scene = LaunchConfiguration("scene").perform(context)
+    profile = get_scene(scene)
+    world = LaunchConfiguration("world_file").perform(context) or PathJoinSubstitution(
+        [FindPackageShare("armrobot_description"), "worlds", profile.world]
+    ).perform(context)
+    return [SetLaunchConfiguration("world_file", world), LogInfo(msg=f"Gazebo 世界 {world}")]
 
 
 def generate_launch_description():
@@ -297,11 +311,11 @@ def generate_launch_description():
             description="机器人 TF 和关节名称前缀；单机械臂通常留空。",
         ),
         DeclareLaunchArgument(
-            "world_file",
-            default_value=PathJoinSubstitution(
-                [FindPackageShare(description_package), "worlds", "table_pick_scene.world"]
-            ),
-            description="Gazebo 要加载的 world 场景文件。",
+            "scene", default_value="table", choices=SCENE_NAMES,
+            description="选择 Gazebo 内置世界。",
+        ),
+        DeclareLaunchArgument(
+            "world_file", default_value="", description="自定义 world 路径，留空时使用 scene 对应的世界。",
         ),
         DeclareLaunchArgument(
             "controllers_file",
@@ -339,6 +353,7 @@ def generate_launch_description():
         declared_arguments
         + [
             # Gazebo 启动前设置资源搜索路径，并禁用在线模型库访问，避免离线时卡在加载 world。
+            OpaqueFunction(function=configure_world),
             SetEnvironmentVariable("GAZEBO_MODEL_DATABASE_URI", ""),
             SetEnvironmentVariable("GAZEBO_MODEL_PATH", _gazebo_model_path()),
             robot_state_publisher,

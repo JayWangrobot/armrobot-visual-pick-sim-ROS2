@@ -14,6 +14,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "ament_cmake_package_templates/templates.cmake"
   "/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup/CMakeLists.txt"
   "/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_bringup/package.xml"
+  "/opt/ros/humble/lib/python3.10/site-packages/ament_package/template/environment_hook/pythonpath.sh.in"
   "/opt/ros/humble/lib/python3.10/site-packages/ament_package/template/package_level/local_setup.bash.in"
   "/opt/ros/humble/lib/python3.10/site-packages/ament_package/template/package_level/local_setup.sh.in"
   "/opt/ros/humble/lib/python3.10/site-packages/ament_package/template/package_level/local_setup.zsh.in"
@@ -168,6 +169,10 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "ament_cmake_symlink_install/ament_cmake_symlink_install.cmake"
   "ament_cmake_symlink_install/ament_cmake_symlink_install_uninstall_script.cmake"
   "CTestConfiguration.ini"
+  "ament_cmake_core/stamps/pythonpath.sh.in.stamp"
+  "ament_cmake_environment_hooks/pythonpath.sh"
+  "ament_cmake_core/stamps/package.xml.stamp"
+  "ament_cmake_core/stamps/package_xml_2_cmake.py.stamp"
   "ament_cmake_core/stamps/package.xml.stamp"
   "ament_cmake_core/stamps/package_xml_2_cmake.py.stamp"
   "ament_cmake_core/stamps/ament_prefix_path.sh.stamp"
@@ -179,6 +184,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "ament_cmake_core/armrobot_bringupConfig.cmake"
   "ament_cmake_core/stamps/nameConfig-version.cmake.in.stamp"
   "ament_cmake_core/armrobot_bringupConfig-version.cmake"
+  "ament_cmake_python/armrobot_bringup/setup.py"
   "ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/armrobot_bringup"
   "ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/armrobot_bringup"
   "ament_cmake_index/share/ament_index/resource_index/packages/armrobot_bringup"
@@ -189,4 +195,6 @@ set(CMAKE_MAKEFILE_PRODUCTS
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/uninstall.dir/DependInfo.cmake"
   "CMakeFiles/armrobot_bringup_uninstall.dir/DependInfo.cmake"
+  "CMakeFiles/ament_cmake_python_symlink_armrobot_bringup.dir/DependInfo.cmake"
+  "CMakeFiles/ament_cmake_python_build_armrobot_bringup_egg.dir/DependInfo.cmake"
   )

@@ -315,8 +315,8 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install(DIRECTORY "launch" "rviz" "worlds" "DESTINATION" "share/armrobot_handeye_calibration")
-ament_cmake_symlink_install_directory("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_handeye_calibration" DIRECTORY "launch" "rviz" "worlds" "DESTINATION" "share/armrobot_handeye_calibration")
+# install(DIRECTORY "launch" "DESTINATION" "share/armrobot_handeye_calibration")
+ament_cmake_symlink_install_directory("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_handeye_calibration" DIRECTORY "launch" "DESTINATION" "share/armrobot_handeye_calibration")
 
 # install(FILES "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/armrobot_handeye_calibration" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 ament_cmake_symlink_install_files("/home/robot/find_job/ROS2_learning/robot_3d/src/armrobot_handeye_calibration" FILES "/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_handeye_calibration/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/armrobot_handeye_calibration" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

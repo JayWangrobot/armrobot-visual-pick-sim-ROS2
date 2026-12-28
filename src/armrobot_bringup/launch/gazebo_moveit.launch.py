@@ -9,7 +9,7 @@
 启动链路：
 
   gazebo_sim.launch.py
-    -> Gazebo 加载 table_pick_scene.world、生成 UR5，并启动 ros2_control 控制器
+    -> Gazebo 加载 scene 对应的 world、生成 UR5，并启动 ros2_control 控制器
     -> 发布 /joint_states 与机器人 TF
   move_group
     -> 根据 MoveIt 配置规划轨迹，并监听 Gazebo 的 /joint_states 作为当前状态
@@ -18,12 +18,14 @@
     -> 交互式设置目标位姿、查看规划轨迹、发送 Plan & Execute 请求
 
 Gazebo world 的碰撞几何通过 armrobot_planning_scene 的节点加入 MoveIt。
-planning_scene_type 选择标定板场景或桌面红方块场景。
+scene 同时选择 Gazebo 世界、MoveIt 碰撞物和 RViz 配置。
 """
 
 from launch import LaunchDescription
-from launch.actions import DeclareLaunchArgument, GroupAction, IncludeLaunchDescription
-from launch.conditions import IfCondition, LaunchConfigurationEquals
+from launch.actions import (
+    DeclareLaunchArgument, IncludeLaunchDescription, LogInfo, OpaqueFunction, SetLaunchConfiguration,
+)
+from launch.conditions import IfCondition
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import (
     Command,
@@ -35,6 +37,28 @@ from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
 from launch_ros.substitutions import FindPackageShare
 from moveit_configs_utils import MoveItConfigsBuilder
+
+from armrobot_bringup.scenes import SCENE_NAMES, get_scene
+
+
+def configure_scene(context):
+    scene = LaunchConfiguration("scene").perform(context)
+    profile = get_scene(scene)
+    rviz = LaunchConfiguration("rviz_config").perform(context) or PathJoinSubstitution(
+        [FindPackageShare("armrobot_bringup"), "rviz", profile.rviz]
+    ).perform(context)
+    return [
+        SetLaunchConfiguration("rviz_config", rviz),
+        LogInfo(msg=f"MoveIt 场景 {scene}，RViz 配置 {rviz}"),
+        Node(
+            package="armrobot_planning_scene",
+            executable=profile.collision_node,
+            name="sorting_collision_node" if profile.sorting else profile.collision_node,
+            parameters=[{"sorting": True}] if profile.sorting else [],
+            output="screen",
+            condition=IfCondition(LaunchConfiguration("load_planning_scene")),
+        ),
+    ]
 
 
 def generate_launch_description():
@@ -53,7 +77,6 @@ def generate_launch_description():
     initial_positions_file = LaunchConfiguration("initial_positions_file")
     gazebo_gui = LaunchConfiguration("gazebo_gui")
     use_rviz = LaunchConfiguration("use_rviz")
-    load_planning_scene = LaunchConfiguration("load_planning_scene")
     rviz_config = LaunchConfiguration("rviz_config")
     robot_x = LaunchConfiguration("robot_x")
     robot_y = LaunchConfiguration("robot_y")
@@ -148,6 +171,7 @@ def generate_launch_description():
             "ur_type": ur_type,
             "robot_name": robot_name,
             "tf_prefix": tf_prefix,
+            "scene": LaunchConfiguration("scene"),
             "world_file": world_file,
             "controllers_file": controllers_file,
             "initial_positions_file": initial_positions_file,
@@ -186,29 +210,7 @@ def generate_launch_description():
     )
 
     # -------------------------------------------------------------------------
-    # 6. 将 Gazebo world 中的桌子同步到 MoveIt Planning Scene
-    # -------------------------------------------------------------------------
-    # 对应场景的节点等待 /apply_planning_scene 服务，然后提交碰撞物。
-    # 碰撞物使用 world 坐标；这与本文件 SRDF 中 world -> base_link 固定关节相匹配。
-    # 该节点不负责 Gazebo 物理模型，只向 MoveIt 提供规划碰撞几何。
-    planning_scene = Node(
-        package="armrobot_planning_scene",
-        executable="table_collision_node",
-        name="table_collision_node",
-        output="screen",
-        condition=LaunchConfigurationEquals("planning_scene_type", "table"),
-    )
-
-    handeye_planning_scene = Node(
-        package="armrobot_planning_scene",
-        executable="handeye_collision_node",
-        name="handeye_collision_node",
-        output="screen",
-        condition=LaunchConfigurationEquals("planning_scene_type", "handeye"),
-    )
-
-    # -------------------------------------------------------------------------
-    # 7. 启动带 Motion Planning 面板的 RViz
+    # 6. 启动带 Motion Planning 面板的 RViz
     # -------------------------------------------------------------------------
     # 此 RViz 提供目标位姿交互标记、Plan、Execute、Planning Scene 等界面。它不启动
     # robot_state_publisher，机器人 TF 已由 Gazebo 基础仿真中的同名节点发布。
@@ -229,7 +231,7 @@ def generate_launch_description():
     )
 
     # -------------------------------------------------------------------------
-    # 8. 启动参数默认值
+    # 7. 启动参数默认值
     # -------------------------------------------------------------------------
     # SRDF 将 world -> base_link 定义为固定的单位变换。为使 MoveIt 的 world 与 Gazebo
     # 中机器人基座一致，本入口默认让机器人在 Gazebo world 原点且不旋转。若要修改
@@ -240,12 +242,15 @@ def generate_launch_description():
         DeclareLaunchArgument("robot_name", default_value="ur5", description="Gazebo 实体和 ros2_control 系统名称。"),
         DeclareLaunchArgument("tf_prefix", default_value="", description="机器人 TF 前缀；单机械臂通常留空。"),
         DeclareLaunchArgument(
-            "world_file",
-            default_value=PathJoinSubstitution(
-                [FindPackageShare(description_package), "worlds", "table_pick_scene.world"]
-                # [FindPackageShare("armrobot_handeye_calibration"), "worlds", "handeye_calibration.world"]
-            ),
-            description="加载的 Gazebo world 场景文件。",
+            "planning_scene_type", default_value="table", choices=SCENE_NAMES,
+            description="兼容旧命令的场景选择。显式传入 scene 时优先使用 scene。",
+        ),
+        DeclareLaunchArgument(
+            "scene", default_value=LaunchConfiguration("planning_scene_type"), choices=SCENE_NAMES,
+            description="统一选择世界、碰撞场景和 RViz。",
+        ),
+        DeclareLaunchArgument(
+            "world_file", default_value="", description="自定义 world 路径，留空时使用 scene 对应的世界。",
         ),
         DeclareLaunchArgument(
             "controllers_file",
@@ -260,22 +265,11 @@ def generate_launch_description():
         DeclareLaunchArgument("gazebo_gui", default_value="true", description="是否显示 Gazebo 窗口。"),
         DeclareLaunchArgument("use_rviz", default_value="true", description="是否显示 MoveIt Motion Planning RViz。"),
         DeclareLaunchArgument(
-            "load_planning_scene",
-            default_value="true",
-            description="是否加载由 planning_scene_type 选择的碰撞物。",
+            "load_planning_scene", default_value="true",
+            description="是否加载 scene 对应的 MoveIt 碰撞物。",
         ),
         DeclareLaunchArgument(
-            "planning_scene_type",
-            default_value="table",
-            choices=["handeye", "table"],
-            description="handeye 对应标定板场景，table 对应红方块抓取场景。",
-        ),
-        DeclareLaunchArgument(
-            "rviz_config",
-            default_value=PathJoinSubstitution(
-                [FindPackageShare(moveit_package), "config", "moveit.rviz"]
-            ),
-            description="RViz 配置文件路径。",
+            "rviz_config", default_value="", description="自定义 RViz 配置，留空时使用 scene 的默认配置。",
         ),
         DeclareLaunchArgument("robot_x", default_value="0.0", description="机器人基座 world X 坐标（米）。"),
         DeclareLaunchArgument("robot_y", default_value="0.0", description="机器人基座 world Y 坐标（米）。"),
@@ -285,9 +279,9 @@ def generate_launch_description():
 
     return LaunchDescription(
         declared_arguments + [
+            OpaqueFunction(function=configure_scene),
             gazebo_simulation,
             move_group,
-            GroupAction([planning_scene, handeye_planning_scene], condition=IfCondition(load_planning_scene)),
             moveit_rviz,
         ]
     )

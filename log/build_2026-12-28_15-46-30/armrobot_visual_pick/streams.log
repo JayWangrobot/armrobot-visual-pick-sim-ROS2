@@ -1,0 +1,64 @@
+[0.013s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick -- -j16 -l16
+[0.038s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.142s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.153s] -- Found control_msgs: 4.9.0 (/opt/ros/humble/share/control_msgs/cmake)
+[0.174s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.176s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.181s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.189s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.201s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.295s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.296s] -- Found gazebo_msgs: 3.9.0 (/opt/ros/humble/share/gazebo_msgs/cmake)
+[0.310s] -- Found gazebo_model_attachment_plugin_msgs: 1.0.3 (/opt/ros/humble/share/gazebo_model_attachment_plugin_msgs/cmake)
+[0.320s] -- Found message_filters: 4.3.20 (/opt/ros/humble/share/message_filters/cmake)
+[0.340s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.341s] -- Found rmw_cyclonedds_cpp: 1.3.6 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.355s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.386s] -- Found moveit_core: 2.5.10 (/opt/ros/humble/share/moveit_core/cmake)
+[0.398s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.421s] -- Found tcb_span: 1.3.2 (/opt/ros/humble/share/tcb_span/cmake)
+[0.422s] -- Found rclcpp_lifecycle: 16.0.23 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.435s] -- Found parameter_traits: 0.7.7 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.469s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[0.501s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.635s] -- Found moveit_ros_planning_interface: 2.5.10 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[0.640s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[0.649s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[0.673s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[0.697s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[0.791s] -- Configuring done
+[0.823s] -- Generating done
+[0.833s] -- Build files have been written to: /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick
+[0.869s] [35m[1mConsolidate compiler generated dependencies of target visual_pick_node[0m
+[0.913s] [ 14%] [32mBuilding CXX object CMakeFiles/visual_pick_node.dir/src/visual_pick_node.cpp.o[0m
+[0.913s] [ 28%] [32mBuilding CXX object CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.o[0m
+[0.913s] [ 42%] [32mBuilding CXX object CMakeFiles/visual_pick_node.dir/src/cube_vision.cpp.o[0m
+[0.914s] [ 57%] [32mBuilding CXX object CMakeFiles/visual_pick_node.dir/src/pick_motion.cpp.o[0m
+[0.915s] [ 71%] [32mBuilding CXX object CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o[0m
+[0.915s] [ 85%] [32mBuilding CXX object CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o[0m
+[22.933s] [100%] [32m[1mLinking CXX executable visual_pick_node[0m
+[25.084s] [100%] Built target visual_pick_node
+[25.095s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick -- -j16 -l16
+[25.096s] Invoking command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick
+[25.103s] -- Install configuration: ""
+[25.104s] -- Execute custom install script
+[25.104s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/lib/armrobot_visual_pick/visual_pick_node
+[25.104s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/launch/color_sorting.launch.py
+[25.104s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/launch/visual_pick.launch.py
+[25.104s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/README.md
+[25.104s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/ament_index/resource_index/package_run_dependencies/armrobot_visual_pick
+[25.105s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/ament_index/resource_index/parent_prefix_path/armrobot_visual_pick
+[25.105s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/environment/ament_prefix_path.sh
+[25.105s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/environment/ament_prefix_path.dsv
+[25.105s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/environment/path.sh
+[25.105s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/environment/path.dsv
+[25.106s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/local_setup.bash
+[25.106s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/local_setup.sh
+[25.106s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/local_setup.zsh
+[25.106s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/local_setup.dsv
+[25.106s] -- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/package.dsv
+[25.114s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/ament_index/resource_index/packages/armrobot_visual_pick
+[25.114s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/cmake/armrobot_visual_pickConfig.cmake
+[25.114s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/cmake/armrobot_visual_pickConfig-version.cmake
+[25.114s] -- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/package.xml
+[25.116s] Invoked command in '/home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick' returned '0': CMAKE_PREFIX_PATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description:/home/robot/find_job/ROS2_learning/robot_3d/install/ur_description:/home/robot/find_job/ROS2_learning/robot_3d/install/robotiq_description:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_handeye_calibration:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_motion:/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_debug_ui:/opt/ros/humble PYTHONPATH=/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/robot_3d/build/armrobot_visual_pick

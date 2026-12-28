@@ -173,27 +173,17 @@
                 </geometry>
             </visual>
             <collision>
-                <geometry>
-                    <mesh filename="package://robotiq_description/meshes/collision/2f_85/left_finger_tip.stl" />
-                </geometry>
-                <surface>
-                    <friction>
-                    <ode>
-                        <mu1>100000.0</mu1>
-                        <mu2>100000.0</mu2>
-                    </ode>
-                    </friction>
-                    <contact>
-                    <ode>
-                        <kp>1e+5</kp>
-                        <kd>1</kd>
-                        <soft_cfm>0</soft_cfm>
-                        <soft_erp>0.2</soft_erp>
-                        <minDepth>0.002</minDepth>
-                        <maxVel>0</maxVel>
-                    </ode>
-                    </contact>
-                </surface>
+                <!-- 仿真用平面指垫与方块做盒体接触。内表面位置取自原网格：
+                     X=-25.259 mm，沿 Y 宽 22 mm，沿 Z 长 38 mm。 -->
+                <xacro:if value="${sim_gazebo}">
+                    <origin xyz="-0.019259 -0.0008 0.032017" rpy="0 0 0"/>
+                    <geometry><box size="0.012 0.022 0.038"/></geometry>
+                </xacro:if>
+                <xacro:unless value="${sim_gazebo}">
+                    <geometry>
+                        <mesh filename="package://robotiq_description/meshes/collision/2f_85/left_finger_tip.stl" />
+                    </geometry>
+                </xacro:unless>
             </collision>
             <inertial>
                 <origin xyz="-0.01456706 -0.0008 0.01649701" rpy="0 0 0" />
@@ -209,27 +199,16 @@
                 </geometry>
             </visual>
             <collision>
-                <geometry>
-                    <mesh filename="package://robotiq_description/meshes/collision/2f_85/right_finger_tip.stl" />
-                </geometry>
-                <surface>
-                    <friction>
-                    <ode>
-                        <mu1>100000.0</mu1>
-                        <mu2>100000.0</mu2>
-                    </ode>
-                    </friction>
-                    <contact>
-                    <ode>
-                        <kp>1e+5</kp>
-                        <kd>1</kd>
-                        <soft_cfm>0</soft_cfm>
-                        <soft_erp>0.2</soft_erp>
-                        <minDepth>0.002</minDepth>
-                        <maxVel>0</maxVel>
-                    </ode>
-                    </contact>
-                </surface>
+                <!-- 右侧指垫的内表面与左侧镜像，Y 偏移沿用原网格。 -->
+                <xacro:if value="${sim_gazebo}">
+                    <origin xyz="0.019259 0.00005 0.032017" rpy="0 0 0"/>
+                    <geometry><box size="0.012 0.022 0.038"/></geometry>
+                </xacro:if>
+                <xacro:unless value="${sim_gazebo}">
+                    <geometry>
+                        <mesh filename="package://robotiq_description/meshes/collision/2f_85/right_finger_tip.stl" />
+                    </geometry>
+                </xacro:unless>
             </collision>
             <inertial>
                 <origin xyz="0.01456706 5e-05 0.01649701" rpy="0 0 0" />

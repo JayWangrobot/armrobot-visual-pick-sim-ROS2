@@ -5,3 +5,4 @@
 . "/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_description/share/armrobot_description/package.sh"
 . "/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_moveit_config/share/armrobot_moveit_config/package.sh"
 . "/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_bringup/share/armrobot_bringup/package.sh"
+. "/home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_visual_pick/share/armrobot_visual_pick/package.sh"

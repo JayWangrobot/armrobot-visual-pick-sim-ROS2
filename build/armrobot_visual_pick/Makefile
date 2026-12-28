@@ -282,6 +282,54 @@ src/rgbd_observation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/rgbd_observation.cpp.s
 .PHONY : src/rgbd_observation.cpp.s
 
+src/sorting_control.o: src/sorting_control.cpp.o
+.PHONY : src/sorting_control.o
+
+# target to build an object file
+src/sorting_control.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.o
+.PHONY : src/sorting_control.cpp.o
+
+src/sorting_control.i: src/sorting_control.cpp.i
+.PHONY : src/sorting_control.i
+
+# target to preprocess a source file
+src/sorting_control.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.i
+.PHONY : src/sorting_control.cpp.i
+
+src/sorting_control.s: src/sorting_control.cpp.s
+.PHONY : src/sorting_control.s
+
+# target to generate assembly for a file
+src/sorting_control.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/sorting_control.cpp.s
+.PHONY : src/sorting_control.cpp.s
+
+src/sorting_task.o: src/sorting_task.cpp.o
+.PHONY : src/sorting_task.o
+
+# target to build an object file
+src/sorting_task.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.o
+.PHONY : src/sorting_task.cpp.o
+
+src/sorting_task.i: src/sorting_task.cpp.i
+.PHONY : src/sorting_task.i
+
+# target to preprocess a source file
+src/sorting_task.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.i
+.PHONY : src/sorting_task.cpp.i
+
+src/sorting_task.s: src/sorting_task.cpp.s
+.PHONY : src/sorting_task.s
+
+# target to generate assembly for a file
+src/sorting_task.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/visual_pick_node.dir/build.make CMakeFiles/visual_pick_node.dir/src/sorting_task.cpp.s
+.PHONY : src/sorting_task.cpp.s
+
 src/visual_pick_node.o: src/visual_pick_node.cpp.o
 .PHONY : src/visual_pick_node.o
 
@@ -331,6 +379,12 @@ help:
 	@echo "... src/rgbd_observation.o"
 	@echo "... src/rgbd_observation.i"
 	@echo "... src/rgbd_observation.s"
+	@echo "... src/sorting_control.o"
+	@echo "... src/sorting_control.i"
+	@echo "... src/sorting_control.s"
+	@echo "... src/sorting_task.o"
+	@echo "... src/sorting_task.i"
+	@echo "... src/sorting_task.s"
 	@echo "... src/visual_pick_node.o"
 	@echo "... src/visual_pick_node.i"
 	@echo "... src/visual_pick_node.s"

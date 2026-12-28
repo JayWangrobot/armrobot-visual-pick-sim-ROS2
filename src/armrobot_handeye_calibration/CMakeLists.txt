@@ -10,7 +10,7 @@ install(
 )
 
 install(
-  DIRECTORY launch rviz worlds
+  DIRECTORY launch
   DESTINATION share/${PROJECT_NAME}
 )
 

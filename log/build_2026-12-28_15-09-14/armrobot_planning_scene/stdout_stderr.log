@@ -1,0 +1,24 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/table_collision_node.dir/src/table_collision_node.cpp.o[0m
+[ 75%] Built target handeye_collision_node
+[100%] [32m[1mLinking CXX executable table_collision_node[0m
+[100%] Built target table_collision_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib/armrobot_planning_scene/table_collision_node
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/lib/armrobot_planning_scene/handeye_collision_node
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/launch/planning_scene.launch.py
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/ament_index/resource_index/package_run_dependencies/armrobot_planning_scene
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/ament_index/resource_index/parent_prefix_path/armrobot_planning_scene
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/path.sh
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/environment/path.dsv
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.bash
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.sh
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.zsh
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/local_setup.dsv
+-- Symlinking: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.dsv
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/ament_index/resource_index/packages/armrobot_planning_scene
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/cmake/armrobot_planning_sceneConfig.cmake
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/cmake/armrobot_planning_sceneConfig-version.cmake
+-- Up-to-date symlink: /home/robot/find_job/ROS2_learning/robot_3d/install/armrobot_planning_scene/share/armrobot_planning_scene/package.xml

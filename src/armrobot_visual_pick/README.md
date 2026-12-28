@@ -4,10 +4,10 @@
 
 使用现有 UR5、Robotiq 2F-85、腕部 RGB-D 相机、MoveIt 2 和 Gazebo，完成桌面上单个红色方块的自主定位、抓取和抬升。第一版假设方块静止、平放、边长 50 mm，机械臂到达预设观察姿态后停稳再采集。当前手眼外参在仿真中与 URDF 安装外参相差约 0.352 mm、0.119°，可以作为初版定位的输入。实际定位和抓取精度按后文逐阶段测量。
 
-红色检测给出目标的像素范围，深度给出可见表面的三维点，手眼外参与当前法兰位姿把点变换到基座下。[视觉抓取节点](src/visual_pick_node.cpp)实现一次观察、定位、预抓、接近、闭合和抬升。
+红色检测给出目标的像素范围，深度给出可见表面的三维点，手眼外参与当前法兰位姿把点变换到基座下。[视觉抓取节点](src/visual_pick_node.cpp)随后调度抓取、抬升、入盒与回 Home。
 
 - [cube_vision.cpp](src/cube_vision.cpp) 处理红色掩膜、有效深度、反投影和顶面拟合，返回相机光学坐标系下的方块中心与旋转矩阵。输入包括 RGB-D 图像、相机内参与相机系下的顶面平面先验。
-- [pick_motion.cpp](src/pick_motion.cpp) 负责到达观察位、MoveIt 规划执行、碰撞场景、夹爪动作和抬升验收。抓取接口接收 `base_link` 下的方块位姿。
+- [pick_motion.cpp](src/pick_motion.cpp) 负责到达观察位、MoveIt 规划执行、碰撞场景、夹爪动作以及抬升和入盒验收。抓取接口接收 `base_link` 下的方块位姿。
 - [rgbd_observation.cpp](src/rgbd_observation.cpp) 负责图像同步、停稳判定、TF 查询和手眼坐标转换，并将基座目标发布到 RViz。
 - [visual_pick_node.cpp](src/visual_pick_node.cpp) 按顺序调用运动与观测模块，串起观察、定位、目标显示与抓取。
 
@@ -21,15 +21,15 @@ source install/setup.bash
 ros2 launch armrobot_visual_pick visual_pick.launch.py
 ```
 
-观察位是 `pick_motion.cpp` 中 `observation_joints` 里的六轴关节角，沿用 `pose1`。当前 TCP 按 50 mm 方块的指垫中心建模，夹爪闭合目标为 `0.38 rad`。节点无法在观察位获得有效三维目标时会退出。抓取节点退出后，两个窗口继续显示仿真和规划场景，便于查看最后状态。
+观察位沿用 `pick_motion.cpp` 中 `observation_joints` 定义的 `pose1`。TCP 按 50 mm 方块的指垫中心建模。默认固定关节模式的闭合目标为 `0.38 rad`。可选摩擦模式的目标为 `0.46 rad`，由夹爪控制器在指垫接触后维持夹紧力矩。
 
-仿真入口默认在夹爪闭合且两侧实际指垫通过位置检查后，调用 Gazebo 附着插件保持夹持。可传 `simulate_attachment:=false` 单独调试纯摩擦夹持。成功抬升后保持夹爪闭合，下一轮测试前应重置场景。标定结果默认读取项目中的 JSON，运行目录不同时可用 `calibration_file:=绝对路径`。
+仿真入口默认使用 Gazebo 固定关节辅助夹持。可传 `simulate_attachment:=false` 测试纯摩擦夹持。一轮结束后方块留在盒里，下一轮测试前应重置场景。标定结果默认读取项目中的 JSON，运行目录不同时可用 `calibration_file:=绝对路径`。
 
 每帧法兰位姿由同一 URDF 的六轴正运动学决定。固定关节原点矩阵、含关节角的乘积公式和零位矩阵见 [UR5 正运动学 TXT](../armrobot_handeye_calibration/ur5_forward_kinematics.txt)。节点从 TF 读取图像时刻的位姿。
 
 ## 场景与接口
 
-使用 [table_pick_scene.world](../armrobot_description/worlds/table_pick_scene.world)。它包含桌子、收纳盒、50 mm 红方块和用于仿真验收的插件。视觉抓取入口同时传入 `world_file` 与 `planning_scene_type:=table`，让红方块世界配套加载桌子、收纳盒和方块碰撞物。
+使用 [table_pick_scene.world](../armrobot_description/worlds/table_pick_scene.world)。它包含桌子、收纳盒、50 mm 红方块和用于仿真验收的插件。视觉抓取入口通过 `load_scene("table")` 选择世界、碰撞节点和 RViz。 [场景加载接口](../armrobot_bringup/armrobot_bringup/scenes.py)
 
 | 接口 | 用途 |
 | --- | --- |
@@ -97,11 +97,14 @@ T_base_link_tool0_goal = T_base_link_tcp_goal @ inverse(T_tool0_tcp)
 | 预抓 | 从实际观察位为四个对称朝向尝试局部笛卡尔路径。选择完整、无突变且累计关节运动最小的一条，到达目标上方 90 mm |
 | 接近 | 保持夹爪方向，沿竖直方向低速接近；笛卡尔路径完整、碰撞检查和执行均成功才继续 |
 | 闭合 | 先检查 TCP 到视觉中心的距离和开合轴角差，再通过夹爪轨迹 action 同时控制六个关节。按左主动、右主动、左内、右内、左指尖、右指尖的次序，目标符号为 `(+q,-q,+q,-q,-q,+q)` |
-| 附着 | 读取左右实际指尖的 TF，将碰撞网格中的指垫中心变换到抓取坐标系，检查是否分别处于目标两侧。启用固定关节模式时，检查通过后才附着 `ur5::grasp_attachment_link` 与 `red_cube::link` |
+| 夹持 | 默认验证两侧指垫对位后调用 Gazebo 附着服务。可选摩擦模式依靠指垫接触保持方块。两种模式都将随爪运动的方块纳入 MoveIt 碰撞检查 |
 | 抬升 | 同步 MoveIt 的附着物，先竖直抬离桌面，再继续到预抓高度。停留一秒后检查 Gazebo 方块实际升高至少 40 mm，且中心离 TCP 不超过 15 mm |
-| 失败处理 | 遇到目标丢失、偏差过大、规划失败、控制超时或方块未抬升时，终止当前流程，报告原因。能安全撤离时先退回预抓位，再重新观察 |
+| 搬运 | 保持夹持姿态，先竖直抬高到释放高度，再水平移到盒口上方 `world (0.665, 0.240, 0.335) m`。MoveIt 检查整段笛卡尔路径的可达性、碰撞和关节连续性。直线不可用时再尝试全局避障 |
+| 释放 | 确认方块位于开口轮廓内且高于盒沿，张开两指。固定关节模式在张爪后解除 Gazebo 关节，方块靠重力落下。读取落点后解除 MoveIt 附着，按实际落点更新世界碰撞物 |
+| 回位 | 确认方块已落入盒底后，用 MoveIt 规划到 `ur5_arm` 的命名关节目标 `home` |
+| 失败处理 | 规划、执行、夹持或落点验收失败时，终止本轮并记录失败阶段 |
 
-MoveIt 的附着对象用于随动碰撞检查，Gazebo 的附着关节负责仿真物理随动。若后续增加放置，释放物体后需清理两处的附着状态，并按落点更新 MoveIt 中的世界物体。
+MoveIt 的附着对象用于随动碰撞检查。默认由 Gazebo 固定关节维持方块与夹爪的物理连接。可选摩擦模式使用 [Gazebo 夹爪控制器](../armrobot_description/config/robotiq_controllers.yaml) 和 [指垫接触参数](../armrobot_description/urdf/ur5_robotiq.urdf.xacro)。放置使用 `table_pick_scene.world` 中固定的收纳盒几何。
 
 ## 6. 开发顺序与验收
 
@@ -113,3 +116,43 @@ MoveIt 的附着对象用于随动碰撞检查，Gazebo 的附着关节负责仿
 | D：闭合并抬升 | 接入六轴夹爪轨迹、规划附着和抬升验收 | 方块实际离开桌面并保持夹持；覆盖多个方块位置和朝向，记录尝试次数与成功率 |
 
 可以从日志复核视觉坐标、各对称朝向的路径完整度和关节总变化、闭合前的对位误差，以及抬升后实际方块的高度和保持误差。
+
+## 三色双料盒分拣
+
+在项目根目录重新构建相关包后运行：
+
+```bash
+source /opt/ros/humble/setup.bash
+colcon build --packages-select armrobot_description armrobot_planning_scene armrobot_bringup armrobot_visual_pick
+source install/setup.bash
+ros2 launch armrobot_visual_pick color_sorting.launch.py
+```
+
+默认自动下发一轮。需要手动触发时，启动时添加 `auto_start:=false`，再在另一个已加载 ROS 工作区的终端调用：
+
+```bash
+ros2 service call /color_sorting_node/start std_srvs/srv/Trigger '{}'
+```
+
+服务应答表示接收任务。节点日志逐件报告定位、搬运、入盒和汇总结果。重新运行一轮需重启仿真以复位方块。
+
+调试界面使用 `interactive:=true` 启动分拣节点。位姿服务是
+`/color_sorting_node/home` 和 `/color_sorting_node/observe`，单件分拣服务是
+`/color_sorting_node/sort_red`、`/color_sorting_node/sort_yellow` 和 `/color_sorting_node/sort_blue`。
+这些服务均使用 `std_srvs/srv/Trigger`，状态由 `/color_sorting_node/status` 发布。
+后端只有在确认到达观察位时才接受分拣命令，单件分拣结束后自动返回观察位，经核对后可继续选择其他颜色。
+
+| 工件 | 料盒 | 释放点在世界坐标系下的 XY（m） |
+| --- | --- | --- |
+| 红 | 暖色盒 `warm_bin` | (0.565, 0.240) |
+| 黄 | 暖色盒 `warm_bin` | (0.675, 0.240) |
+| 蓝 | 冷色盒 `cool_bin` | (0.585, −0.240) |
+
+机械臂基座在世界原点。三件工件放在相机观察区，料盒中心分别为 `(0.62, ±0.24) m`，盒沿高 80 mm。暖色盒的两个落点相隔 110 mm，给先放入的工件留出间隙。盒子位姿取自固定场景，方块抓取位姿由相机实时测量。MoveIt 同时保留未抓取和已放入盒子的工件碰撞物。
+
+- [sorting_task.cpp](src/sorting_task.cpp) 定义颜色路由，并顺序调度每件的定位、抓取、搬运和放置。
+- [rgbd_observation.hpp](src/rgbd_observation.hpp) 提供 `observe_target(color)`，返回指定颜色在基座系下的位姿。
+- [pick_motion.hpp](src/pick_motion.hpp) 提供 `grasp(pose, id)`、`move_above_bin(id, bin)`、`place_in_bin(cube, bin)` 和 `move_home()`。
+- [color_sorting_scene.world](../armrobot_description/worlds/color_sorting_scene.world) 定义 Gazebo 场景。[table_collision_node.cpp](../armrobot_planning_scene/src/table_collision_node.cpp) 提交对应的 MoveIt 碰撞物。
+
+定位超时或所有预抓候选都不可用时记录跳过并继续。夹持、搬运或释放失败时结束本轮，在日志记录当前工件及已放置的数量。
